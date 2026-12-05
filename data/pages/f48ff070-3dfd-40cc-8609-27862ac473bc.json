@@ -253,8 +253,8 @@
         "label",
         "description"
       ],
-      "start": 1306,
-      "end": 1452,
+      "start": 1305,
+      "end": 1453,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -842,6 +842,6 @@
   "slug": "i-two-islands-entangled-histories",
   "created_at": "2026-11-06T00:17:14.151Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-04T11:22:45.337Z",
-  "updated_by": "Clerchme"
+  "updated_at": "2026-12-05T19:42:03.135Z",
+  "updated_by": "raymondhyser"
 }
