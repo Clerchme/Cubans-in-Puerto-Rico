@@ -3,7 +3,7 @@
     "48660382-61cb-473b-a615-37d93fdd322f": {
       "label": "55 Hermanos (I)",
       "is_offline": false,
-      "file_type": "Audio",
+      "file_type": "Video",
       "file_url": "https://youtu.be/-2DqEw7moCg",
       "duration": 0,
       "caption_set": [],
@@ -137,6 +137,6 @@
   "rights_statement": "https://rightsstatements.org/vocab/InC-EDU/1.0/",
   "created_at": "2026-11-06T13:30:23.614Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-11-06T13:30:23.614Z",
+  "updated_at": "2026-12-05T17:58:26.428Z",
   "updated_by": "Clerchme"
 }
