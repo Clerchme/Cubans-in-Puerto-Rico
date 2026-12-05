@@ -1550,6 +1550,22 @@
         }
       ],
       "uuid": "ab7b3ec2-fee9-4933-a9fe-e9ca53d5266e"
+    },
+    {
+      "start_time": 0,
+      "end_time": 1,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Start of video"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "82cb7f7b-2521-455d-a725-5b7cd31f78b5"
     }
   ],
   "set": "Default",
