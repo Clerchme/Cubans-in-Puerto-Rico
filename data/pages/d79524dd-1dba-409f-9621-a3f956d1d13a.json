@@ -203,8 +203,8 @@
         "label",
         "description"
       ],
-      "start": 1845,
-      "end": 1871,
+      "start": 1844,
+      "end": 1872,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -394,8 +394,8 @@
         "label",
         "description"
       ],
-      "start": 2458,
-      "end": 2519,
+      "start": 2457,
+      "end": 2520,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -577,8 +577,8 @@
         "label",
         "description"
       ],
-      "start": 2644,
-      "end": 2827,
+      "start": 2643,
+      "end": 2828,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -787,8 +787,8 @@
         "label",
         "description"
       ],
-      "start": 1264,
-      "end": 1304,
+      "start": 1263,
+      "end": 1305,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -1206,6 +1206,6 @@
   "slug": "viii-who-speaks-for-cuba-political-memory-r",
   "created_at": "2026-11-06T14:23:30.957Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-11-06T15:27:52.577Z",
-  "updated_by": "Clerchme"
+  "updated_at": "2026-12-05T19:52:04.598Z",
+  "updated_by": "raymondhyser"
 }
