@@ -615,8 +615,8 @@
         "label",
         "description"
       ],
-      "start": 1892,
-      "end": 2149,
+      "start": 1891,
+      "end": 2150,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -765,8 +765,8 @@
         "label",
         "description"
       ],
-      "start": 899,
-      "end": 975,
+      "start": 898,
+      "end": 976,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -902,8 +902,8 @@
         "label",
         "description"
       ],
-      "start": 2829,
-      "end": 2941,
+      "start": 2828,
+      "end": 2942,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
@@ -1179,7 +1179,7 @@
   "slug": "vi-the-politics-of-return-memory-reconnecti",
   "created_at": "2026-11-06T13:50:29.034Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-11-06T15:24:56.819Z",
-  "updated_by": "Clerchme",
+  "updated_at": "2026-12-05T19:49:54.008Z",
+  "updated_by": "raymondhyser",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
