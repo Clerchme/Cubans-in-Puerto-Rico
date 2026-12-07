@@ -529,6 +529,15 @@
     },
     {
       "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": "Puerto Rico adds another dimension to this legal history. Under the Immigration and Nationality Act, Puerto Rico falls within the geographical definition of the United States for federal immigration purposes (8 U.S.C. § 1101(a)(38)). Cubans could consequently establish their lives in a Caribbean society with its own historical and cultural relationship to Cuba while their immigration status remained governed by federal law. The conditions of legal reception and the experiences of social incorporation were connected, but they were not the same. Identifying as a Cuban exile, entering under a particular administrative procedure, and developing attachments to Puerto Rican society describe different dimensions of a migrant's position."
@@ -1394,7 +1403,7 @@
   "slug": "iii-leaving-cuba-revolution-exile-and-the",
   "created_at": "2026-11-06T01:10:53.507Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-05T19:46:31.674Z",
-  "updated_by": "raymondhyser",
+  "updated_at": "2026-12-07T18:06:03.161Z",
+  "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
