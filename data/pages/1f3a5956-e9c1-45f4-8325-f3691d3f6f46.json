@@ -82,10 +82,26 @@
         "label",
         "description"
       ],
-      "start": 187,
-      "end": 256,
+      "start": 188,
+      "end": 255,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -102,14 +118,6 @@
       ]
     },
     {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
       "includes": [
         "media",
@@ -117,9 +125,18 @@
         "label",
         "description"
       ],
-      "end": 121,
+      "start": 578,
+      "end": 625,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -261,12 +278,30 @@
         "label",
         "description"
       ],
-      "start": 577,
-      "end": 626,
+      "start": 525,
+      "end": 577,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "bold": true,
           "text": ""
         }
       ]
@@ -459,6 +494,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
       "includes": [
         "media",
@@ -466,12 +509,29 @@
         "label",
         "description"
       ],
-      "start": 524,
-      "end": 578,
+      "start": 525,
+      "end": 577,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "bold": true,
           "text": ""
         }
       ]
@@ -591,13 +651,21 @@
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
-      ],
-      "align": "justify"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     },
     {
       "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
@@ -607,12 +675,30 @@
         "label",
         "description"
       ],
-      "start": 327,
-      "end": 396,
+      "start": 328,
+      "end": 395,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "bold": true,
           "text": ""
         }
       ]
@@ -742,10 +828,10 @@
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ]
     },
@@ -757,13 +843,30 @@
         "label",
         "description"
       ],
-      "start": 395,
-      "end": 436,
+      "start": 396,
+      "end": 435,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
         {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "",
+          "bold": true
         }
       ]
     },
@@ -890,12 +993,21 @@
         "label",
         "description"
       ],
-      "start": 255,
-      "end": 290,
+      "start": 256,
+      "end": 289,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "bold": true,
           "text": ""
         }
       ]
@@ -1403,7 +1515,7 @@
   "slug": "iii-leaving-cuba-revolution-exile-and-the",
   "created_at": "2026-11-06T01:10:53.507Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-07T18:06:03.161Z",
-  "updated_by": "Clerchme",
+  "updated_at": "2026-12-12T16:11:31.933Z",
+  "updated_by": "karaculp",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
