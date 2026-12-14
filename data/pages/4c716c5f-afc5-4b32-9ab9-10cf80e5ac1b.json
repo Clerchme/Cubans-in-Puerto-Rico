@@ -4,54 +4,16 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "italic": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "italic": true,
-          "text": "Historical Relationships, Contested Belonging, and Audiovisual Representation",
-          "bold": true
+          "text": ""
         }
       ],
-      "align": "center"
+      "align": "justify"
     },
     {
-      "type": "paragraph",
-      "align": "center",
+      "type": "heading-two",
       "children": [
         {
-          "italic": true,
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "heading-three",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "Historical Relationships, Contested Belonging, and Audiovisual Representation"
         }
       ]
     },
@@ -66,62 +28,76 @@
       "align": "justify"
     },
     {
-      "type": "paragraph",
+      "type": "heading-three",
+      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The history of Cuban migration to Puerto Rico cannot be adequately understood through a single moment of departure, a shared political identification, or an uninterrupted continuity of cultural memory. The sources examined throughout this digital essay reveal a more complex history in which movement between the islands, political transformations, family relationships, institutional participation, and changing understandings of belonging developed across different historical periods. The Cuban Revolution of 1959 profoundly altered the circumstances and meanings of migration, but it did not establish the beginning of all relationships between Cuba and Puerto Rico. Nor did the departures that followed produce a community whose members necessarily understood their experiences through the same political or cultural categories."
+          "text": "In 1999, the Círculo Cubano de Puerto Rico celebrated fifty years of institutional existence. The anniversary recalled a history of organized Cuban participation in Puerto Rican society that preceded the revolutionary migrations of the 1960s. Founded within an earlier history of movement between the two islands, the association subsequently became a setting in which migrants and their descendants cultivated relationships, commemorated Cuba's past, and debated the significance of their cultural inheritance (Círculo Cubano, "
+        },
+        {
+          "text": "Reglamento",
+          "italic": true
+        },
+        {
+          "text": ", art. 2; "
+        },
+        {
+          "text": "50 aniversario",
+          "italic": true
+        },
+        {
+          "text": ")."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The longer history of Caribbean connections examined at the beginning of this project provides an essential framework for this conclusion. Anticolonial cooperation, struggles over political sovereignty, cultural exchanges, and the different consequences of United States expansion established relationships between Cuba and Puerto Rico well before the revolutionary transformations of the twentieth century. These connections did not make the histories of the two islands interchangeable. Rather, they created circumstances within which subsequent migration acquired meanings shaped by both historical proximity and institutional difference. Cuban settlement in Puerto Rico consequently developed within a society that had its own political trajectory and an established history of relationships with Cuba."
+          "text": "The longer history of Caribbean connections examined at the beginning of this project provides an essential framework for understanding Cuban settlement in Puerto Rico. Anticolonial cooperation, struggles over political sovereignty, cultural exchanges, and the different consequences of United States expansion established relationships between Cuba and Puerto Rico well before the revolutionary transformations of the twentieth century. The presence of Cuban migrants in Puerto Rico acquired particular meanings within this history of Caribbean mobility and the distinct political circumstances through which each island entered the twentieth century."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "This historical perspective also complicates the prominence of exile as an organizing category. Political displacement was fundamental to the experiences of many Cubans who left after 1959, but the term does not encompass every motivation for migration or every subsequent relationship with the country of origin. Economic reconstruction, family responsibilities, religious commitments, professional opportunities, and personal attachments could intersect with political circumstances without becoming identical to them. The testimonies examined in "
+          "text": "The Cuban Revolution of 1959 profoundly altered the circumstances and meanings of migration. For many of those who departed during the following decades, political displacement, the loss of property, family separation, and the expectation of an eventual return became central to their understanding of exile. The testimonies collected in Natalia Bonilla's "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " demonstrate the importance of these distinctions. Their value does not lie in establishing a representative account of all Cuban migrants, but in revealing how particular people interpreted departures and transformations that affected them differently."
+          "text": " also reveal the uneven experiences of the society that migrants remembered. Accounts of dispossession coexist with recollections of economic insecurity before the Revolution and opportunities associated with subsequent transformations. The historical significance attributed to departure depended partly on the circumstances from which individuals understood the country they had left."
         }
       ],
       "align": "justify"
@@ -139,7 +115,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "2. Community Formation as a Historical and Relational Process",
+          "text": "2. Making Community in Puerto Rico",
           "bold": true
         }
       ],
@@ -159,7 +135,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The development of Cuban community life in Puerto Rico involved more than the preservation of memories brought from Cuba. Migrants established households, entered economic relationships, participated in local institutions, formed associations, and raised children whose experiences of Puerto Rico differed from their own. These processes transformed the circumstances under which Cuban belonging could be maintained and expressed. Community formation therefore cannot be understood exclusively as the reproduction of an earlier national society in another geographical location. It emerged through relationships developed within Puerto Rico and through continued connections with Cuba and other migrant communities."
+          "text": "Examining Cuban migration from Puerto Rico brings the relationship between settlement and cultural identification into particular focus. Migrants established households, entered professional and economic networks, participated in local institutions, and raised children whose earliest experiences of social life unfolded in Puerto Rican society. The relationships formed through these activities contributed to the development of Cuban community life while introducing practices and expectations shaped by the circumstances of settlement."
         }
       ],
       "align": "justify"
@@ -177,7 +153,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Family narratives constituted one dimension of this process. Accounts of departure, property loss, political disagreement, separation, and nostalgia introduced later generations to experiences they had not witnessed. Yet their transmission did not guarantee agreement about what those experiences meant. Children and grandchildren could recognize the significance of family histories while developing different relationships to Cuba and Puerto Rico. Remembering an event and accepting a particular interpretation of its political consequences were not necessarily the same operation. The documentary's generational disagreements make this distinction visible, demonstrating that the transmission of cultural memory can involve reinterpretation as well as continuity."
+          "text": "The history of the Círculo Cubano offers a particularly revealing example. In 1980, Cuquita Yanes, its social director, described the responsibilities assumed by young participants in organizing carnival groups and selecting musical performers (Castro Albizu 15). Her testimony reveals the organizational work behind the continuation of cultural practices and the opportunities available to younger members to influence their content."
         }
       ],
       "align": "justify"
@@ -195,14 +171,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Organized community life introduced another dimension. The history of the Círculo Cubano de Puerto Rico establishes that formal Cuban associational activity preceded the revolutionary migrations, while the institution's later commemorations and cultural initiatives reveal how its public significance developed under changing circumstances. Its regulations, anniversary publication, and representation in "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " document different aspects of institutional continuity and self-representation. Taken together, these sources demonstrate how organizations can provide public settings for cultural participation and collective remembrance. They do not establish that institutional narratives encompass the experiences or political views of everyone who identifies as Cuban in Puerto Rico."
+          "text": "The participation of Puerto Rican musicians in the association's celebrations illustrates how the cultural life of the receiving society entered the activities through which Cuban traditions were cultivated. For descendants raised in Puerto Rico, memories of Cuban sociability could consequently develop through experiences that were also part of their Puerto Rican upbringing."
         }
       ],
       "align": "justify"
@@ -220,7 +189,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The distinction between community participation and community representation is central to the argument developed here. Associations can preserve traditions and organize shared activities while also establishing particular conditions of membership and expressing historically situated political positions. Similarly, the persistence of an institution does not necessarily indicate that the population surrounding it remains demographically or culturally unchanged. The community's history includes both the durability of organized relationships and the transformations through which their meanings are reconsidered."
+          "text": "Decades later, the documentary presents the presence of grandparents, parents, and grandchildren at Casa Cuba as evidence of the significance attributed to generational continuity. Within the same sequence, however, an interviewee questions whether subsequent generations can be considered fully Cuban (Bonilla 00:26:44–00:28:13). The responsibility for sustaining a cultural tradition may pass between generations more readily than the authority to determine what participation in that tradition means."
         }
       ],
       "align": "justify"
@@ -231,6 +200,25 @@
       "children": [
         {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The relationship between cultural continuity and demographic change further distinguishes the Puerto Rican experience. Jorge Duany documents a decline in the number of Cuba-born residents from 22,811 in 1980 to 9,548 in 2019 (“Inmigración”). Birthplace statistics leave subsequent generations born in Puerto Rico outside that particular category. Their relationships with Cuba may nevertheless continue through family narratives, cultural participation, and personal attachments. Demographic contraction, institutional continuity, and the persistence of an exile identification consequently require separate historical consideration."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": "",
+          "bold": true
         }
       ]
     },
@@ -258,14 +246,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The possibility of returning to Cuba provides another example of how migration relationships changed over time. In "
-        },
-        {
-          "text": "55 hermanos",
-          "italic": true
-        },
-        {
-          "text": " (1978), the first journey of the Antonio Maceo Brigade becomes the occasion for encounters with childhood landscapes, family members, and remembered places. The film's representations of nostalgia and reunification demonstrate how returning could involve attachments that were not reducible to explicit political positions. At the same time, the organized character of the visit and the documentary's production by ICAIC locate these experiences within a historically specific political and audiovisual framework."
+          "text": "The history of the Antonio Maceo Brigade reveals how emigrants themselves participated in transforming the possibilities of renewed contact with Cuba. The organized visit of December 1977 and the subsequent development of family travel from Puerto Rico connected individual desires for reunification with broader political negotiations concerning the relationship between Cuba and its emigrant population (Torres 92–94; Álzaga)."
         }
       ],
       "align": "justify"
@@ -283,14 +264,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The later recollections presented in "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " extend these questions beyond the initial encounters of the 1970s. Participants and descendants express different positions about visiting Cuba, maintaining relationships with relatives, and responding to the political convictions of earlier generations. Their accounts distinguish the possibility of entering a country from the expectation of being recognized as belonging there. Physical return cannot restore the conditions that existed before migration, nor does it necessarily resolve disagreements about the political meaning of renewed contact."
+          "text": "The testimonies of Ana María, Ricardo Nieves, and Jay Martínez reveal how different biographical circumstances informed the significance of an encounter with Cuba. Ana María recalls her participation in the Brigade after describing the circumstances that had influenced her family's departure. Ricardo, born in Puerto Rico, considers whether the experiences of earlier generations should determine his own decision to visit the island. Martínez expresses a longing to return alongside uncertainty about whether people living in Cuba would recognize him as belonging there (Bonilla 00:31:12–00:35:49, 00:14:51–00:16:15, 00:47:09–00:49:01)."
         }
       ],
       "align": "justify"
@@ -308,7 +282,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The continuation of transnational relationships further complicates the idea of exile as permanent separation. Family assistance, religious networks, political advocacy, and communication across borders maintained connections even when individuals established lasting lives elsewhere. These practices were shaped by unequal resources, governmental regulations, and competing political interpretations. They cannot automatically be understood as expressions of either support for or opposition to the Cuban government. Their historical significance lies partly in showing how practical responsibilities and social relationships could persist without requiring political consensus."
+          "text": "The possibility of entering Cuba, establishing permanent residence, receiving family approval, and recovering a sense of belonging involved different relationships of authority. The circumstances that made a journey possible could leave unresolved the political and emotional questions that had motivated it."
         }
       ],
       "align": "justify"
@@ -326,7 +300,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "For Puerto Rico, these developments must also be situated within the changing demographic and institutional circumstances of the Cuban population. Patterns of settlement differed from those of Miami, where successive migration movements contributed to a different scale and configuration of community life. The reduction in Cuba-born residents documented in demographic research does not, by itself, establish the disappearance of Cuban belonging among descendants. It instead raises questions about the changing relationships among migration, institutional continuity, cultural participation, and the meanings of national identification."
+          "text": "Other relationships persisted across geographical distance through economic assistance, religious participation, political advocacy, and communication among relatives. Levitt and Glick Schiller's concept of transnational social fields helps explain how responsibilities extending across borders could coexist with enduring commitments to the place of residence. For Cuban families, the consequences of migration continued to develop through the circumstances of those who left, those who remained, and those whose lives began elsewhere."
         }
       ],
       "align": "justify"
@@ -336,7 +310,8 @@
       "align": "justify",
       "children": [
         {
-          "text": ""
+          "text": "",
+          "bold": true
         }
       ]
     },
@@ -344,7 +319,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "4. Audiovisual Testimony and the Production of Community Memory",
+          "text": "4. Audiovisual Testimony, Digital Annotation, and the Production of Community Memory",
           "bold": true
         }
       ],
@@ -364,14 +339,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The central methodological contribution of this project lies in examining audiovisual testimonies as historically situated representations rather than transparent accounts of collective experience. "
+          "text": "The methodological contribution of this project emerges from the possibility of examining how relationships among testimonies change when audiovisual material is reorganized around historical questions. Through AVAnnotate, readers can revisit particular moments in "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " brings together participants whose memories and political interpretations do not necessarily coincide. Its documentary form allows these differences to become visible through selection, editing, and the arrangement of interviews. The resulting relationships among testimonies are significant, but they must not be confused with a conversation in which all participants directly responded to one another or reached a shared conclusion."
+          "text": ", compare accounts separated within the documentary, and examine the evidence supporting an interpretation."
         }
       ],
       "align": "justify"
@@ -389,7 +364,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The distinction between narrated experience, audiovisual representation, and historical interpretation has guided the essay's treatment of its sources. A participant's recollection provides evidence of the way an event is remembered and explained within a particular recording. Historical scholarship and documentary records can establish circumstances that contextualize the account, while the film's arrangement shapes how viewers encounter it. These forms of evidence operate together without becoming interchangeable. Recognizing their different functions allows the project to examine the historical significance of testimony without requiring individual memories to serve as comprehensive explanations of broader social processes."
+          "text": "The relationship between the sequence devoted to Casa Cuba and Candelario's later reflections on the future of political organizations illustrates the analytical possibilities of this approach. During the first sequence, the participation of several generations becomes an occasion for expressing satisfaction with the preservation of traditions. Approximately eleven minutes later, concern about the continuity of organized exile politics introduces a different assessment of the community's future (Bonilla 00:26:44–00:28:13, 00:37:40–00:39:02)."
         }
       ],
       "align": "justify"
@@ -407,21 +382,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The comparison between "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " and "
-        },
-        {
-          "text": "55 hermanos",
-          "italic": true
-        },
-        {
-          "text": " makes the importance of audiovisual mediation especially clear. Produced in different decades and institutional settings, the documentaries organize experiences of migration and return through different narrative concerns. The earlier film foregrounds the encounters of young emigrants returning to Cuba, while Bonilla's later documentary places diverse recollections within a discussion of exile and Cuban life in Puerto Rico. Their differences do not make one source inherently more authentic than the other. They establish distinct historical moments in the production and public circulation of representations of Cuban migration."
+          "text": "Their juxtaposition reveals how cultural participation and political succession could follow different trajectories within the same community. This interpretation emerges through a relationship established between two audiovisual moments whose historical significance becomes clearer when considered alongside demographic research and institutional records."
         }
       ],
       "align": "justify"
@@ -439,43 +400,16 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Other materials examined in the essay similarly require attention to their particular evidentiary functions. The historical chronology identifies developments that shaped movement and political relationships between the islands. Legal sources document institutional frameworks within which mobility and membership became possible or restricted. Associational regulations describe formal objectives and expectations, while commemorative publications reveal how organizations presented their histories to particular audiences. None of these sources independently captures the totality of Cuban community life in Puerto Rico. Their analytical value emerges through comparison, especially when they illuminate different aspects of an experience or complicate conclusions suggested by another record."
+          "text": "The selection of fragments also carries interpretive responsibilities. Decisions concerning the boundaries of an annotation, its descriptive categories, and its location within an argument influence which relationships become visible to readers. By making the selected passages accessible alongside their interpretations, the digital essay allows readers to examine those decisions and reconsider the historical relationships proposed throughout the project."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The digital format adds a further dimension to this process. By situating time-coded audiovisual annotations within an extended historical argument, the essay allows readers to move between particular testimonies and the scholarship or documents used to interpret them. These annotations do not replace the analytical text. They identify specific moments in which statements, images, and audiovisual arrangements become relevant to a historical question. The selection of these moments is itself an interpretive decision. Consequently, the digital essay also participates in the public circulation of community memory and must remain attentive to the limits of its own representation."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
     },
     {
       "type": "heading-three",
       "children": [
         {
-          "text": "5. What the Sources Make Visible—and What Remains Beyond Them",
+          "text": "",
           "bold": true
         }
       ],
@@ -486,7 +420,16 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
+          "text": "5. The Limits of the Sources and Directions for Future Research",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "align": "justify",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -495,14 +438,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The sources assembled here make it possible to examine historically significant experiences of migration, separation, community organization, return, and political disagreement. They also reveal the limits of reconstructing a community through materials shaped by particular institutions, participants, and circumstances of production. The voices represented in "
+          "text": "The voices represented in "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " cannot be assumed to encompass every generation, social position, migration period, or political perspective within the Cuban population of Puerto Rico. Nor can the experiences documented through formal associations establish the full range of relationships through which people maintained Cuban cultural identification outside those organizations."
+          "text": " cannot be assumed to encompass every generation, social position, migration period, or political perspective within the Cuban population of Puerto Rico. The historical visibility of the Círculo Cubano likewise reflects its capacity to organize activities, produce institutional records, and circulate representations of its own history. Other forms of belonging developed through relationships whose documentary traces may be dispersed across households, workplaces, neighborhoods, and informal networks."
         }
       ],
       "align": "justify"
@@ -520,7 +463,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "These limitations do not diminish the significance of the documentary or the other sources. They clarify the scope of the historical claims that can be developed from them. The absence of a particular experience from a film or institutional publication does not establish that it was deliberately excluded, while the presence of an influential narrative does not demonstrate that every member of a community accepted its interpretation. Distinguishing these possibilities allows the essay to recognize the historical importance of publicly circulating representations without treating them as exhaustive accounts of social life."
+          "text": "Further research could examine how race, class, gender, and occupational circumstances influenced access to established institutions and the opportunities available to migrants who arrived during different historical periods. The organizational responsibilities documented in Cuquita Yanes's interview, for example, invite further investigation into women's contributions to the maintenance of community life and the circumstances under which their work acquired public recognition."
         }
       ],
       "align": "justify"
@@ -538,10 +481,37 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The materials examined also suggest questions that extend beyond the present project. How did Cubans who arrived in Puerto Rico during later migration periods participate in established institutions or develop different forms of association? How have descendants who do not identify primarily through exile interpreted their relationships with Cuba? What forms of family and community memory circulate outside formal organizations and publicly available documentaries? These questions identify the boundaries of the current evidence rather than deficiencies that can be resolved through speculation. They indicate how additional sources could expand the history reconstructed here."
+          "text": "An expanded history would also benefit from the perspectives of Puerto Rican relatives, spouses, friends, and colleagues whose relationships with Cuban migrants contributed to the formation of these communities. Their experiences could illuminate how memories of Cuba circulated through social environments extending beyond formal associations and the population conventionally identified as Cuban."
         }
       ],
       "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Additional recorded testimonies, family correspondence, photographs, and community publications could make these relationships available for further study. Their incorporation into future digital collections would require sustained attention to consent, privacy, and the responsibilities involved in making family memories publicly accessible."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -578,39 +548,19 @@
       ]
     },
     {
-      "type": "paragraph",
-      "align": "justify",
+      "type": "heading-two",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "heading-three",
-      "children": [
-        {
-          "text": "Conclusion: Belonging as an Ongoing Historical Relationship",
-          "bold": true
+          "text": "Conclusion: Belonging as an Ongoing Historical Relationship"
         }
       ],
       "align": "center"
     },
     {
-      "type": "heading-three",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "paragraph",
       "children": [
         {
-          "text": "The history developed across this digital essay demonstrates that Cuban belonging in Puerto Rico cannot be reduced to shared ancestry, the political circumstances of departure, or the preservation of a common interpretation of Cuba. It emerged through historically changing relationships among migrants, descendants, families, cultural institutions, and the societies in which they lived. These relationships could sustain memories and practices across generations while also producing disagreement about their meaning. Cultural continuity and political difference were not necessarily opposing forces; they could coexist within the same families, organizations, and communities."
+          "text": "The fiftieth anniversary of the Círculo Cubano de Puerto Rico commemorated an institution whose history extended across the political rupture of 1959. The anniversary offered an occasion to celebrate continuity. The sources examined throughout this essay reveal the work, disagreements, and transformations through which that continuity became possible."
         }
       ],
       "align": "justify"
@@ -628,7 +578,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The central question is therefore not whether Cuban migrants and their descendants successfully preserved an unchanged identity after leaving the island. It is how their relationships with Cuba and Puerto Rico became meaningful through experiences of separation, reconstruction, participation, memory, and renewed contact. A remembered country could remain emotionally significant without determining an individual's future residence or political position. An institution could preserve cultural practices without representing every member of a population. A family could transmit its history without requiring descendants to reproduce an earlier generation's understanding of exile."
+          "text": "A central finding of this project concerns the relationship between the transmission of memory and the transmission of authority. Families can communicate the significance of displacement while leaving subsequent generations with different understandings of its political consequences. Associations can sustain cultural practices whose meanings change through the participation of younger members. Migrants can maintain responsibilities toward people living in Cuba while developing enduring attachments to Puerto Rico. Across these relationships, the capacity to preserve a history may outlast the authority to determine how others should interpret it."
         }
       ],
       "align": "justify"
@@ -646,14 +596,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "By bringing "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " into conversation with historical documents, institutional records, scholarship, and another audiovisual representation of return, this project has examined how particular experiences become part of broader narratives of community memory. Its argument does not depend on identifying a single account capable of representing Cuban migration to Puerto Rico in its entirety. Instead, it demonstrates the historical significance of the relationships and disagreements through which people continue to interpret that migration."
+          "text": "The history of Cubans in Puerto Rico belongs to a longer Caribbean history of movement, political encounter, and cultural exchange between the two islands. It also belongs to the history of Puerto Rico itself, where migrants and their descendants established households, formed relationships, participated in institutions, and developed memories of a country they came to understand as home."
         }
       ],
       "align": "justify"
@@ -671,168 +614,17 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The history of Cubans in Puerto Rico is consequently not only a history of people who left one island and established their lives on another. It is also a history of the relationships through which Cuba and Puerto Rico remained connected, the meanings attached to those connections, and the forms of remembrance that made particular experiences visible across time. Understanding this history requires preserving the plurality of those experiences without dissolving the political, institutional, and material differences that shaped them. Community memory emerges not as a completed inheritance, but as a continuing historical process through which belonging is remembered, practiced, interpreted, and contested."
+          "text": "For those who left Cuba, Puerto Rico could become the place from which the island of their birth was remembered. For their children and grandchildren, Puerto Rico could also become the place where their earliest memories of being Cuban began."
         }
       ],
       "align": "justify"
     },
     {
-      "type": "heading-two",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "heading-two",
-      "children": [
-        {
-          "text": "Principal Sources Referenced"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Bonilla, Natalia, director. "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". 2013. "
-        },
-        {
-          "text": "YouTube",
-          "italic": true
-        },
-        {
-          "text": ", uploaded by MictilBrand Studios, 30 July 2017, "
-        },
-        {
-          "type": "link",
-          "url": "https://www.youtube.com/watch?v=j0a52tQ5sls",
-          "children": [
-            {
-              "text": "https://www.youtube.com/watch?v=j0a52tQ5sls"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Círculo Cubano de Puerto Rico. "
-        },
-        {
-          "text": "Reglamento",
-          "italic": true
-        },
-        {
-          "text": ". Revised 2005."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Díaz, Jesús, director. "
-        },
-        {
-          "text": "55 hermanos",
-          "italic": true
-        },
-        {
-          "text": ". Instituto Cubano del Arte e Industria Cinematográficos, 1978. "
-        },
-        {
-          "text": "YouTube",
-          "italic": true
-        },
-        {
-          "text": ", “55 hermanos--parte 1,” "
-        },
-        {
-          "type": "link",
-          "url": "https://youtu.be/-2DqEw7moCg",
-          "children": [
-            {
-              "text": "https://youtu.be/-2DqEw7moCg"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Duany, Jorge. “Caribbean Migration to Puerto Rico: A Comparison of Cubans and Dominicans.” "
-        },
-        {
-          "text": "International Migration Review",
-          "italic": true
-        },
-        {
-          "text": ", vol. 26, no. 1, 1992, pp. 46–66."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Duany, Jorge. “Inmigración de cubanos y dominicanos a Puerto Rico.” "
-        },
-        {
-          "text": "EnciclopediaPR",
-          "italic": true
-        },
-        {
-          "text": ", updated 12 May 2021."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Levitt, Peggy, and Nina Glick Schiller. “Conceptualizing Simultaneity: A Transnational Social Field Perspective on Society.” "
-        },
-        {
-          "text": "International Migration Review",
-          "italic": true
-        },
-        {
-          "text": ", vol. 38, no. 3, 2004, pp. 1002–39."
+          "text": "",
+          "bold": true
         }
       ]
     },
@@ -853,7 +645,7 @@
   "slug": "ix-beyond-a-single-story-cuban-migration-and",
   "created_at": "2026-11-06T14:27:05.368Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:44:21.281Z",
+  "updated_at": "2026-12-14T14:24:11.310Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
