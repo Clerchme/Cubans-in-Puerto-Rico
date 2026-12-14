@@ -99,10 +99,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "A"
-        },
-        {
-          "text": "ssociational Life before and after the Cuban Revolution",
+          "text": "1. Associational Life before and after the Cuban Revolution",
           "bold": true
         }
       ]
@@ -339,10 +336,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "C"
-        },
-        {
-          "text": "asa Cuba: Cultural Transmission in the Documentary",
+          "text": "2. Casa Cuba: Cultural Transmission in the Documentary",
           "bold": true
         }
       ]
@@ -541,7 +535,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The Fiftieth Anniversary: Commemoration as Institutional Self-Representation",
+          "text": "3. The Fiftieth Anniversary: Commemoration as Institutional Self-Representation",
           "bold": true
         }
       ]
@@ -595,48 +589,6 @@
           "text": "The anniversary is important not merely because it establishes a date, but because commemoration creates an occasion for narrating continuity. The passage of fifty years becomes meaningful through the decision to celebrate it, organize an event, and produce a publication intended to represent the institution publicly. An anniversary does not preserve a complete history. It organizes a relationship between the past and the present from the perspective of those participating in the commemoration. The publication can therefore be approached as evidence of an institutional effort to make continuity visible, while the precise selection of people, events, and symbols represented within its pages requires direct examination of the printed content."
         }
       ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "[INSERT FIGURE 1 — COVER OF THE 1999 FIFTIETH-ANNIVERSARY PUBLICATION]"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Figure 1. 50 aniversario. Círculo Cubano de Puerto Rico. Commemorative publication associated with the fiftieth-anniversary celebration of May 21, 1999, San Juan Hotel & Casino, Isla Verde, Puerto Rico. El Nuevo Día, 1999. Latin American Ephemera Collection, Princeton University Library Digital Collections. Rights status: Copyright Not Evaluated. Original archival record: ",
-          "italic": true
-        },
-        {
-          "type": "link",
-          "url": "https://digital-collections.princeton.edu/i/50-aniversario-c%C3%ADrculo-cubano-puert/item/95dcc859-c115-471a-98f7-d0f77faf90ca",
-          "children": [
-            {
-              "text": "https://digital-collections.princeton.edu/i/50-aniversario-c%C3%ADrculo-cubano-puert/item/95dcc859-c115-471a-98f7-d0f77faf90ca",
-              "italic": true
-            }
-          ]
-        },
-        {
-          "text": ".",
-          "italic": true
-        }
-      ],
-      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -706,7 +658,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The Cuban Carnival and Public Recognition in Puerto Rico",
+          "text": "4. The Cuban Carnival and Public Recognition in Puerto Rico",
           "bold": true
         }
       ],
@@ -824,34 +776,6 @@
       "align": "justify",
       "children": [
         {
-          "text": "[OPTIONAL FIGURE 2 — DOCUMENTARY IMAGE OF CASA CUBA OR THE CÍRCULO CUBANO PREMISES]"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Figure 2. Casa Cuba, the social premises of the Círculo Cubano de Puerto Rico in Isla Verde, Carolina. Contemporary image, if reproduced with appropriate permission and a verified date and photographer. The image would document the physical setting of associational activity, rather than the appearance of the premises in 1949, 1999, or 2009.",
-          "italic": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
           "text": "The distinction between a contemporary photograph of the premises and dated records of historical activities is necessary. An image may show the material environment in which an association operates, but architectural continuity cannot be assumed across decades without additional evidence. The relationship between space and memory must therefore be reconstructed through sources that establish how particular activities occurred within that setting at identifiable moments."
         }
       ]
@@ -871,7 +795,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Institutional Memory and the Limits of Community Representation",
+          "text": "5. Institutional Memory and the Limits of Community Representation",
           "bold": true
         }
       ]
@@ -1022,14 +946,6 @@
       "children": [
         {
           "text": "Works Cited"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -1246,6 +1162,6 @@
   "slug": "v-making-community-associational-life-and-in",
   "created_at": "2026-11-06T12:50:13.369Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-05T19:48:58.552Z",
-  "updated_by": "raymondhyser"
+  "updated_at": "2026-12-14T08:31:36.217Z",
+  "updated_by": "Clerchme"
 }
