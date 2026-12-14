@@ -1,12 +1,10 @@
 {
   "content": [
     {
-      "type": "paragraph",
+      "type": "heading-two",
       "children": [
         {
-          "italic": true,
-          "text": "",
-          "bold": true
+          "text": "The Círculo Cubano, Casa Cuba, and the Public Construction of Belonging"
         }
       ],
       "align": "justify"
@@ -15,81 +13,21 @@
       "type": "paragraph",
       "children": [
         {
-          "italic": true,
-          "text": "The Círculo Cubano, Casa Cuba, and the Public Construction of Belonging",
-          "bold": true
-        }
-      ],
-      "align": "center"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
+          "text": "In April 1980, Cuquita Yanes, social director of the Círculo Cubano de Puerto Rico, described the participation of younger generations in the cultural life of the association. In an interview published in "
+        },
         {
-          "italic": true,
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
+          "text": "Réplica de Puerto Rico",
+          "italic": true
+        },
         {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The family narratives examined in the preceding section illuminate how memories of Cuba are communicated, interpreted, and sometimes contested across generations. Yet the transmission of belonging also takes place beyond domestic relationships. Associations, social clubs, cultural celebrations, and commemorative publications create settings in which individuals encounter others who recognize particular experiences, traditions, or interpretations of a shared past. These organized spaces can sustain relationships that extend beyond individual households, giving cultural memory a public form. At the same time, their activities involve decisions about membership, representation, and the versions of history considered worthy of preservation. Community formation must therefore be understood not simply as the continuation of cultural attachments after migration, but as a social and institutional process through which particular forms of belonging become visible and authoritative."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The Círculo Cubano de Puerto Rico offers an especially productive setting for examining these processes. Its institutional history precedes the Cuban Revolution of 1959, while its subsequent development became connected to the experiences of migrants who established their lives in Puerto Rico during the postrevolutionary decades. The documentary "
+          "text": ", she recalled that young people had assumed responsibility for organizing carnival groups and had participated in selecting the orchestras that performed at the club (Castro Albizu 15). Decades later, in Natalia Bonilla's documentary "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " introduces Casa Cuba as a space where Cuban traditions are sustained and transmitted across generations. Read alongside the association's regulations, its fiftieth-anniversary publication, and records of public recognition in Puerto Rico, this audiovisual representation opens a broader question: how did an institution organized around sociability, cultural participation, and shared national references come to participate in the construction of collective memory? Addressing that question requires distinguishing the existence of an association from the diversity of people who might identify with the community it seeks to represent."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", the presence of grandparents, parents, and grandchildren at Casa Cuba becomes an occasion to reflect on the preservation of Cuban traditions and the extent to which subsequent generations might consider themselves Cuban. Read together, these accounts raise a question about the relationship between cultural participation and the recognition of belonging. Who acquires the authority to define Cuban identity when the responsibility for sustaining its cultural practices passes between generations?"
         }
       ],
       "align": "justify"
@@ -99,20 +37,27 @@
       "align": "justify",
       "children": [
         {
-          "text": "1. Associational Life before and after the Cuban Revolution",
-          "bold": true
+          "text": ""
         }
       ]
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "bold": true,
-          "text": ""
+          "text": "The Círculo Cubano de Puerto Rico offers an especially productive setting for examining these processes. Its institutional history precedes the Cuban Revolution of 1959, while its subsequent development became connected to the experiences of migrants who established their lives in Puerto Rico during the postrevolutionary decades. The association's regulations, commemorative publications, newspaper interviews, and audiovisual representations reveal how cultural memory acquired a public dimension through the organization of social life. They also illuminate the distinctions between membership in an institution, participation in its activities, and identification with the wider Cuban community in Puerto Rico."
         }
-      ]
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "1. Associational Life before and after the Cuban Revolution"
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -125,16 +70,7 @@
           "italic": true
         },
         {
-          "text": ", art. 2). This chronology is significant because it locates the institution within an earlier history of Cuban presence on the island. The association existed before the political rupture that would later become central to many public narratives of Cuban exile. Its subsequent history consequently raises questions about institutional continuity, changing membership, and the reinterpretation of an existing social space under new historical circumstances."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", art. 2). As the earlier discussion of Cuban migration to Puerto Rico established, the association was already in existence when the revolutionary transformations altered the circumstances under which Cubans left the island. Its subsequent history invites consideration of how an established institution accommodated changing migration experiences and understandings of national belonging."
         }
       ],
       "align": "justify"
@@ -144,7 +80,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The registration date, however, establishes only one dimension of institutional history. It does not demonstrate that the association retained an unchanged social constituency, organizational culture, or political orientation throughout the following decades. Members who participated before 1959 inhabited a different political world from those who arrived after the revolutionary transformations. Changes in migration, occupational opportunities, family formation, and relations between Cuba and the United States could affect the meanings attached to participation in the organization. The distinction between an institution's legal continuity and the historical transformation of its social composition is therefore essential. An association may preserve its name and formal existence while the experiences through which members understand its purposes change substantially."
+          "text": ""
         }
       ]
     },
@@ -152,84 +88,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "José A. Cobas and Jorge Duany's "
-        },
-        {
-          "text": "Cubans in Puerto Rico: Ethnic Economy and Cultural Identity",
-          "italic": true
-        },
-        {
-          "text": " provides a sociological framework for situating this institutional development within the wider history of Cuban settlement. Their research examines the economic incorporation and cultural identification of Cuban migrants, emphasizing the particular social conditions of Puerto Rico rather than assuming that experiences associated with Miami offer a model for the entire diaspora. Duany's subsequent comparative study likewise identifies patterns of occupational incorporation, cultural interaction, and intermarriage that distinguish the Cuban population in Puerto Rico from more institutionally concentrated communities elsewhere (“Cuban Communities” 93–96). These findings complicate the notion that a separate ethnic institution necessarily indicates social isolation from the surrounding society."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Associational participation and incorporation into Puerto Rican life could develop simultaneously. Members might maintain cultural references associated with Cuba while participating in professional networks, economic activities, friendships, and family relationships extending across Cuban and Puerto Rican social environments. The organization itself could provide a setting for such encounters. Nevertheless, the existence of a club cannot establish the extent to which all Cuban migrants participated in its activities or identified with its public positions. Institutional evidence describes a particular form of organized sociability within a broader population whose experiences, resources, and affiliations were not uniform."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Membership, Cultural Preservation, and Institutional Boundaries"
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The Círculo Cubano's 2005 regulations make clear that the association's stated purposes extended beyond recreation. They identify cultural, artistic, sporting, economic, and charitable activities, while emphasizing friendship between Cubans and Puerto Ricans. The document also expresses an explicit commitment to preserving references to Cuba among generations born and raised outside the country (Círculo Cubano, "
+          "text": "The introductory acknowledgments to the 2005 regulations provide evidence of this institutional transformation. The board of directors explained that the revision updated regulations dating from 1979 and incorporated amendments approved through assemblies and referendums over the preceding twenty-five years. Although the organization retained much of its earlier administrative structure, its governing documents underwent successive revisions in response to changes within the institution (Círculo Cubano, "
         },
         {
           "text": "Reglamento",
           "italic": true
         },
         {
-          "text": ", secs. 2-01–2-06). These provisions bring sociability and national remembrance into the same institutional framework. Recreational activities are not necessarily separate from cultural transmission; they can provide recurring occasions for participants to encounter symbols, narratives, and relationships associated with Cuba."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", “Reconocimiento”). The distinction between institutional continuity and historical change becomes particularly important when interpreting declarations of political allegiance and cultural responsibility written several decades after the association's establishment."
         }
       ],
       "align": "justify"
@@ -239,7 +105,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The emphasis on younger generations makes the preservation of belonging an organized objective rather than an assumed consequence of family descent. Children and grandchildren may encounter Cuban traditions within households, but an association can provide additional opportunities for learning and participation. Celebrations, social gatherings, and cultural events establish occasions on which particular practices are recognized as expressions of Cuban heritage. Such activities can connect people whose relationships to Cuba differ according to age, migration history, and everyday experience. Their significance lies partly in this interaction: cultural continuity requires participation in the present, even when participants orient their activities toward preserving references to the past."
+          "text": ""
         }
       ]
     },
@@ -247,7 +113,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "José A. Cobas and Jorge Duany's "
+        },
+        {
+          "text": "Cubans in Puerto Rico: Ethnic Economy and Cultural Identity",
+          "italic": true
+        },
+        {
+          "text": " provides a sociological framework for situating this institutional development within the wider history of Cuban settlement. Their research examines the economic incorporation and cultural identification of Cuban migrants, emphasizing the particular social conditions of Puerto Rico. Duany's subsequent comparative study situates the Cuban presence in Puerto Rico within a geographically diverse diaspora, drawing attention to the occupational and economic circumstances that characterized Cuban settlement in metropolitan San Juan (“Cuban Communities” 94–96)."
         }
       ],
       "align": "justify"
@@ -257,7 +130,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Jan Assmann's account of cultural memory helps explain why these activities matter. Unlike memories sustained primarily through informal communication, cultural memory develops through organized practices and forms of representation that allow groups to maintain references to a shared past across changing circumstances (128–30). Institutional commemorations, cultural events, and publications participate in this process by giving remembrance recognizable settings and recurring occasions. Their continued relevance depends on people organizing, attending, interpreting, and transmitting them. Cultural memory, from this perspective, is neither an automatic inheritance nor the simple survival of traditions unchanged by migration."
+          "text": ""
         }
       ]
     },
@@ -265,32 +138,32 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Associational participation and incorporation into Puerto Rican life could develop simultaneously. Members might maintain cultural references associated with Cuba while participating in professional networks, economic activities, friendships, and family relationships extending across Cuban and Puerto Rican social environments. The Círculo Cubano itself became one of the settings in which those relationships could develop. Its institutional history consequently belongs both to the history of Cuban migration and to the social history of Puerto Rico."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "2. Membership, Cultural Preservation, and Institutional Boundaries"
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": "The association's official objectives also reveal a political dimension. The 2005 regulations describe the preservation of Cuban national traditions alongside an explicitly anticommunist commitment and the aspiration for political transformation in Cuba (Círculo Cubano, "
+          "text": "The Círculo Cubano's 2005 regulations make clear that the association's stated purposes extended beyond recreation. They identify cultural, artistic, sporting, economic, and charitable activities, while emphasizing friendship between Cubans and Puerto Ricans. Among its objectives, the association proposed to maintain “la imagen de la Patria lejana” and make it known to generations born and raised outside Cuba (Círculo Cubano, "
         },
         {
           "text": "Reglamento",
           "italic": true
         },
         {
-          "text": ", sec. 2-07). This language must be understood as part of the institution's declared position at the time of the revision. It cannot establish that the organization held an identical program when it was registered in 1949, nor does it demonstrate that every person who attended its events shared the same political interpretation. Nevertheless, the provision is historically significant because it connects cultural remembrance to a specific account of Cuban political history."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", sec. 2-05). The language of distance is particularly significant. For members who had lived in Cuba, the homeland might evoke personal experiences of places, relationships, and everyday practices. For descendants born elsewhere, the image of that homeland would depend partly on the accounts and cultural representations made available to them."
         }
       ],
       "align": "justify"
@@ -300,7 +173,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The organization also established formal boundaries around participation. Its regulations expressed an interest in welcoming Cubans, Puerto Ricans, and people of other nationalities, but admission to membership required the recommendation of existing members and approval through institutional procedures. Articles 17–20 specified endorsement by two active members and a secret vote of the board, with two opposing votes sufficient to reject an application. These provisions distinguish the aspiration to cultivate social relationships from the formal authority to determine who could become a member. They do not prove that particular applicants experienced exclusion. They establish that participation in the association was regulated through institutional decisions rather than determined simply by Cuban origin or cultural identification."
+          "text": ""
         }
       ]
     },
@@ -308,7 +181,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Jan Assmann's account of cultural memory helps explain why these activities matter. Cultural memory acquires continuity through practices, symbols, and forms of representation that groups organize around selected references to their past (128–30). The Círculo Cubano's commitment to younger generations placed the preservation of national memory among its institutional responsibilities. Decisions about which anniversaries to commemorate, which traditions to cultivate, and which historical figures to honor consequently acquired significance for the education of generations whose experiences of Cuba differed from those of their relatives."
         }
       ],
       "align": "justify"
@@ -318,35 +191,6 @@
       "align": "justify",
       "children": [
         {
-          "text": "This distinction complicates the relationship between community and representation. An organization can promote a collective sense of belonging while maintaining procedures through which access, authority, and participation are differentiated. Its membership may therefore constitute one historically specific social formation rather than an inclusive reflection of everyone who claims Cuban identity in Puerto Rico. To understand its role in community life, we must consider both the practices that create opportunities for affiliation and the organizational structures through which those opportunities are governed."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "2. Casa Cuba: Cultural Transmission in the Documentary",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
           "text": ""
         }
       ]
@@ -355,14 +199,125 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The relationship between institutional objectives and lived experiences becomes visible in a sequence of "
+          "text": "The association's official objectives also reveal a political dimension. The 2005 regulations describe the preservation of Cuban national traditions alongside an explicitly anticommunist commitment and the aspiration for political transformation in Cuba (Círculo Cubano, "
         },
         {
-          "text": "Ecos del Exilio",
+          "text": "Reglamento",
           "italic": true
         },
         {
-          "text": "devoted to Casa Cuba. Participants describe the preservation of Cuban customs and the relationships among grandparents, parents, children, and grandchildren who encounter those practices within the association's activities. The sequence presents cultural continuity as something people attempt to sustain through organized participation rather than something guaranteed by family ancestry alone (Bonilla 00:26:44–00:28:13)."
+          "text": ", sec. 2-07). The proximity of these objectives within the document connects the commemoration of patriotic dates and national heroes to a particular interpretation of Cuba's political history. Such language documents the position articulated in the revised regulations. Its application to the association's earlier history requires caution, particularly given the eleven years separating its registration from the revolutionary government's consolidation of power."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The regulations also express an interest in facilitating the admission of people of different nationalities, with particular emphasis on Puerto Ricans (Círculo Cubano, "
+        },
+        {
+          "text": "Reglamento",
+          "italic": true
+        },
+        {
+          "text": ", sec. 2-08). Admission nevertheless remained subject to institutional procedures. Articles 17–20 specified endorsement by two active members and a secret vote of the board, with two opposing votes sufficient to reject an application."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A further distinction appears in the provisions governing employment. Article 113-01 expressly prohibits employees of the Círculo Cubano from becoming members of the institution. People whose labor contributed to the daily operation of Casa Cuba therefore occupied a different formal position from those entitled to membership. The provision raises questions about the relationship between labor, participation, and institutional authority. Establishing how employees experienced these distinctions would require evidence extending beyond the regulations themselves."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The boundaries of an association thus acquire historical significance alongside the relationships it makes possible. Cuban origin, cultural identification, employment, and formal membership could each establish a different relationship to Casa Cuba. The distinction becomes particularly revealing when the documentary turns to the experiences of families who gathered there."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "3. Casa Cuba: Cultural Transmission in the Documentary"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Casa Cuba is the name given to the property of the Círculo Cubano de Puerto Rico. Articles 109–112 of its regulations establish the relationship between the association, its physical premises, and the administration of those facilities (Círculo Cubano, "
+        },
+        {
+          "text": "Reglamento",
+          "italic": true
+        },
+        {
+          "text": ", arts. 109–112). Within the documentary, the name acquires a more intimate significance through the accounts of participants who associate the space with encounters among generations of Cuban families."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In the following sequence of "
+        },
+        {
+          "text": "Ecos del Exilio",
+          "italic": true
+        },
+        {
+          "text": ", participants reflect on the presence of grandparents, children, and grandchildren at Casa Cuba and on the efforts to maintain Cuban customs among younger generations. Toward the end of the sequence, one interviewee questions whether descendants can be considered fully Cuban, introducing a disagreement about the relationship between cultural inheritance and national identification (Bonilla 00:26:44–00:28:13)."
         }
       ],
       "align": "justify"
@@ -401,26 +356,6 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Casa Cuba: Keeping Traditions Alive across Generations.” Existing AVAnnotate annotation."
-        }
       ],
       "align": "justify"
     },
@@ -428,7 +363,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The placement of this sequence within the documentary deserves attention. It follows reflections on personal and generational identification and precedes a discussion of the importance of allowing children to feel at home in Puerto Rico. Between these accounts, Casa Cuba occupies a space where family relationships become part of a broader conversation about the future of Cuban cultural identity. The documentary brings the question of what parents communicate to their children into contact with the expectations that a community may develop for its descendants."
         }
       ],
       "align": "justify"
@@ -438,14 +373,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The association's regulations identify Casa Cuba as the name of its property and principal social space, placing the institution's cultural activities within a concrete material setting (Círculo Cubano, "
-        },
-        {
-          "text": "Reglamento",
-          "italic": true
-        },
-        {
-          "text": ", arts. 109–112). This distinction is important: Casa Cuba should not be treated as an entirely separate organization from the Círculo Cubano de Puerto Rico. The property provided a location for the forms of sociability and cultural participation promoted by the association. Its social significance nevertheless extended beyond its physical facilities, since the activities conducted there created opportunities for people to interpret what maintaining a Cuban connection meant within their lives in Puerto Rico."
+          "text": ""
         }
       ]
     },
@@ -453,7 +381,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The interviewee's assessment near the end of the fragment is especially revealing when read alongside the association's declared commitment to younger generations. The regulations imagine descendants as recipients of a cultural inheritance whose preservation forms part of the institution's mission. The testimony introduces uncertainty about the degree of recognition available to those who receive that inheritance. How might younger participants understand their relationship to Cuba when their familiarity with Cuban traditions coexists with judgments that reserve fuller forms of national identification for people who experienced life on the island?"
         }
       ],
       "align": "justify"
@@ -463,7 +391,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The documentary's attention to generational interaction reveals how preservation depends on relationships among people with different experiences of Cuba. For participants who remember living on the island, a celebration or cultural practice may evoke experiences associated with an earlier home. Descendants born or raised in Puerto Rico may encounter the same activity as a family tradition, an expression of cultural ancestry, or an opportunity for social participation. These meanings can coexist within a shared event without being identical. The institution creates a setting for interaction, but it cannot ensure that participants assign the same significance to what they experience."
+          "text": ""
         }
       ]
     },
@@ -471,87 +399,22 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The question also concerns the historical position from which cultural authenticity is assessed. A person who remembers Cuba before migration possesses a relationship to the country that descendants cannot reproduce through participation in commemorations or social gatherings. Yet those descendants develop experiences of Cuban cultural life in Puerto Rico that are themselves historically significant. Their memories may include family celebrations, friendships, music, and encounters at Casa Cuba. For them, the history of Cuban belonging may begin in Puerto Rico."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "4. The Fiftieth Anniversary: Commemoration as Institutional Self-Representation"
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "A particularly revealing tension emerges when a participant questions whether younger generations can be regarded as fully Cuban. The statement appears within a discussion of efforts to preserve traditions, making it possible to distinguish cultural transmission from the recognition of belonging. Encouraging descendants to participate in practices identified as Cuban does not necessarily mean recognizing their interpretations as equivalent to those of people who lived in Cuba. The speaker's assessment identifies one position within the documentary, not a definition accepted by the entire association. Its significance lies in making visible the boundaries that can emerge even within projects explicitly dedicated to transmitting heritage."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "This tension extends the argument developed in the preceding section. Family memory can introduce younger generations to experiences they did not witness, while institutional activities can provide public occasions for sustaining those connections. Yet the transmission of knowledge and practice does not determine who possesses the authority to define cultural authenticity. A descendant may learn songs, participate in celebrations, or maintain relationships with Cuban relatives without reproducing an earlier generation's political or emotional understanding of the country. The question is therefore not whether traditions survive unchanged, but how their meaning develops through participation among people whose relationships to Cuba are historically different."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The documentary also reveals a problem of representation. Selected interviews communicate how particular participants understand Casa Cuba, but the sequence cannot independently establish the experiences of every member, employee, family, or visitor. The institution's regulations provide evidence of formal objectives; the audiovisual testimony provides evidence of narrated experiences and judgments; neither source can substitute for the other. Reading them together allows us to investigate the relationship between institutional intentions and the meanings individuals give to their participation without treating either as a comprehensive account of community life."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "3. The Fiftieth Anniversary: Commemoration as Institutional Self-Representation",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": "A different dimension of this institutional history appears in a publication commemorating the Círculo Cubano de Puerto Rico's fiftieth anniversary. Preserved in Princeton University Library's Latin American Ephemera Collection, the eight-page publication was issued by "
@@ -561,7 +424,7 @@
           "italic": true
         },
         {
-          "text": " in connection with a celebration held on May 21, 1999, at the San Juan Hotel & Casino in Isla Verde. Its existence provides documentary evidence of a public commemorative occasion and of the production of printed material associated with the organization's institutional history ("
+          "text": " in connection with the anniversary celebration announced for May 21, 1999, at the San Juan Hotel & Casino in Isla Verde ("
         },
         {
           "text": "50 aniversario",
@@ -570,13 +433,23 @@
         {
           "text": ")."
         }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
       ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The cover reproduced earlier in this essay brings the Cuban flag into visual proximity with historical photographs and the prominently displayed numeral fifty. The arrangement invites readers to interpret the history of the association through the relationship between national identification, collective experience, and the passage of time. The flag provides a recognizable reference to Cuba, while the photographs situate the commemoration within the social history of an institution established in Puerto Rico."
         }
       ],
       "align": "justify"
@@ -586,7 +459,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The anniversary is important not merely because it establishes a date, but because commemoration creates an occasion for narrating continuity. The passage of fifty years becomes meaningful through the decision to celebrate it, organize an event, and produce a publication intended to represent the institution publicly. An anniversary does not preserve a complete history. It organizes a relationship between the past and the present from the perspective of those participating in the commemoration. The publication can therefore be approached as evidence of an institutional effort to make continuity visible, while the precise selection of people, events, and symbols represented within its pages requires direct examination of the printed content."
+          "text": ""
         }
       ]
     },
@@ -594,7 +467,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The choice of 1949 as the beginning of the commemorative narrative carries particular historical significance. By celebrating fifty years of institutional existence in 1999, the association publicly incorporated a decade preceding the Cuban Revolution into its account of collective continuity. The anniversary established a chronology capable of encompassing members whose migration histories and political experiences differed considerably. Within that chronology, the institution itself provided a point of connection across historical transformations."
         }
       ],
       "align": "justify"
@@ -604,7 +477,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The publication's value as historical evidence must be distinguished from its capacity to represent the wider community. Institutional anniversaries commonly give prominence to achievements, continuity, and collective recognition, but those general expectations cannot determine the specific content of this source without examining its pages. The verified archival record identifies the document, date, publisher, and commemorative occasion. A detailed interpretation of particular photographs, textual passages, or editorial decisions would require direct inspection of those elements. This methodological distinction prevents a commemorative source from becoming evidence for claims it has not yet been shown to support."
+          "text": ""
         }
       ]
     },
@@ -612,7 +485,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Commemoration also involved decisions about how the association would enter the historical record. The production of a printed publication allowed the anniversary to circulate beyond the immediate setting of the celebration. Its subsequent preservation in Princeton's collections extended the document's availability to readers who had no personal experience of the institution. A publication prepared for a particular commemorative occasion thereby became a source through which later generations could investigate the history of Cuban associational life in Puerto Rico."
         }
       ],
       "align": "justify"
@@ -622,54 +495,6 @@
       "align": "justify",
       "children": [
         {
-          "text": "The publication nevertheless allows us to examine the conditions under which organized community life acquires a public record. Unlike a family story that may circulate primarily through conversation, a printed anniversary program is designed to reach an audience beyond the immediate participants in its production. It can remain available to readers who did not attend the celebration, including later generations and researchers. Its preservation within a university collection gives it a further historical life, allowing an event organized for one community at a particular moment to become accessible within an international research archive."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The survival of this material also raises questions about the relationship between documentation and historical visibility. An association capable of organizing commemorative events and producing publications may leave records that are more readily identifiable than the experiences of Cuban residents who did not participate in such institutions. The resulting archive can preserve important evidence while offering an uneven view of the population. Its contents must therefore be read as records of particular social relationships, resources, and representational decisions, rather than treated automatically as a comprehensive account of Cuban life in Puerto Rico."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "4. The Cuban Carnival and Public Recognition in Puerto Rico",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
           "text": ""
         }
       ]
@@ -678,197 +503,32 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Public recognition of the Círculo Cubano's activities extended beyond its own publications. On April 27, 2009, the Senate of Puerto Rico considered and approved Senate Resolution 369, which congratulated the association's leadership and membership on the occasion of its forty-first Cuban Carnival, scheduled for May 2, 2009, in Isla Verde, Carolina ("
+          "text": "The survival of this material also raises questions about the relationship between documentation and historical visibility. An association capable of organizing commemorative events and producing publications may leave records that are more readily identifiable than the experiences of Cuban residents who did not participate in such institutions. The visibility of the Círculo Cubano within the archive reflects, in part, its capacity to organize and document its own history. Recovering other experiences of Cuban settlement requires attention to sources produced beyond its institutional boundaries."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "5. The Cuban Carnival, Women's Organizational Work, and Youth Participation"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Nearly two decades before the fiftieth-anniversary celebration, an interview published in "
         },
         {
-          "text": "Diario de sesiones",
+          "text": "Réplica de Puerto Rico",
           "italic": true
         },
         {
-          "text": " 3155–56). The resolution described the institution's connection to Cuban cultural traditions and recognized the work involved in organizing the celebration. It also identified different locations in Puerto Rico where previous editions of the carnival had been presented, including the Roberto Clemente Coliseum, the Pedrín Zorrilla Coliseum, and the association's premises."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "This legislative recognition provides evidence of a different relationship between an immigrant association and the surrounding society. Whereas the 1999 commemorative publication concerns the institution's presentation of its own history, the 2009 resolution records an act of recognition by a Puerto Rican governmental body. The Senate's ceremonial language associated the carnival with the preservation of Cuban culture and with memories of a homeland left behind. Such statements do not constitute an independent survey of participants or public opinion. They reveal how a particular institution and its activities were represented within an official Puerto Rican setting."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The carnival also demonstrates how organized cultural practices can move beyond a single social club. The locations identified in the legislative record indicate that the celebration was not confined exclusively to the association's premises. Its public presentation created opportunities for cultural practices associated with Cuba to become visible within broader Puerto Rican spaces. The record does not establish the demographic composition of audiences or the interpretations individual spectators assigned to the event. It does, however, document a history of public cultural activity and formal recognition that places the Círculo Cubano within the institutional and civic life of Puerto Rico."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Celebration becomes historically consequential through this combination of participation, visibility, and repetition. Cultural events involve practical work: selecting activities, organizing resources, coordinating participants, and maintaining facilities or relationships through which a public occasion becomes possible. These activities may be experienced as recreation, cultural expression, social responsibility, or an affirmation of historical continuity. Their meanings cannot be reduced to one purpose. A carnival can provide entertainment while also allowing an association to communicate its understanding of Cuban identity and its place in Puerto Rican society."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The 2009 resolution also illustrates the need to distinguish recognition from representation. Public acknowledgement by the Senate establishes that the association's work was sufficiently visible to become the subject of legislative celebration. It does not demonstrate that the Círculo Cubano represented every Cuban residing in Puerto Rico or that its activities encompassed all forms of Cuban cultural expression. The document confirms one relationship between an organized association and the governmental institutions of the society in which it operated. The wider diversity of Cuban experiences remains a separate historical question."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The distinction between a contemporary photograph of the premises and dated records of historical activities is necessary. An image may show the material environment in which an association operates, but architectural continuity cannot be assumed across decades without additional evidence. The relationship between space and memory must therefore be reconstructed through sources that establish how particular activities occurred within that setting at identifiable moments."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "5. Institutional Memory and the Limits of Community Representation",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Taken together, the Círculo Cubano's regulations, its commemorative publication, the legislative recognition of its carnival, and the audiovisual representation of Casa Cuba illuminate different aspects of organized community life. The regulations establish the association's formal objectives, governance, and membership procedures. The anniversary publication documents an occasion of institutional commemoration. The Senate's resolution records public acknowledgement of a recurring cultural event. The documentary preserves particular participants' interpretations of cultural transmission and belonging. Their evidentiary value lies partly in the differences among them: each source records a distinct relationship between social experience and public representation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "These differences also complicate the concept of collective memory. Institutions can provide continuity by organizing occasions on which people encounter shared references to the past, but that continuity does not require every participant to remember Cuba in the same way. For some, an association may offer opportunities to recreate familiar cultural practices; for others, it may provide access to a family history they did not experience directly. Political commitments may shape the institution's official program without exhausting the meanings of cultural participation. The boundaries established through membership and the judgments expressed about younger generations further reveal that recognition within a community can be negotiated and contested."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The history of the Círculo Cubano therefore cannot be reduced either to a celebratory narrative of cultural preservation or to a simple account of institutional exclusion. Its documented activities created opportunities for sociability and public cultural expression, while its rules established particular conditions for participation and its official declarations articulated a historically situated political orientation. These dimensions must be examined together. The association operated within the Puerto Rican society in which its members made their lives, and its public activities participated in relationships extending beyond the Cuban migrants who established or joined it."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The institution's historical record also reminds us that organized community memory is selective without necessarily being deliberately deceptive. A celebration records what its organizers chose to recognize on a particular occasion; a regulation describes formal expectations; a documentary presents selected voices. The absence of an experience from one source does not establish that it was excluded intentionally, nor does a publicly expressed institutional position determine the private beliefs of every participant. Historical interpretation becomes more rigorous when these different levels of evidence remain distinguishable."
+          "text": "offered a glimpse into the work involved in sustaining the association's social activities. On April 16, 1980, journalist Lázaro Castro Albizu interviewed Cuquita Yanes, who was then serving as social director of the Círculo Cubano de Puerto Rico. Discussing her interest in continuing in office, Yanes described the responsibilities associated with organizing celebrations and securing the participation of members and their families (Castro Albizu 15)."
         }
       ],
       "align": "justify"
@@ -886,7 +546,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Through the Círculo Cubano and Casa Cuba, Cuban belonging in Puerto Rico emerges as an organized practice shaped by spaces, social relationships, governance, commemoration, and encounters among generations. The association's pre-1959 foundation complicates accounts that locate Cuban community formation exclusively in the revolutionary exodus, while its later activities demonstrate how new migration histories could enter an existing institutional setting. At the same time, the documentary's generational disagreements reveal that preserving cultural traditions does not settle the question of who can define Cuban identity or how those traditions should be understood."
+          "text": "Her account provides an opportunity to examine the organizational responsibilities assumed by women within the association. Yanes described activities that included carnivals, debutante presentations, fashion shows, and parties for younger participants. Some required several months of preparation. Her testimony draws attention to the considerable investment of time and coordination behind occasions remembered primarily for their festive character. As social director, Yanes participated in decisions that shaped the cultural experiences available to members and their children. Her position also gave her a public voice through which to explain and defend that work within the community."
         }
       ],
       "align": "justify"
@@ -904,7 +564,122 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "This institutional dimension extends the central argument of the essay. Cuban communities in Puerto Rico did not emerge simply from a common departure or from the preservation of an unchanged national culture. Their forms of association developed through historically specific relationships between migrants, descendants, organizations, and the Puerto Rican society in which they lived. Community memory acquired public visibility through those relationships, but it remained open to disagreement and reinterpretation. The next section examines how such differences become particularly consequential when questions of political allegiance, travel to Cuba, and the possibility of return enter the discussion of belonging."
+          "text": "The interview is particularly revealing in its discussion of the Cuban carnival. Expressing gratitude for the contributions of younger participants, Yanes recalled that “la mayoría de las comparsas fueron integradas y dirigidas por esa juventud” (Castro Albizu 15). Her description attributes responsibility for both participation and leadership to young people. The organization of the comparsas required members of a younger generation to assume an active role in producing one of the association's public expressions of Cuban cultural life."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Young participants also influenced the musical environment of the association. According to Yanes, they had contributed to the selection of orchestras during the preceding two years. Among the musicians and ensembles she mentioned were Tommy Olivencia, Bobby Valentín, Ismael Miranda, and La Selecta (Castro Albizu 15). The presence of Puerto Rican musical figures within the social activities of a Cuban association offers a particularly revealing example of the cultural relationships that developed through settlement. The musical preferences of younger participants brought the contemporary cultural life of Puerto Rico into the spaces where Cuban traditions were cultivated."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The circumstances of the interview warrant consideration. Yanes was seeking another term in office and had an interest in presenting her organizational accomplishments favorably. Her account nevertheless identifies specific activities, responsibilities, and opportunities for participation that complicate an understanding of younger generations as passive recipients of cultural inheritance. The interview also preserves her own interpretation of what successful leadership within the association involved."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Read alongside "
+        },
+        {
+          "text": "Ecos del Exilio",
+          "italic": true
+        },
+        {
+          "text": ", the interview introduces a historical dimension to the documentary's discussion of generational belonging. In 1980, Yanes recognized young people as organizers whose decisions contributed to the success of the association's celebrations. Decades later, the documentary records uncertainty about the extent to which subsequent generations could claim a Cuban identity. Although the sources concern different historical moments and cannot be assumed to describe the same individuals, their juxtaposition reveals a distinction between the responsibilities entrusted to younger generations and the authority they may be granted to define their own cultural affiliations."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "6. Institutional Memory and the Limits of Community Representation"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The history of the Círculo Cubano de Puerto Rico brings into view the work through which a community establishes continuity across generations. Its members revised regulations, organized celebrations, administered shared facilities, and commemorated the institution's history. Women such as Cuquita Yanes assumed responsibilities for sustaining its social life, while younger participants contributed to the organization of cultural activities and influenced their content. Through these relationships, the association became a setting in which memories of Cuba developed alongside experiences acquired in Puerto Rico."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The distinction between the history of an institution and the history of a community remains essential. The Círculo Cubano articulated particular political commitments, established conditions for membership, and selected aspects of its past for public commemoration. Its records illuminate the experiences of people connected to those activities while leaving other relationships to Cuba less visible. Even within the association, participation in shared traditions could accommodate different understandings of national identification, historical responsibility, and belonging."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For descendants who grew up in Puerto Rico, the relationship to Cuba could develop through memories communicated by relatives, participation in cultural associations, and the interpretations they formed through their own experiences. A further question emerged when members of subsequent generations sought to encounter the country whose history they had inherited. What happened when the Cuba remembered within families and associations came into contact with the Cuba that younger generations could visit and experience for themselves? The following section examines this question through childhood displacement, the Antonio Maceo Brigade, and the changing meanings of return."
         }
       ],
       "align": "justify"
@@ -953,194 +728,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Assmann, Jan. “Collective Memory and Cultural Identity.” Translated by John Czaplicka, "
-        },
-        {
-          "text": "New German Critique",
-          "italic": true
-        },
-        {
-          "text": ", no. 65, 1995, pp. 125–33, "
-        },
-        {
-          "type": "link",
-          "url": "https://doi.org/10.2307/488538",
-          "children": [
-            {
-              "text": "https://doi.org/10.2307/488538"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Bonilla, Natalia, director. "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". 2013. "
-        },
-        {
-          "text": "YouTube",
-          "italic": true
-        },
-        {
-          "text": ", uploaded by MictilBrand Studios, 30 July 2017, "
-        },
-        {
-          "type": "link",
-          "url": "https://www.youtube.com/watch?v=j0a52tQ5sls",
-          "children": [
-            {
-              "text": "https://www.youtube.com/watch?v=j0a52tQ5sls"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Círculo Cubano de Puerto Rico. "
-        },
-        {
-          "text": "Reglamento",
-          "italic": true
-        },
-        {
-          "text": ". Revised 2005, "
-        },
-        {
-          "type": "link",
-          "url": "https://www.casacubapr.com/_files/ugd/712fbb_f3e46d4384574f89a4179dfe92176308.pdf",
-          "children": [
-            {
-              "text": "https://www.casacubapr.com/_files/ugd/712fbb_f3e46d4384574f89a4179dfe92176308.pdf"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Cobas, José A., and Jorge Duany. "
-        },
-        {
-          "text": "Cubans in Puerto Rico: Ethnic Economy and Cultural Identity",
-          "italic": true
-        },
-        {
-          "text": ". University Press of Florida, 1997."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Duany, Jorge. “Cuban Communities in the United States: Migration Waves, Settlement Patterns and Socioeconomic Diversity.” "
-        },
-        {
-          "text": "Pouvoirs dans la Caraïbe",
-          "italic": true
-        },
-        {
-          "text": ", no. 11, 1999, pp. 69–103, "
-        },
-        {
-          "type": "link",
-          "url": "https://doi.org/10.4000/plc.464",
-          "children": [
-            {
-              "text": "https://doi.org/10.4000/plc.464"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "50 aniversario. Círculo Cubano de Puerto Rico. 21 de mayo de 1999. Ballroom, San Juan Hotel & Casino, Isla Verde",
-          "italic": true
-        },
-        {
-          "text": ". "
-        },
-        {
-          "text": "El Nuevo Día",
-          "italic": true
-        },
-        {
-          "text": ", 1999. "
-        },
-        {
-          "text": "Latin American Ephemera Collection",
-          "italic": true
-        },
-        {
-          "text": ", Princeton University Library Digital Collections, "
-        },
-        {
-          "type": "link",
-          "url": "https://digital-collections.princeton.edu/i/50-aniversario-c%C3%ADrculo-cubano-puert/item/95dcc859-c115-471a-98f7-d0f77faf90ca",
-          "children": [
-            {
-              "text": "https://digital-collections.princeton.edu/i/50-aniversario-c%C3%ADrculo-cubano-puert/item/95dcc859-c115-471a-98f7-d0f77faf90ca"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Puerto Rico. Senado. "
-        },
-        {
-          "text": "Diario de sesiones",
-          "italic": true
-        },
-        {
-          "text": ". 27 Apr. 2009, vol. 57, no. 30, pp. 3155–56, Senate Resolution 369, "
-        },
-        {
-          "type": "link",
-          "url": "https://senado.pr.gov/document_vault/session_diary/951/document/042709.pdf",
-          "children": [
-            {
-              "text": "https://senado.pr.gov/document_vault/session_diary/951/document/042709.pdf"
-            }
-          ]
-        },
-        {
-          "text": "."
+          "text": ""
         }
       ]
     },
@@ -1162,6 +750,6 @@
   "slug": "v-making-community-associational-life-and-in",
   "created_at": "2026-11-06T12:50:13.369Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:31:36.217Z",
+  "updated_at": "2026-12-14T13:09:41.686Z",
   "updated_by": "Clerchme"
 }
