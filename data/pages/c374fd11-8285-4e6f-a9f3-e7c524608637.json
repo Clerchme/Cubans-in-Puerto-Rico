@@ -186,7 +186,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The essay places these sequences in dialogue with historical and sociological scholarship, legal sources, institutional publications, and other audiovisual records. Jesús Díaz’s documentary 55 hermanos (1978) introduces an earlier historical moment through the experiences of young Cuban emigrants who returned to the island in December 1977 as members of the Antonio Maceo Brigade. Read alongside Ecos del Exilio, the film allows for an examination of how the possibility of return acquired different emotional, familial, and political meanings across generations and historical circumstances."
+          "text": "The essay places these sequences in dialogue with historical and sociological scholarship, legal sources, institutional publications, and other audiovisual records. Jesús Díaz’s documentary 55 hermanos (1978) introduces an arlier historical moment through the experiences of young Cuban emigrants who returned to the island in December 1977 as members of the Antonio Maceo Brigade. Read alongside Ecos del Exilio, the film allows for an examination of how the possibility of return acquired different emotional, familial, and political meanings across generations and historical circumstances."
         }
       ]
     },
@@ -210,121 +210,6 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Works Cited"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Álzaga, Raúl. “46th Anniversary of Viajes Varadero’s Flights to Cuba – Part I (+Español).” Progreso Weekly, 17 Jan. 2025, progresoweekly.us."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Bonilla, Natalia, director. Ecos del Exilio. 2013. YouTube, uploaded by MictilBrand Studios, 30 July 2017, www.youtube.com/watch?v=j0a52tQ5sls."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Círculo Cubano de Puerto Rico, Inc. Reglamento. Revised 2005, www.casacubapr.com."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Díaz, Jesús, director. 55 hermanos. Instituto Cubano del Arte e Industria Cinematográficos, 1978. “55 hermanos--parte 1.” YouTube, uploaded by JenLevJac, 7 Oct. 2013, youtu.be/-2DqEw7moCg."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Duany, Jorge. “Caribbean Migration to Puerto Rico: A Comparison of Cubans and Dominicans.” International Migration Review, vol. 26, no. 1, 1992, pp. 46–66. https://doi.org/10.1177/019791839202600103."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "50 aniversario. Círculo Cubano de Puerto Rico. 21 de mayo de 1999. Ballroom, San Juan Hotel & Casino, Isla Verde. El Nuevo Día, 1999. Princeton University Library Digital Collections, Latin American Ephemera Collection, box 88, folder 35. Digital Collections."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Rivera, Carmen Haydée, and Jorge Duany, editors. Cuba and Puerto Rico: Transdisciplinary Approaches to History, Literature, and Culture. University Press of Florida, 2023. https://doi.org/10.5744/florida/9781683403302.001.0001."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -340,6 +225,6 @@
   "slug": "cubans-in-puerto-rico-migration-association",
   "created_at": "2026-11-06T00:03:59.006Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T10:00:40.391Z",
+  "updated_at": "2026-12-14T14:45:44.714Z",
   "updated_by": "Clerchme"
 }
