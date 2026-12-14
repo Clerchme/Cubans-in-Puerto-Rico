@@ -906,10 +906,10 @@
       ]
     },
     {
-      "type": "heading-two",
+      "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Works Cited"
         }
       ]
     },
@@ -917,7 +917,53 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Worke Cited"
+          "text": "Álzaga, Raúl. “46th Anniversary of Viajes Varadero's Flights to Cuba – Part I (+Español).” "
+        },
+        {
+          "text": "Progreso Weekly",
+          "italic": true
+        },
+        {
+          "text": ", updated 17 Jan. 2025, "
+        },
+        {
+          "type": "link",
+          "url": "https://progresoweekly.us/viajes-varaderos-46th-anniversary-part-i-the-founding/?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "progresoweekly.us/viajes-varaderos-46th-anniversary-part-i-the-founding/"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Antonsich, Marco. “Searching for Belonging—An Analytical Framework.” "
+        },
+        {
+          "text": "Geography Compass",
+          "italic": true
+        },
+        {
+          "text": ", vol. 4, no. 6, 2010, pp. 644–59, "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.1111/j.1749-8198.2009.00317.x",
+          "children": [
+            {
+              "text": "https://doi.org/10.1111/j.1749-8198.2009.00317.x"
+            }
+          ]
+        },
+        {
+          "text": "."
         }
       ]
     },
@@ -932,7 +978,7 @@
           "italic": true
         },
         {
-          "text": ". 2013. "
+          "text": ". "
         },
         {
           "text": "YouTube",
@@ -946,7 +992,7 @@
           "url": "https://www.youtube.com/watch?v=j0a52tQ5sls",
           "children": [
             {
-              "text": "https://www.youtube.com/watch?v=j0a52tQ5sls"
+              "text": "www.youtube.com/watch?v=j0a52tQ5sls"
             }
           ]
         },
@@ -959,33 +1005,160 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Díaz, Jesús, director. "
+          "text": "Boym, Svetlana. "
         },
         {
-          "text": "55 hermanos",
+          "text": "The Future of Nostalgia",
           "italic": true
         },
         {
-          "text": ". Instituto Cubano del Arte e Industria Cinematográficos (ICAIC), 1978. "
+          "text": ". Basic Books, 2001."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Fivush, Robyn. “Remembering and Reminiscing: How Individual Lives Are Constructed in Family Narratives.” "
         },
         {
-          "text": "YouTube",
+          "text": "Memory Studies",
           "italic": true
         },
         {
-          "text": ", “55 hermanos--parte 1,” "
+          "text": ", vol. 1, no. 1, 2008, pp. 49–58, "
         },
         {
           "type": "link",
-          "url": "https://youtu.be/-2DqEw7moCg",
+          "url": "https://doi.org/10.1177/1750698007083888",
           "children": [
             {
-              "text": "https://youtu.be/-2DqEw7moCg"
+              "text": "https://doi.org/10.1177/1750698007083888"
             }
           ]
         },
         {
           "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Hall, Stuart. “Cultural Identity and Diaspora.” "
+        },
+        {
+          "text": "Colonial Discourse and Post-Colonial Theory: A Reader",
+          "italic": true
+        },
+        {
+          "text": ", edited by Patrick Williams and Laura Chrisman, Columbia UP, 1994, pp. 392–403."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Hirsch, Marianne. “The Generation of Postmemory.” "
+        },
+        {
+          "text": "Poetics Today",
+          "italic": true
+        },
+        {
+          "text": ", vol. 29, no. 1, 2008, pp. 103–28, "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.1215/03335372-2007-019",
+          "children": [
+            {
+              "text": "https://doi.org/10.1215/03335372-2007-019"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Latner, Teishan A. “Joven Cuba inside the Colossus: The Antonio Maceo Brigade and the Making of a Cuban American Left.” "
+        },
+        {
+          "text": "Cuban Revolution in America: Havana and the Making of a United States Left, 1968–1992",
+          "italic": true
+        },
+        {
+          "text": ", U of North Carolina P, 2017, pp. 153–98, "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.5149/northcarolina/9781469635460.003.0005",
+          "children": [
+            {
+              "text": "https://doi.org/10.5149/northcarolina/9781469635460.003.0005"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Levitt, Peggy, and Nina Glick Schiller. “Conceptualizing Simultaneity: A Transnational Social Field Perspective on Society.” "
+        },
+        {
+          "text": "International Migration Review",
+          "italic": true
+        },
+        {
+          "text": ", vol. 38, no. 3, 2004, pp. 1002–39, "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.1111/j.1747-7379.2004.tb00227.x",
+          "children": [
+            {
+              "text": "https://doi.org/10.1111/j.1747-7379.2004.tb00227.x"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Torres, María de los Ángeles. "
+        },
+        {
+          "text": "In the Land of Mirrors: Cuban Exile Politics in the United States",
+          "italic": true
+        },
+        {
+          "text": ". U of Michigan P, 1999."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": " "
         }
       ]
     },
@@ -1006,7 +1179,7 @@
   "slug": "vi-the-politics-of-return-memory-reconnecti",
   "created_at": "2026-11-06T13:50:29.034Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T13:33:59.891Z",
+  "updated_at": "2026-12-14T13:35:21.616Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
