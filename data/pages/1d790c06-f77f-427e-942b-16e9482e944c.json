@@ -1,61 +1,10 @@
 {
   "content": [
     {
-      "type": "paragraph",
+      "type": "heading-two",
       "children": [
         {
-          "text": "",
-          "italic": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "italic": true,
-          "text": "Family Support, Cross-Border Relationships, and the Changing Cuban Community in Puerto Rico",
-          "bold": true
-        }
-      ],
-      "align": "center"
-    },
-    {
-      "type": "paragraph",
-      "align": "center",
-      "children": [
-        {
-          "italic": true,
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "italic": true,
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "Family Support, Cross-Border Relationships, and the Changing Cuban Community in Puerto Rico"
         }
       ],
       "align": "justify"
@@ -64,8 +13,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "1. Beyond Return: Maintaining Relationships Across Borders",
-          "bold": true
+          "text": "1. Beyond Return: Maintaining Relationships Across Borders"
         }
       ],
       "align": "justify"
@@ -75,7 +23,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -84,7 +31,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The preceding section examined how the possibility of returning to Cuba brought questions of memory, political disagreement, and family separation into renewed contact. Yet physical return represents only one dimension of the relationships that Cuban migrants and their descendants maintained with the island. Economic assistance, religious participation, political engagement, and communication among relatives also created connections that persisted despite geographical distance and institutional restrictions. These practices did not necessarily challenge or reinforce the same political positions. Their significance emerged from the different purposes for which people maintained relationships across borders and the historical circumstances that shaped those relationships."
+          "text": "For Cuban families separated by migration, the possibility of visiting the island represented only one way of maintaining relationships with relatives who remained there. A family member unable or unwilling to travel could still contribute to the economic circumstances of a household in Cuba. Religious communities could facilitate exchanges among people living on different sides of political divisions, while emigrants continued to participate in discussions concerning the country's political future. The responsibilities associated with these relationships acquired particular significance as economic conditions in Cuba changed and generations of Cuban families established their lives abroad."
         }
       ],
       "align": "justify"
@@ -109,7 +56,7 @@
           "italic": true
         },
         {
-          "text": ", Natalia Bonilla brings several of these dimensions together through testimonies that complicate a uniform understanding of Cuban exile. Participants discuss political disagreements, economic hardship, religious connections, and the future of Cuban communities abroad. Such accounts direct attention away from migration as a completed movement between two territories and toward relationships that continue after settlement. The fact that migrants establish their lives in Puerto Rico does not eliminate the material or political consequences of their connections with Cuba. Conversely, maintaining those connections does not necessarily diminish the significance of the lives they have constructed in Puerto Rican society."
+          "text": ", Natalia Bonilla brings several of these dimensions together through testimonies that complicate a uniform understanding of Cuban exile. Participants discuss political disagreements, economic hardship, religious connections, and the future of Cuban communities abroad. Their accounts reveal how migration reorganized the circumstances under which people could provide assistance, express political commitments, and participate in the lives of relatives and communities separated by geographical distance. For Cubans residing in Puerto Rico, these relationships developed alongside their incorporation into Puerto Rican society and their participation in a wider Caribbean diaspora."
         }
       ],
       "align": "justify"
@@ -127,7 +74,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Peggy Levitt and Nina Glick Schiller's concept of transnational social fields provides a framework for examining these overlapping relationships. Rather than assuming that incorporation into a new society replaces attachments to a country of origin, they examine how migrants participate in networks of social relationships extending across national boundaries. Their distinction between "
+          "text": "Peggy Levitt and Nina Glick Schiller's concept of transnational social fields provides a framework for examining these overlapping relationships. Their distinction between "
         },
         {
           "text": "ways of being",
@@ -141,7 +88,7 @@
           "italic": true
         },
         {
-          "text": " is particularly relevant because involvement in transnational relationships does not always require an explicit declaration of national identity. Sending assistance, maintaining communication, or participating in religious networks can create relationships across borders without establishing that participants share a uniform political or cultural identification."
+          "text": " draws attention to the relationship between everyday social practices and the conscious expression of identification with a particular group (1010–11). Individuals may participate in relationships extending across national borders without understanding every exchange as an affirmation of national belonging. A contribution to a relative's household expenses, for example, may emerge from responsibilities developed through a lifetime of family relationships, regardless of how the person providing assistance identifies politically."
         }
       ],
       "align": "justify"
@@ -159,29 +106,31 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "This perspective also requires geographical precision. Although "
-        },
+          "text": "This distinction becomes especially important in examining the testimonies assembled by Bonilla. The documentary brings Cuban experiences in Puerto Rico into conversation with relationships connecting Cuba and other destinations, particularly Miami. The geographical reach of these exchanges allows the history of Cuban settlement in Puerto Rico to be situated within a broader diasporic context while retaining the particular circumstances under which community life developed on the island."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
         {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
         {
-          "text": " concerns Cuban experiences in Puerto Rico, several of the broader transnational processes discussed in the film involve networks connecting Cuba and Miami. These relationships form part of the historical environment within which Cuban communities in Puerto Rico developed, but evidence about Miami cannot automatically establish how comparable networks operated in San Juan. The distinction between regional context and locally documented practices remains necessary throughout the analysis."
+          "text": "2. Family Assistance, Remittances, and the Material Conditions of Belonging"
         }
       ],
       "align": "justify"
     },
     {
       "type": "heading-three",
-      "children": [
-        {
-          "text": "Family Assistance, Remittances, and the Material Conditions of Belonging"
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-three",
       "align": "justify",
       "children": [
         {
@@ -193,7 +142,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The relationship between political identification and everyday survival becomes particularly visible in Olga's testimony. Earlier in the documentary, she remembers how the Revolution expanded opportunities in her life. In a subsequent sequence, however, she acknowledges the economic difficulties affecting contemporary Cuba and the importance of assistance from relatives living abroad (Bonilla 00:16:17–00:18:24). These statements concern different moments in her biography. The opportunities she associates with revolutionary change belong to an earlier experience, while the material hardships she describes emerge within later economic circumstances. Their coexistence illustrates why an individual's political judgment cannot be inferred exclusively from the difficulties they acknowledge in the present."
+          "text": "The relationship between political identification and everyday survival becomes particularly visible in Olga's testimony. Earlier in the documentary, she remembers how the Revolution expanded opportunities in her life. Her recollections of poverty and the search for employment in Havana associate revolutionary change with the possibility of achieving greater stability (Bonilla 00:03:08–00:04:15). When the documentary returns to Olga, she acknowledges the economic difficulties affecting everyday life in Cuba and the importance of assistance from relatives living abroad (Bonilla 00:16:17–00:18:24)."
         }
       ],
       "align": "justify"
@@ -211,8 +160,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": "The relationship between these two interventions introduces a question about the duration of political attachments. How does an individual evaluate a political transformation associated with opportunities experienced earlier in life when subsequent economic circumstances make assistance from relatives abroad increasingly important?"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ],
       "align": "justify"
@@ -233,42 +199,6 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "2. Revolutionary Belonging, Family Support, and Political Judgment.",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The importance of assistance from abroad became particularly pronounced during the economic crisis that followed the collapse of the Soviet bloc. The loss of established trade relationships and external support profoundly affected Cuba's economy. In her research on transnational relationships between Cuba and the United States, Susan Eckstein examines how remittances became an increasingly important source of household resources while also acquiring significance for the Cuban state's management of foreign currency. These transactions consequently operated across different levels: relatives sought to sustain everyday life, while economic institutions shaped the conditions under which assistance could be received and used."
-        }
       ],
       "align": "justify"
     },
@@ -283,27 +213,9 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": "The distinction between the purposes of senders and the wider economic consequences of their assistance is essential. Money sent to relatives may be motivated by concern, obligation, reciprocity, or the recognition of material need. Its circulation through a particular economic system does not, by itself, establish that the sender endorses that system. Nor does political disagreement necessarily eliminate the responsibilities individuals recognize toward relatives who remain in Cuba. Family assistance therefore complicates interpretations that present relations between the diaspora and the island exclusively through political support or opposition."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Olga's account also demonstrates the importance of distinguishing lived experience from explanations of national economic conditions. She attributes contemporary hardship to the United States embargo, a position that belongs to her understanding of Cuba's political and material circumstances. Her testimony provides evidence of that interpretation and of the significance she assigns to family assistance. It cannot independently establish the relative contribution of sanctions, domestic economic policies, and other historical developments to the difficulties she describes. Her account is especially valuable because these different dimensions coexist: recognition of material hardship, continuing attachment to revolutionary achievements, and dependence on relationships extending beyond the island."
+          "text": "The importance of assistance from abroad became particularly pronounced during the economic crisis that followed the collapse of the Soviet bloc. The loss of established trade relationships and external support profoundly affected Cuba's economy. During the crisis known as the Special Period, access to resources from abroad acquired increasing significance for Cuban households. Susan Eckstein examines how the Cuban government's response to these circumstances encouraged the circulation of foreign currency and expanded the economic importance of remittances. Money sent by relatives abroad contributed to household consumption while also providing the state with access to foreign currency through the economic arrangements governing its circulation (Eckstein)."
         }
       ],
       "align": "justify"
@@ -321,7 +233,61 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Read in this way, remittances are more than indicators of economic exchange. They also reveal how migration reorganizes the practical responsibilities through which families sustain one another. Distance changes the means of providing support without necessarily ending the relationships that make support meaningful. Yet the documentary does not establish that every transfer expresses care in the same way or that assistance is distributed equally among Cuban households. The social significance of these exchanges must be investigated through their circumstances rather than assumed from the existence of a financial transaction."
+          "text": "Olga's reference to family assistance toward the end of the sequence places the economic consequences of migration within the everyday experiences of people who remained in Cuba. Although her remarks leave the precise form and geographical origin of that assistance unspecified, they reveal the importance she attributes to relationships extending beyond the island. The circumstances of relatives who had established their lives elsewhere became relevant to the resources available to those who remained."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Money sent to relatives may be motivated by concern, obligation, reciprocity, or the recognition of material need. Its circulation through a particular economic system does not, by itself, establish that the sender endorses that system. Nor does political disagreement necessarily eliminate the responsibilities individuals recognize toward relatives who remain in Cuba. The same economic transaction can consequently acquire different meanings within a household, within the political economy of the receiving country, and within public debates concerning the relationship between Cuba and its emigrant population."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Olga attributes the economic difficulties she describes to the United States embargo. Her interpretation forms part of a broader political assessment through which she connects contemporary hardship to her earlier experiences of revolutionary change. Amnesty International's 2013 report recorded concerns raised by United Nations agencies regarding the consequences of the embargo for health and well-being in Cuba (Amnesty International). Determining the relative contribution of sanctions, domestic economic policies, and other historical developments to the circumstances Olga describes requires evidence beyond her individual account."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For the history of migration, a particularly revealing aspect of her testimony concerns the changing distribution of family responsibilities. Emigration could place relatives in a position to contribute to the material circumstances of households from which they had become geographically separated. From the perspective of those receiving assistance, the departure of a family member could acquire new significance years after the original migration. The history of leaving Cuba thus became intertwined with the conditions under which others continued to live there."
         }
       ],
       "align": "justify"
@@ -339,8 +305,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "3. Religious Networks and Forms of Transnational Engagement",
-          "bold": true
+          "text": "3. Religious Networks and Forms of Transnational Engagement"
         }
       ],
       "align": "justify"
@@ -350,7 +315,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -359,26 +323,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Economic assistance represents one dimension of a wider set of relationships discussed in the documentary. In a later sequence, Ana María questions representations of Cuban exile defined primarily through political extremism and intransigence. Her reflections appear alongside references to research initiatives, civil society, and religious networks that maintain connections between Cuba and communities abroad (Bonilla 00:42:00–00:44:03). These examples complicate the suggestion that political antagonism necessarily produces an absence of social exchange."
+          "text": "The documentary returns to the relationship between political disagreement and social exchange in a sequence that opens with Ana María's reflections on representations of Cuban exile as politically extremist and intransigent. As the sequence unfolds, the discussion moves through research initiatives, civil society, religious relationships, family connections, and remittances. The proximity of these subjects within the documentary invites consideration of the different circumstances under which contact with Cuba remained possible (Bonilla 00:42:00–00:44:03)."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ],
       "align": "justify"
@@ -399,76 +362,30 @@
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Beyond Political Estrangement: Transnational Ties and Remittances.",
-          "italic": true
+          "text": ""
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Religious relationships offer a concrete example of how contacts can continue across political divisions. Research by Katrin Hansing and Sarah J. Mahler examines Catholic, Protestant, and Afro-Cuban religious networks linking Cuba and Miami. Their work identifies relationships involving communication, material support, religious participation, and travel. These practices could facilitate exchanges among people whose political commitments were not necessarily identical. They also reveal how religious affiliation created forms of social organization that extended beyond national boundaries and conventional distinctions between residents and emigrants."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The relevance of such networks lies in the practical relationships they made possible. Religious institutions and communities can connect participants through shared practices, obligations, and forms of assistance, but participation in the same religious network does not establish agreement about the Cuban government or the political future of the island. Some participants may understand these relationships through humanitarian responsibilities, while others may connect them to reconciliation, religious freedom, or political transformation. The historical significance of a transnational network consequently depends on its activities and the circumstances of participation, not on an assumed unity of purpose."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ana María's comments also invite reconsideration of the history of dialogue between the Cuban government and emigrant communities. The negotiations known as "
+          "text": "Ana María's assessment of the difficulties of political dialogue acquires additional significance when considered alongside the history of the Antonio Maceo Brigade examined in the preceding section. The negotiations known as "
         },
         {
           "text": "El Diálogo",
           "italic": true
         },
         {
-          "text": ", held in 1978, addressed issues including political prisoners, family reunification, and visits to Cuba. Their existence demonstrates that contact and negotiation occurred even amid substantial political disagreements. Nevertheless, the establishment of such encounters did not settle the question of how participants understood reconciliation or whether subsequent relations would remain open. Ana María's reflections should therefore be read as a historically situated assessment of the difficulties of dialogue rather than as evidence that previous exchanges had been absent."
+          "text": ", held in November and December 1978, brought representatives of Cuban communities abroad into discussions with the Cuban government concerning political prisoners, family reunification, and visits to the island (Torres 94–95). The historical existence of these negotiations leaves open the question of how participants evaluated their accomplishments and the possibilities of sustaining dialogue under subsequent political circumstances."
         }
       ],
       "align": "justify"
@@ -486,37 +403,88 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "For the history of Cuban life in Puerto Rico, these relationships introduce an important distinction. The documentary locates some transnational exchanges within a broader Cuban diasporic field, especially through Cuba–Miami connections. The presence of those networks provides comparative context, but their particular operation among Cuban residents of Puerto Rico would require further documentation. Recognizing this limit strengthens the interpretation by distinguishing what the audiovisual source demonstrates from the wider historical questions it raises."
+          "text": "Religious relationships offer a concrete example of how contacts can continue across political divisions. Sarah J. Mahler and Katrin Hansing document the activities of Catholic, Protestant, and Afro-Cuban religious networks linking Cuba and Miami. Their research describes members of the clergy maintaining relationships with former congregants who had emigrated, religious communities facilitating the circulation of material assistance, and participants traveling across national boundaries to fulfill religious commitments (124–27). The connection between a congregation and its members could therefore acquire a geographical extension that survived the departure of individuals and families."
         }
       ],
       "align": "justify"
     },
     {
-      "type": "heading-three",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-three",
+      "type": "paragraph",
       "align": "justify",
       "children": [
         {
-          "text": "4. Political Voice Across Borders",
-          "bold": true
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Religious affiliation also provided organizational resources through which assistance could reach people outside an individual's immediate family. While kinship established particular responsibilities among relatives, religious communities could extend obligations of support to congregants, practitioners, and others connected through shared devotional practices. The relationships documented by Mahler and Hansing illustrate how migration could reorganize the geographical boundaries of religious communities while preserving connections among their participants."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The geographical references within Bonilla's documentary deserve particular attention here. Toward the end of the sequence, Miami and Puerto Rico enter the same discussion of family relationships before the conversation turns to remittances (Bonilla 00:43:23–00:43:57). The explicit mention of Puerto Rico situates Cuban residents of the island within a wider account of exchanges connecting emigrants and their relatives. The documentary provides less information about the particular religious institutions, participants, and channels through which similar exchanges operated between Puerto Rico and Cuba. Mahler and Hansing's research offers a comparative perspective from which those relationships might be investigated."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The movement from political dialogue to religious participation and family assistance within the sequence also contributes to the documentary's interpretation of exile. A discussion initially concerned with the difficulty of political reconciliation gradually reveals relationships that people continued to maintain under those circumstances. The persistence of contact could accommodate different expectations regarding the political future of Cuba."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
     {
       "type": "heading-three",
+      "children": [
+        {
+          "text": "4. Political Voice Across Borders"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-three",
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -532,26 +500,16 @@
           "italic": true
         },
         {
-          "text": ", Guillermo Toledo discusses the relationship between the international circumstances that shaped the revolutionary government's survival and later efforts to pursue political change through nonviolent methods. His account places Cuban exile politics within a longer historical trajectory rather than treating opposition as an unchanged position inherited from the earliest years after 1959 (Bonilla 00:39:03–00:39:47)."
+          "text": ", Guillermo Toledo discusses the relationship between the international circumstances that shaped the revolutionary government's survival and later efforts to pursue political change through nonviolent methods. His account places Cuban exile politics within a longer historical trajectory that connects the international tensions of the early 1960s with subsequent developments in political opposition within Cuba (Bonilla 00:39:03–00:39:47)."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
         }
       ],
       "align": "justify"
@@ -572,33 +530,14 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Political Change, Nonviolent Opposition, and the Exile Community.",
-          "italic": true
-        }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The distinction between political objectives and methods of action is particularly important here. Advocacy for political change can encompass different understandings of representation, participation, human rights, and relations with the Cuban state. Nonviolent initiatives, including public demonstrations and independent civic organizing, provide examples of political action that do not depend on armed confrontation. Toledo's account identifies an acceptance of nonviolent methods among Cuban exiles in Puerto Rico, but his statement cannot independently establish the extent of such agreement throughout the community."
+          "text": "The relationship between Toledo's observations and the earlier testimonies concerning an anticipated temporary exile is particularly significant. For emigrants who expected political circumstances to change shortly after their departure, the passage of time required a reconsideration of the conditions under which return might become possible. As the prospect of a rapid political reversal receded, questions concerning who could initiate change within Cuba and how emigrants might participate in that process acquired increasing importance."
         }
       ],
       "align": "justify"
@@ -616,7 +555,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The political conditions within Cuba also shaped the possibilities and consequences of these activities. Contemporary human rights reporting documented restrictions and detentions affecting independent journalists, dissidents, and peaceful demonstrators during the period preceding the documentary's release. These circumstances help explain why debates over political methods concerned not only the objectives of opposition but also the risks encountered by people pursuing change within the island. The positions of emigrants must therefore be examined in relation to the political experiences of those who remained in Cuba, without presuming that either population articulated a homogeneous perspective."
+          "text": "Toward the end of the fragment, Toledo describes support among Cuban exiles in Puerto Rico for peaceful forms of opposition within the island (Bonilla 00:39:29–00:39:47). His assessment identifies a relationship between political initiatives undertaken by residents of Cuba and the judgments expressed by emigrants abroad. The distinction between these positions is historically consequential because the circumstances under which individuals could express political disagreement varied considerably according to their place of residence."
         }
       ],
       "align": "justify"
@@ -634,7 +573,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Bert Hoffmann's work on emigration and political voice offers a conceptual approach to these relationships. Migrants may continue to participate in discussions about the political future of their country of origin, even when they no longer reside within its territory. Such participation can occur through organizations, public statements, networks of support, and engagement with actors inside the country. Yet political voice exercised from abroad differs from the circumstances of those who confront governmental institutions in their everyday lives. The relationship involves unequal positions, resources, and possibilities for action."
+          "text": "Amnesty International's report covering events in 2012 documented restrictions affecting independent journalists, human rights advocates, and peaceful demonstrators in Cuba, including members of the Damas de Blanco (Amnesty International). These circumstances give particular significance to the relationship between expressions of solidarity abroad and the experiences of individuals pursuing political demands within the island. The risks associated with public participation were distributed unevenly among people who might nevertheless share particular political objectives."
         }
       ],
       "align": "justify"
@@ -652,7 +591,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Within this framework, the Cuban community in Puerto Rico emerges as a setting in which political belonging could be expressed through competing judgments about change, dialogue, and responsibility. Maintaining a relationship with Cuba did not necessarily mean supporting its government, while opposition to that government did not automatically determine whether someone would participate in family, cultural, or religious exchanges. The documentary makes these differences visible without resolving them into a single definition of exile."
+          "text": "Bert Hoffmann's work on emigration and political voice offers a conceptual approach to these relationships. In his examination of the Cuban case, Hoffmann argues that emigration contributed to the relocation of oppositional political activity beyond the country's territorial boundaries. The ability of organized groups abroad to intervene in debates concerning United States policy toward Cuba gave their political activity consequences extending back to the country of origin (26–27)."
         }
       ],
       "align": "justify"
@@ -665,13 +604,39 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Toledo's testimony introduces a related question concerning the relationship between political authority and geographical distance. Supporting initiatives undertaken within Cuba involves recognizing the capacity of people living there to articulate their own demands. His observations suggest that political engagement from Puerto Rico could develop through responses to changing circumstances on the island, including the emergence of forms of opposition that acquired prominence long after the departure of earlier generations of emigrants."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The future of this engagement, however, depended partly on the individuals and organizations capable of sustaining it. In another sequence, Andrés Candelario considers what might happen to the political institutions of Cuban exile in Puerto Rico as the generation responsible for much of their development grows older."
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "heading-three",
       "children": [
         {
-          "text": "5. Migration, Demographic Change, and the Future of Community Continuity",
-          "bold": true
+          "text": "5. Migration, Demographic Change, and the Future of Community Continuity"
         }
       ],
       "align": "justify"
@@ -681,7 +646,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -690,7 +654,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The persistence of transnational relationships raises another question: how does a migrant community change when new arrivals no longer replenish its population at the same rate as during earlier periods? Andrés Candelario addresses this problem when he expresses concern about the continuity of the Cuban exile community in Puerto Rico. He contrasts its circumstances with those of Miami, where successive waves of Cuban immigration have contributed to the renewal of a larger community (Bonilla 00:37:40–00:39:02). His remarks are not simply demographic observations. They also express concern about the future of the social relationships and historical understandings associated with a particular generation of migrants."
+          "text": "What happens to an organization founded around a shared experience of exile when the generations that follow have grown up under different historical circumstances? Andrés Candelario addresses this problem when he expresses concern about the continuity of the Cuban exile community in Puerto Rico. He contrasts its circumstances with those of Miami, where successive waves of Cuban immigration have contributed to the renewal of a larger community (Bonilla 00:37:40–00:39:02)."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "His remarks gradually move from the history of migration during the 1960s and 1970s toward a more specific concern about the future of political organizations. The distinction matters because the continuation of an institution depends on forms of participation and leadership that demographic growth alone cannot determine."
         }
       ],
       "align": "justify"
@@ -699,8 +681,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ],
       "align": "justify"
@@ -721,33 +702,23 @@
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Exile and the Question of Community Continuity.",
-          "italic": true
+          "text": ""
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Jorge Duany's research provides an important historical context for this comparison. Cuban immigration to Puerto Rico expanded substantially during the 1960s but declined in subsequent decades, while relatively few participants in the 1980 Mariel exodus established residence on the island. These changes distinguish the demographic development of the Cuban population in Puerto Rico from the successive large-scale migration movements that shaped Cuban communities in South Florida. The difference does not mean that Cuban migration to Puerto Rico ceased, nor does it establish the disappearance of cultural identification among descendants."
+          "text": "Jorge Duany's research provides an important historical context for this comparison. Cuban immigration to Puerto Rico expanded substantially during the 1960s but declined sharply beginning in the early 1980s, while relatively few participants in the 1980 Mariel exodus established residence on the island. In a demographic overview published after the documentary, Duany reports that the number of people born in Cuba and residing in Puerto Rico declined from 22,811 in 1980 to 9,548 in 2019 (“Inmigración”). The figures indicate a reduction of approximately 58 percent over nearly four decades."
         }
       ],
       "align": "justify"
@@ -765,7 +736,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The distinction between population and community continuity is particularly consequential. A decline in the number of Cuba-born residents does not necessarily correspond to an equivalent decline in the number of people who maintain Cuban family histories, participate in cultural institutions, or identify with Cuba. Conversely, the continued existence of an association does not establish that its membership, activities, or interpretation of national belonging remain unchanged. The history of the Círculo Cubano examined earlier in this essay illustrates how institutions can persist across substantial transformations in the population and social circumstances surrounding them."
+          "text": "The implications of this decline depend partly on the population being measured. Birthplace statistics identify people who migrated from Cuba while leaving descendants born in Puerto Rico outside that particular category. A family established on the island during the 1960s might subsequently include several generations whose members participate in Cuban cultural activities, maintain relationships with relatives in Cuba, or identify with a Cuban family history. As those generations grow, the numerical decline of the Cuba-born population may coexist with the continuation of relationships that originated in migration."
         }
       ],
       "align": "justify"
@@ -790,7 +761,7 @@
           "italic": true
         },
         {
-          "text": " offers a useful comparative framework for distinguishing these processes. His research examines how continuing immigration can affect relationships among newcomers, established migrants, and their descendants. Although developed through the study of Mexican-origin populations in the United States, the concept helps frame a question relevant to Puerto Rico: how does the reduced arrival of new migrants change the social circumstances through which a community negotiates its relationship to a country of origin?"
+          "text": " offers a useful comparative framework for distinguishing these processes. His research examines how continuing immigration can affect relationships among newcomers, established migrants, and their descendants. Working with Mexican-origin populations in the United States, Jiménez considers how successive arrivals influence the persistence of ethnic identification and the expectations through which individuals assess one another's cultural authenticity (1529–30). His approach directs attention to the encounters through which established communities renew or reconsider their relationships with a country of origin."
         }
       ],
       "align": "justify"
@@ -808,7 +779,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Candelario's concern can consequently be interpreted at several levels. It may refer to demographic contraction, the future of established associations, or the possibility that a particular understanding of Cuban exile will become less central to younger generations. These concerns are related but cannot be measured through the same evidence. A migrant community may maintain cultural practices without preserving all the political commitments associated with its founding generations. Similarly, the arrival of new migrants may introduce interpretations of Cuba that differ from those developed by people who departed during earlier historical periods."
+          "text": "The comparison with Miami also requires attention to differences among successive generations of Cuban emigrants. As Duany's comparative research demonstrates, Cuban migration developed through historically distinct movements whose participants differed in social composition and circumstances of departure (“Cuban Communities”). New arrivals might contribute to the numerical growth of a community while introducing political experiences, economic concerns, and interpretations of Cuba unfamiliar to earlier migrants. The arrival of additional Cuban residents would therefore offer no certainty that the political organizations established during previous decades would acquire new members committed to their original objectives."
         }
       ],
       "align": "justify"
@@ -826,7 +797,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The future of Cuban community life in Puerto Rico therefore cannot be assessed solely through the numerical persistence of people born in Cuba. It also depends on changing social relationships, the involvement of descendants, institutional practices, and the broader transnational networks in which residents participate. These dimensions do not guarantee continuity in any particular form. They demonstrate why community transformation should not automatically be understood as cultural disappearance."
+          "text": "A particularly revealing comparison emerges between Candelario's testimony and the earlier sequence devoted to Casa Cuba. At approximately 27:15, the presence of grandparents, children, and grandchildren occasions an expression of satisfaction with the continuation of Cuban traditions. At approximately 38:41, Candelario expresses uncertainty about the future of political organizations (Bonilla 00:26:44–00:28:13, 00:37:40–00:39:02). Both observations can describe different dimensions of the same community. Descendants may participate in cultural celebrations and sustain relationships established by their relatives while developing other priorities for their political and social involvement."
         }
       ],
       "align": "justify"
@@ -836,8 +807,43 @@
       "align": "justify",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The history of the Círculo Cubano provides an earlier example of this capacity for transformation. As the association's social director explained in 1980, young participants assumed responsibility for organizing carnival groups and contributed to decisions about the music performed at the institution (Castro Albizu 15). Their involvement demonstrates how continuity could depend upon the willingness of younger members to introduce preferences and practices of their own. Whether comparable opportunities existed within political organizations raises a further question about leadership, generational succession, and the authority to determine the purposes of an institution."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Candelario's concern consequently invites consideration of what participants understand to be at risk when they discuss the future of Cuban community life in Puerto Rico. The decline of a migrant population, the changing membership of an association, and the diminishing influence of a particular political interpretation of exile describe distinct historical developments. Each may follow a different chronology."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -845,8 +851,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "6. Transnational Relationships and the Changing Meaning of Exile",
-          "bold": true
+          "text": "6. Transnational Relationships and the Changing Meaning of Exile"
         }
       ],
       "align": "justify"
@@ -856,7 +861,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -865,7 +869,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The audiovisual materials examined in this section reveal relationships that cannot be adequately described through a permanent opposition between residence abroad and belonging to Cuba. Family assistance connects households across borders, religious networks create opportunities for interaction, and political engagement allows emigrants to participate in debates concerning developments within the island. These practices do not necessarily express identical motivations or commitments. Their coexistence demonstrates how social relationships can persist and change under conditions of political disagreement."
+          "text": "For Olga, the consequences of migration enter everyday life through the assistance provided by relatives abroad. For Toledo, the relationship with Cuba includes judgments about the political initiatives of people who continue to live there. Candelario approaches the future of that relationship through his concern about the organizations established by earlier generations of emigrants. The documentary brings these perspectives together within a history in which the responsibilities associated with family life, political commitment, and institutional participation develop under changing circumstances."
         }
       ],
       "align": "justify"
@@ -883,14 +887,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The relationship between these practices and the historical formation of Cuban communities in Puerto Rico remains complex. Some networks discussed in "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " belong primarily to a wider diaspora centered on Cuba and Miami, while others concern the demographic and institutional circumstances of Cubans residing in Puerto Rico. Bringing these sources into conversation does not make their geographical settings equivalent. Instead, it helps distinguish the processes that connected Cuban communities across different locations from those that developed under the particular social conditions of Puerto Rican settlement."
+          "text": "The experience of Cuban settlement in Puerto Rico reveals how these relationships can follow different historical trajectories. Economic assistance may acquire increasing importance as the generation that established particular political organizations grows older. Religious connections may continue across periods of political estrangement. Descendants may preserve family memories and cultural practices while reconsidering the political commitments through which their relatives originally understood exile. The persistence of a relationship with Cuba consequently takes different forms across households, institutions, and generations."
         }
       ],
       "align": "justify"
@@ -908,7 +905,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Candelario's concern about community continuity also returns us to a question that has accompanied the essay from its beginning: whose experiences become central when the history of a migrant population is narrated as the history of exile? The preservation of an earlier political identification, the maintenance of cultural institutions, the transfer of resources to relatives, and the development of new relationships with Cuba are all significant, but they do not define the community in the same way. Their different temporalities and purposes make it necessary to approach Cuban belonging as a historically changing relationship rather than an identity reproduced without alteration."
+          "text": "Candelario's concern about community continuity also returns us to a question that has accompanied the essay from its beginning: whose experiences become central when the history of a migrant population is narrated as the history of exile? The answer depends partly on the relationships selected for historical attention. A history organized around political associations may emphasize the challenges of generational succession. A history reconstructed through family assistance may reveal the continuing involvement of emigrants in the material circumstances of Cuban households. A history attentive to descendants may uncover forms of belonging that developed through experiences acquired primarily in Puerto Rico."
         }
       ],
       "align": "justify"
@@ -926,32 +923,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "These distinctions also illuminate the role of audiovisual representation. "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " assembles interviews that express different understandings of revolutionary change, departure, political responsibility, and attachment to Cuba. The relationships among these accounts emerge partly through the documentary's selection and arrangement of speakers. The film does not provide a comprehensive record of every transnational practice or every Cuban community in Puerto Rico. Its historical value lies in making particular perspectives available for comparison with evidence about migration, institutions, and cross-border relationships."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The histories considered here suggest that exile cannot be understood solely through the initial circumstances of departure or the expectation of eventual return. Its meanings also develop through the responsibilities people continue to exercise, the political changes they observe, and the communities they establish across generations. In Puerto Rico, these processes unfolded within a society already linked to Cuba through a longer history of Caribbean mobility and cultural exchange. The resulting forms of belonging were neither uniform nor entirely determined by the political rupture of 1959. They remained open to negotiation through the changing relationships that connected Cuba, Puerto Rico, and the wider diaspora."
+          "text": "The coexistence of these histories raises a further question about the authority to interpret the past. When memories of Cuba circulate among relatives, political organizations, cultural institutions, and subsequent generations, participants may disagree about which experiences best represent the community and what responsibilities those experiences establish for others. The following section examines how competing recollections of Cuba become claims about historical legitimacy, political responsibility, and the authority to define collective belonging."
         }
       ],
       "align": "justify"
@@ -985,6 +957,14 @@
       "children": [
         {
           "text": "Worked Cited "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -1128,7 +1108,7 @@
   "slug": "vii-beyond-exile-transnational-ties-politi",
   "created_at": "2026-11-06T14:11:17.417Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:41:42.868Z",
+  "updated_at": "2026-12-14T13:49:55.880Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
