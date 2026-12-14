@@ -7,7 +7,16 @@
           "text": "The Círculo Cubano, Casa Cuba, and the Public Construction of Belonging"
         }
       ],
-      "align": "justify"
+      "align": "center"
+    },
+    {
+      "type": "heading-two",
+      "align": "center",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -702,6 +711,6 @@
   "slug": "v-making-community-associational-life-and-in",
   "created_at": "2026-11-06T12:50:13.369Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T14:42:33.199Z",
+  "updated_at": "2026-12-14T16:10:32.596Z",
   "updated_by": "Clerchme"
 }
