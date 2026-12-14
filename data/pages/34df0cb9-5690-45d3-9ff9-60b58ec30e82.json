@@ -51,7 +51,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Return as a Historical and Personal Question",
+          "text": "1. Return as a Historical and Personal Question",
           "bold": true
         }
       ]
@@ -144,7 +144,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Nostalgia, Childhood Memory, and the Materiality of Return",
+          "text": "2. Nostalgia, Childhood Memory, and the Materiality of Return",
           "bold": true
         }
       ],
@@ -299,7 +299,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Family Separation: Protection, Fear, and the Experience of Abandonment",
+          "text": "3. Family Separation: Protection, Fear, and the Experience of Abandonment",
           "bold": true
         }
       ],
@@ -440,7 +440,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Growing Up in the United States: Adaptation, Political Socialization, and Disagreement",
+          "text": "4. Growing Up in the United States: Adaptation, Political Socialization, and Disagreement",
           "bold": true
         }
       ],
@@ -538,7 +538,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "The Antonio Maceo Brigade and the Political Meanings of Reconnection",
+          "text": "5. The Antonio Maceo Brigade and the Political Meanings of Reconnection",
           "bold": true
         }
       ],
@@ -708,7 +708,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Visiting Cuba, Inherited Convictions, and the Limits of Political Consensus",
+          "text": "6. Visiting Cuba, Inherited Convictions, and the Limits of Political Consensus",
           "bold": true
         }
       ]
@@ -844,7 +844,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Returning to a Place and Being Recognized as Belonging",
+          "text": "7. Returning to a Place and Being Recognized as Belonging",
           "bold": true
         }
       ]
@@ -979,7 +979,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Return, Memory, and the Historical Limits of Reconciliation",
+          "text": "8. Return, Memory, and the Historical Limits of Reconciliation",
           "bold": true
         }
       ],
@@ -1090,7 +1090,39 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "Works Cited"
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Worke Cited"
         }
       ]
     },
@@ -1179,7 +1211,7 @@
   "slug": "vi-the-politics-of-return-memory-reconnecti",
   "created_at": "2026-11-06T13:50:29.034Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-05T19:49:54.008Z",
-  "updated_by": "raymondhyser",
+  "updated_at": "2026-12-14T08:40:17.600Z",
+  "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
