@@ -53,17 +53,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "grid",
       "layout": [
-        6
+        4,
+        2
       ],
       "children": [
         {
@@ -73,13 +66,51 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": " "
+                  "text": "Movement between Cuba and Puerto Rico belongs to a long Caribbean history of political encounters, cultural exchanges, and personal relationships. The Cuban Revolution of 1959 and the migrations that followed gave new meanings to those connections. For Cubans who settled in Puerto Rico, departure could mean political exile, separation from family, and the work of building a life on an island with longstanding ties to Cuba (Rivera and Duany; Duany)."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "In Puerto Rico, Cuban migrants formed social networks and organized cultural associations. Through these relationships and institutions, they maintained, reinterpreted, and sometimes contested their connections to Cuba. Associational life also gave memories of migration a public setting. The records of the Círculo Cubano de Puerto Rico offer one way to examine how an institution narrated the history of the community in which it took part."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
                 }
               ]
             },
             {
               "type": "image",
               "url": "https://progresoweekly.us/wp-content/uploads/2025/01/anwwd6023zp51-750x430.jpg",
+              "caption": "Álzaga, Raúl. “46th Anniversary of Viajes Varadero’s Flights to Cuba – Part I (+Español).” Progreso Weekly, 17 Jan. 2025, progresoweekly.us/viajes-varaderos-46th-anniversary-part-i-the-founding/.",
               "children": [
                 {
                   "text": ""
@@ -108,50 +139,6 @@
     },
     {
       "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Movement between Cuba and Puerto Rico belongs to a long Caribbean history of political encounters, cultural exchanges, and personal relationships. The Cuban Revolution of 1959 and the migrations that followed gave new meanings to those connections. For Cubans who settled in Puerto Rico, departure could mean political exile, separation from family, and the work of building a life on an island with longstanding ties to Cuba (Rivera and Duany; Duany). academic.oup.com"
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "In Puerto Rico, Cuban migrants formed social networks and organized cultural associations. Through these relationships and institutions, they maintained, reinterpreted, and sometimes contested their connections to Cuba. Associational life also gave memories of migration a public setting. The records of the Círculo Cubano de Puerto Rico offer one way to examine how an institution narrated the history of the community in which it took part."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
@@ -247,6 +234,6 @@
   "slug": "cubans-in-puerto-rico-migration-association",
   "created_at": "2026-11-06T00:03:59.006Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-07T13:27:09.118Z",
+  "updated_at": "2026-12-14T08:13:34.363Z",
   "updated_by": "Clerchme"
 }
