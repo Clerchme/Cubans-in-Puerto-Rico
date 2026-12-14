@@ -7,7 +7,8 @@
           "text": "",
           "italic": true
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -18,7 +19,7 @@
           "bold": true
         }
       ],
-      "align": "center"
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -26,7 +27,8 @@
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "horizontal-separator",
@@ -34,22 +36,6 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The histories of Cuba and Puerto Rico have developed through interconnected but distinct experiences of colonialism, emancipation, political struggle, migration, and cultural exchange. This interactive chronology brings together selected events from both islands to examine how their historical trajectories converged, diverged, and continued to influence one another."
-        }
       ],
       "align": "justify"
     },
@@ -66,28 +52,76 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The timeline distinguishes three categories: Cuba, Puerto Rico, and Cross-Island Connections. These categories highlight different historical contexts without suggesting that events occurring in the same period necessarily shared the same causes or consequences."
+          "text": "Spanning more than a century and a half, from 1865 to 2019, this interactive chronology situates Cuban migration to Puerto Rico within a longer history of Caribbean political struggles, cultural exchanges, and human mobility. Its chronological boundaries reflect the range of historical materials examined in this project, from nineteenth-century abolitionist publications to contemporary demographic studies of Cuban settlement in Puerto Rico."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "children": [
-        {
-          "text": "Each entry includes a brief historical explanation and references to relevant sources. Readers are invited to explore the chronology alongside Two Islands, Entangled Histories, where these relationships are examined in greater depth."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Organized into three categories, "
+        },
+        {
+          "text": "Cuba",
+          "italic": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "Puerto Rico",
+          "italic": true
+        },
+        {
+          "text": ", and "
+        },
+        {
+          "text": "Connections",
+          "italic": true
+        },
+        {
+          "text": ", the chronology brings together political transformations, migration policies, associational activities, and cultural production. The selection of events reflects the questions that guide this essay, particularly how successive generations of Cuban migrants and their descendants have understood their relationship with Cuba from Puerto Rico."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Each entry includes a brief historical discussion and references to its sources. Readers may return to individual entries as they encounter the testimonies, institutional publications, and audiovisual materials examined throughout the project."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -102,14 +136,14 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "bold": true,
           "link": "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vTwNYnoW3dMpOeO6kFNepRoTYYq98ygVbI2kqv3ElX0pgo4kJVY6RrJ9A4_u8wkug&font=Default&lang=en&initial_zoom=2&width=100%25&height=650",
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "heading-two",
@@ -124,68 +158,75 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Historical chronologies organize the past through decisions about which events to include, how to establish their temporal boundaries, and what relationships their sequence makes visible. These decisions are particularly consequential when examining migration, a process whose history cannot be confined to a single departure, political rupture, or moment of settlement. The chronology presented here begins with an abolitionist intervention concerning Cuba and Puerto Rico in 1865 and extends to demographic evidence from 2019. Its purpose is not to provide an exhaustive history of either island, but to situate the experiences narrated in "
+          "text": "In 1865, a pamphlet published in New York under the title "
         },
         {
-          "text": "Ecos del Exilio",
+          "text": "The Abolition of Slavery in Cuba and Porto Rico",
           "italic": true
         },
         {
-          "text": " within longer historical processes that shaped the possibilities and meanings of movement between them."
+          "text": " brought the two Spanish colonies into a common antislavery argument. Written by Cuban and Puerto Rican abolitionists, the publication provides evidence of political collaboration across colonial boundaries. At the time of its publication, slavery remained legally sanctioned in both territories. Puerto Rico abolished slavery in 1873, although formerly enslaved people remained subject to compulsory labor arrangements for three additional years. In Cuba, the abolition law of 1880 established the "
+        },
+        {
+          "text": "patronato",
+          "italic": true
+        },
+        {
+          "text": ", a transitional regime that prolonged the labor obligations of formerly enslaved individuals until its termination in 1886 (Library of Congress, “Abolition of Slavery” and “Cuba in 1898”). The chronology of emancipation consequently changes according to whether the historian privileges legislative reform, the termination of compulsory labor, or the experiences of those negotiating the conditions of their freedom."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The comparative arrangement also requires distinguishing chronological proximity from historical equivalence. The abolition of slavery in Puerto Rico in 1873 and Cuba in 1886, for example, belongs to related struggles over colonial labor and freedom, but their different dates cannot explain the distinct experiences of emancipation without further attention to the institutions and social relationships involved. Similarly, the transformations following 1898 produced different frameworks of political sovereignty and citizenship. Placing these developments on a shared timeline makes their connections available for examination without suggesting that comparable events produced identical consequences. Chronology identifies relationships worth investigating; historical interpretation establishes what those relationships mean."
+          "text": "The relationship between political events and the experiences through which their consequences unfolded presents a comparable methodological problem for the study of migration. The Cuban Revolution of 1959 provides a widely recognized chronological boundary, although the circumstances surrounding departure and settlement varied considerably over the following decades. Jorge Duany’s “Cuban Migration: A Postrevolution Exodus Ebbs and Flows” distinguishes successive migration periods, including the departures of 1959–1962, the Freedom Flights of 1965–1973, the Mariel boatlift of 1980, and the 1994 rafter crisis. The historical significance of each of these episodes also depended on where migrants established their lives."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "This distinction becomes especially important when the chronology approaches the twentieth century. The Cuban Revolution of 1959 occupies a prominent position in accounts of Cuban migration, but its significance differs according to the population and historical process under examination. Jorge Duany's “Cuban Migration: A Postrevolution Exodus Ebbs and Flows” distinguishes successive migration periods, including the departures of 1959–1962, the Freedom Flights of 1965–1973, the Mariel boatlift of 1980, and the 1994 rafter crisis. These periods describe changing circumstances of Cuban migration principally toward the United States. They cannot automatically serve as an equivalent chronology of Cuban settlement in Puerto Rico."
+          "text": "The year 1980 illustrates the importance of this geographical distinction. Although the Mariel boatlift occupies a prominent place in histories of Cuban migration to the United States, relatively few of its participants settled in Puerto Rico. Cuban immigration to Puerto Rico had expanded considerably during the 1960s and began to decline sharply in the early 1980s. According to Duany, the island’s Cuba-born population declined from 22,811 in 1980 to 9,548 in 2019 (“Inmigración de cubanos y dominicanos a Puerto Rico”). A history of Cuban migration organized around successive departures from Cuba would consequently give considerable prominence to an episode whose demographic impact in Puerto Rico was comparatively limited."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Duany's separate examination of immigration to Puerto Rico makes this geographical distinction concrete. Cuban immigration to the island increased considerably during the 1960s but declined sharply in the early 1980s. Relatively few participants in the Mariel exodus settled in Puerto Rico. The Cuba-born resident population subsequently declined from 22,811 in 1980 to 9,548 in 2019, according to the census estimates discussed in his study (“Inmigración de cubanos y dominicanos a Puerto Rico”). These figures document changes in a population defined by birthplace; they do not measure the entire population of Cuban descent or establish the disappearance of Cuban cultural identification. The difference between migration flows, resident populations, and intergenerational belonging is essential when constructing a history of diasporic continuity."
+          "text": "How can the history of a migrant community be traced across generations when its descendants fall outside the demographic category used to measure its presence? Children and grandchildren born in Puerto Rico fall outside a statistical category defined by birth in Cuba, even when they participate in associations, maintain family relationships across the Caribbean, or identify with Cuban cultural traditions. Their exclusion from birthplace statistics introduces a problem of historical visibility. Tracing their relationships with Cuba requires attention to the institutions, publications, and personal accounts through which those relationships have been expressed and negotiated."
         }
       ],
       "align": "justify"
@@ -196,30 +237,20 @@
         {
           "text": "2. Associational Time and the Making of Community Memory"
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Another chronology emerges from the institutions through which migrants and their descendants organized social relationships. The Círculo Cubano de Puerto Rico provides an instructive example. Its "
+          "text": "Institutional records offer one way of following the history of Cuban community life across generations. The Círculo Cubano de Puerto Rico provides an instructive example. Its "
         },
         {
           "text": "Reglamento",
           "italic": true
         },
         {
-          "text": ", revised in 2005, records the association's registration with Puerto Rico's Department of State on April 25, 1949, under number 1670 (art. 2). The date precedes the Revolution and demonstrates that formal Cuban associational life existed in Puerto Rico before the post-1959 migrations. It does not establish that the institution's membership, political commitments, or activities remained unchanged across the following decades. The later regulations document an institutional history that underwent revision and reinterpretation."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", revised in 2005, records the association’s registration with Puerto Rico’s Department of State on April 25, 1949, under number 1670 (art. 2). The association had already acquired legal recognition a decade before the Cuban Revolution. Its institutional history thus extends across successive periods of migration and political transformation."
         }
       ],
       "align": "justify"
@@ -229,7 +260,68 @@
       "align": "justify",
       "children": [
         {
-          "text": "The chronological record must therefore distinguish between the establishment of an association and the meanings subsequently attributed to it. The Círculo Cubano's fiftieth-anniversary publication of 1999 represents a later moment in which the institution publicly commemorated its continuity. Jan Assmann's distinction between communicative memory and culturally organized forms of remembrance is useful here: memories circulated through social relationships can acquire different forms of durability when they are incorporated into commemorations, publications, and institutional practices (127–29). A registration date and an anniversary publication consequently constitute different kinds of historical evidence. The first documents a formal act of organization; the second reveals how an institution presented its history to a later audience."
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Among the objectives established in the 2005 regulations, the association explicitly identifies the transmission of memories of Cuba to younger generations. Article 2-05 expresses this commitment through the aspiration to “mantener viva en todo tiempo la imagen de la Patria lejana y hacerla conocer a las nuevas generaciones” (Círculo Cubano de Puerto Rico, sec. 2-05). The adjective "
+        },
+        {
+          "text": "lejana",
+          "italic": true
+        },
+        {
+          "text": " presupposes a particular geographical and emotional relationship with Cuba. For descendants born in Puerto Rico, however, the distance separating them from their parents’ homeland may coexist with a sense of belonging to the very place that an earlier generation understood as exile."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In 1999, the Círculo Cubano marked its fiftieth anniversary with a commemorative publication announcing a celebration at the San Juan Hotel & Casino in Isla Verde. The publication brought together two historical moments separated by half a century. For readers who had arrived in Puerto Rico after 1959, the anniversary offered an institutional history extending beyond their own experiences of migration. For younger readers born in Puerto Rico, it offered a means of encountering a history of Cuban associational life that preceded their own participation in it."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/1d%2Fa2%2F02%2F1da202132c664d269fc62cb0fe7ad71b%2Fintermediate_file/full/!453,535/0/default.jpg",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -239,24 +331,52 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": "This distinction also explains why the chronology includes audiovisual and printed sources alongside political events and migration legislation. The 2017 entry for "
+          "text": "Fig. 3. Cover of the publication commemorating the fiftieth anniversary of the Círculo Cubano de Puerto Rico, 21 May 1999. El Nuevo Día. Latin American Ephemera, box 88, folder 35, Princeton University Library Digital Collections.",
+          "italic": true
+        },
+        {
+          "type": "link",
+          "url": "https://digital-collections.princeton.edu/i/50-aniversario-c%C3%ADrculo-cubano-puert/item/95dcc859-c115-471a-98f7-d0f77faf90ca/metadata?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "View archival record"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Jan Assmann’s discussion of cultural memory draws attention to the role of commemorations, texts, and institutional practices in sustaining particular representations of the past across generations (129). The anniversary publication and the association’s regulations illuminate complementary aspects of this process. While the publication commemorates the institution’s continuity, the regulations articulate an aspiration to transmit a particular image of Cuba to future generations. Whether younger generations recognized themselves in the image of Cuba that the association sought to preserve remains an open historical question. The testimonies collected in "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": ", for example, records the online publication of the version uploaded by MictilBrand Studios, not necessarily the date on which its testimonies were recorded or its production completed. Such differences matter because the circulation of a documentary creates another historical moment in the life of the accounts it contains. Experiences narrated retrospectively are selected and arranged for an audience, and their subsequent publication allows those interpretations to circulate beyond the circumstances of the original recording."
+          "text": " offer an opportunity to examine how individuals articulate their own relationships with that inherited past."
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "heading-two",
@@ -271,24 +391,24 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The relationship between historical periodization and remembered community formation becomes particularly visible in Andrés Candelario's intervention in "
+          "text": "Whose experiences become central to the history of a migrant community? In "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": ". In the sequence from 01:33 to 03:03, he places particular emphasis on Cubans who arrived in Puerto Rico during the 1960s and 1970s. His account gives these decades prominence in the history of a recognizable exile community (Bonilla 00:01:33–00:03:03). Read alongside the chronology, this periodization raises a question that cannot be resolved simply by comparing dates: how does a particular generation's experience of migration become a reference point for explaining the formation of a wider community?"
+          "text": ", the relationship between migration and belonging emerges through the perspectives of participants who occupy different positions within that history. Their accounts offer an opportunity to examine how particular periods acquire significance through the experiences subsequently associated with them."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ]
     },
@@ -296,8 +416,8 @@
       "type": "paragraph",
       "children": [
         {
-          "bold": true,
-          "text": ""
+          "text": ".",
+          "italic": true
         }
       ]
     },
@@ -313,24 +433,6 @@
       "end": 184,
       "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
       "type": "event",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
@@ -372,43 +474,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Alessandro Portelli's “What Makes Oral History Different” provides a methodological approach to this question. His analysis distinguishes the information that narrators communicate about past events from the meanings they assign to those events through recollection and narrative organization. Applying this distinction to Candelario requires attention to the specific community he describes. The prominence of the 1960s and 1970s in his account may reveal the historical importance of those migrations for a particular understanding of Cuban exile in Puerto Rico. It does not, by itself, establish that earlier Cuban social networks were absent or that later migrants necessarily shared the same interpretation of community origins."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The documentary adds another level of mediation. Candelario's account is not an unedited historical record presented independently of its audiovisual setting; it forms part of a film that selects speakers and organizes their interventions into a broader narrative. The emphasis assigned to a particular period therefore emerges through both the participant's explanation and its position within the documentary. Reading the fragment alongside the chronology allows these different operations to be examined without treating one source as historically objective and the other as merely subjective. Both involve selection, although they do so through different procedures and for different purposes."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The resulting comparison identifies three related but distinct temporal dimensions: the dates of historical events, the periods through which people interpret their lives, and the later moments when these interpretations enter publicly circulating records. A community may have an institutional history preceding a migration wave that later acquires exceptional significance in its collective remembrance. That significance belongs to the history of the community as well, provided it is not mistaken for evidence that all its members experienced the past in the same way."
+          "text": "Later in the documentary, Andrés Candelario identifies Cubans who arrived in Puerto Rico during the 1960s and 1970s as a significant generation in the history of the local exile community (Bonilla 00:37:40–00:39:02). Read alongside the records of the Círculo Cubano, his account reveals a difference between the historical formation of an association and the emergence of a collective identification with exile. The institution registered in 1949 subsequently became part of a social landscape transformed by migrations associated with political displacement, personal losses, and changing expectations concerning Cuba’s future."
         }
       ],
       "align": "justify"
@@ -426,29 +492,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Rather than resolving these differences into a single chronology of exile, the interactive timeline makes them available for comparative investigation. The following section turns from the organization of historical time to the experiences of departure represented in "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ", examining how revolutionary change, political classifications, family relationships, and the expectation of return shaped different understandings of migration."
+          "text": "Alessandro Portelli’s distinction between historical events and the meanings attributed to them through recollection provides a useful approach to this difference (67). Candelario’s emphasis on the 1960s and 1970s invites consideration of how the experiences of a particular generation came to inform a broader understanding of Cuban community life in Puerto Rico. A chronology organized around institutional registration would locate an important beginning in 1949. A chronology concerned with the consolidation of a collective understanding of exile might privilege the decades following the Revolution. The coexistence of these temporal perspectives helps explain how a community with an established institutional history could come to be remembered through the experiences of a later generation."
         }
       ],
       "align": "justify"
     },
     {
-      "type": "heading-two",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "image",
-      "url": "https://iiif-cloud.princeton.edu/iiif/2/1d%2Fa2%2F02%2F1da202132c664d269fc62cb0fe7ad71b%2Fintermediate_file/full/!453,535/0/default.jpg",
+      "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
@@ -459,7 +510,58 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Through the selection, sequencing, and juxtaposition of testimonies, "
+        },
+        {
+          "text": "Ecos del Exilio",
+          "italic": true
+        },
+        {
+          "text": " participates in the production of a public memory of Cuban migration to Puerto Rico. The documentary also becomes part of the historical record through which subsequent generations may encounter, interpret, and question the experiences of those who preceded them. Its publication on YouTube by MictilBrand Studios on July 30, 2017, introduced another moment into this history, extending the circulation of these recorded accounts beyond the circumstances of their original production."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For those who experienced the transformations of 1959, however, the historical significance that departure would eventually acquire was still uncertain. Leaving Cuba could involve immediate decisions about employment, property, education, and family responsibilities, even as the duration of separation remained unresolved. How did an absence initially imagined as temporary become an experience remembered as exile?"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": "The following section examines how participants in "
+        },
+        {
+          "text": "Ecos del Exilio",
+          "italic": true
+        },
+        {
+          "text": " reconstruct the circumstances of their departure and the political, familial, and material conditions that shaped their understanding of leaving Cuba."
         }
       ]
     },
@@ -496,10 +598,41 @@
       ]
     },
     {
-      "type": "heading-two",
+      "type": "paragraph",
       "children": [
         {
           "text": "Works Cited"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "italic": true,
+          "text": "The Abolition of Slavery in Cuba and Porto Rico"
+        },
+        {
+          "text": ". By Several Cuban and Porto-Rican Abolitionists, Wm. C. Bryant & Co., 1865. "
+        },
+        {
+          "text": "Library of Congress",
+          "italic": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "type": "link",
+          "url": "https://www.loc.gov/item/unk80009034/",
+          "children": [
+            {
+              "text": "www.loc.gov/item/unk80009034/"
+            }
+          ]
+        },
+        {
+          "text": "."
         }
       ]
     },
@@ -541,21 +674,21 @@
           "italic": true
         },
         {
-          "text": ". MictilBrand Studios, "
+          "text": ". "
         },
         {
           "text": "YouTube",
           "italic": true
         },
         {
-          "text": ", uploaded 30 July 2017, "
+          "text": ", uploaded by MictilBrand Studios, 30 July 2017, "
         },
         {
           "type": "link",
           "url": "https://www.youtube.com/watch?v=j0a52tQ5sls",
           "children": [
             {
-              "text": "https://www.youtube.com/watch?v=j0a52tQ5sls"
+              "text": "www.youtube.com/watch?v=j0a52tQ5sls"
             }
           ]
         },
@@ -575,14 +708,14 @@
           "italic": true
         },
         {
-          "text": ". Revised 2005. "
+          "text": ". Revised 2005, "
         },
         {
           "type": "link",
-          "url": "https://www.casacubapr.com/_files/ugd/712fbb_f3e46d4384574f89a4179dfe92176308.pdf",
+          "url": "https://www.casacubapr.com/_files/ugd/712fbb_f3e46d4384574f89a4179dfe92176308.pdf?utm_source=chatgpt.com",
           "children": [
             {
-              "text": "https://www.casacubapr.com/_files/ugd/712fbb_f3e46d4384574f89a4179dfe92176308.pdf"
+              "text": "www.casacubapr.com"
             }
           ]
         },
@@ -602,14 +735,14 @@
           "italic": true
         },
         {
-          "text": ", Migration Policy Institute, 6 July 2017. "
+          "text": ", Migration Policy Institute, 6 July 2017, "
         },
         {
           "type": "link",
-          "url": "https://www.migrationpolicy.org/journal/country-profile/cuban-migration-postrevolution-exodus-ebbs-and-flows",
+          "url": "https://www.migrationpolicy.org/journal/country-profile/cuban-migration-postrevolution-exodus-ebbs-and-flows?utm_source=chatgpt.com",
           "children": [
             {
-              "text": "https://www.migrationpolicy.org/journal/country-profile/cuban-migration-postrevolution-exodus-ebbs-and-flows"
+              "text": "www.migrationpolicy.org"
             }
           ]
         },
@@ -622,7 +755,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Duany, Jorge. “Inmigración de cubanos y dominicanos a Puerto Rico.” "
+          "text": "———. “Inmigración de cubanos y dominicanos a Puerto Rico.” "
         },
         {
           "text": "EnciclopediaPR",
@@ -633,10 +766,10 @@
         },
         {
           "type": "link",
-          "url": "https://enciclopediapr.org/content/inmigracion-de-cubanos-y-dominicanos-a-puerto-rico/",
+          "url": "https://enciclopediapr.org/content/inmigracion-de-cubanos-y-dominicanos-a-puerto-rico/?utm_source=chatgpt.com",
           "children": [
             {
-              "text": "https://enciclopediapr.org/content/inmigracion-de-cubanos-y-dominicanos-a-puerto-rico/"
+              "text": "enciclopediapr.org"
             }
           ]
         },
@@ -649,21 +782,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Portelli, Alessandro. “What Makes Oral History Different.” "
-        },
-        {
-          "text": "The Death of Luigi Trastulli and Other Stories: Form and Meaning in Oral History",
+          "text": "50 aniversario. Círculo Cubano de Puerto Rico. 21 de mayo de 1999. Ballroom, San Juan Hotel & Casino, Isla Verde.",
           "italic": true
         },
         {
-          "text": ", State University of New York Press, 1991, pp. 45–58. "
+          "text": " El Nuevo Día, 1999. Latin American Ephemera, box 88, folder 35. "
+        },
+        {
+          "text": "Princeton University Library Digital Collections",
+          "italic": true
+        },
+        {
+          "text": ", "
         },
         {
           "type": "link",
-          "url": "https://doi.org/10.2307/jj.18255477.6",
+          "url": "https://digital-collections.princeton.edu/i/50-aniversario-c%C3%ADrculo-cubano-puert/item/95dcc859-c115-471a-98f7-d0f77faf90ca/metadata?utm_source=chatgpt.com",
           "children": [
             {
-              "text": "https://doi.org/10.2307/jj.18255477.6"
+              "text": "digital-collections.princeton.edu"
             }
           ]
         },
@@ -676,7 +813,80 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Library of Congress. “"
+        },
+        {
+          "type": "link",
+          "url": "https://guides.loc.gov/world-of-1898/abolition-slavery-puerto-rico?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Abolition of Slavery in Puerto Rico"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "World of 1898: International Perspectives on the Spanish American War",
+          "italic": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "———. “"
+        },
+        {
+          "type": "link",
+          "url": "https://guides.loc.gov/world-of-1898/cuba-overview?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Cuba in 1898"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "World of 1898: International Perspectives on the Spanish American War",
+          "italic": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Portelli, Alessandro. “"
+        },
+        {
+          "type": "link",
+          "url": "https://jmikelyons.com/wp-content/uploads/2014/01/portelli-what-makes-oral-history-different.pdf",
+          "children": [
+            {
+              "text": "What Makes Oral History Different"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "The Oral History Reader",
+          "italic": true
+        },
+        {
+          "text": ", edited by Robert Perks and Alistair Thomson, Routledge, 1998, pp. 63–74."
         }
       ]
     }
@@ -689,7 +899,7 @@
   "slug": "ii-a-connected-chronology",
   "created_at": "2026-11-06T00:32:39.414Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:32:25.499Z",
+  "updated_at": "2026-12-14T10:39:34.308Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
