@@ -63,7 +63,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Remembering Cuba, Claiming Authority",
+          "text": "1. Remembering Cuba, Claiming Authority",
           "bold": true
         }
       ],
@@ -144,7 +144,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "The Cuba of the 1950s: Nostalgia and the Representation of a National Past",
+          "text": "2. The Cuba of the 1950s: Nostalgia and the Representation of a National Past",
           "bold": true
         }
       ],
@@ -225,8 +225,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Remembering 1950s Cuba: Exile and Selective Memory.",
-          "italic": true
+          "text": "Remembering 1950s Cuba: Exile and Selective Memory."
         }
       ],
       "align": "justify"
@@ -336,7 +335,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Political Responsibility and the Burden of Inherited History",
+          "text": "3. Political Responsibility and the Burden of Inherited History",
           "bold": true
         }
       ],
@@ -527,7 +526,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Family Memory and the Authority to Interpret Cuba",
+          "text": "4. Family Memory and the Authority to Interpret Cuba",
           "bold": true
         }
       ],
@@ -599,7 +598,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Family Memory and the Authority to Interpret Cuba.",
+          "text": "5. Family Memory and the Authority to Interpret Cuba.",
           "italic": true,
           "bold": true
         }
@@ -730,7 +729,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Political Voices from Cuba and the Possibility of a Shared Future",
+          "text": "6. Political Voices from Cuba and the Possibility of a Shared Future",
           "bold": true
         }
       ]
@@ -901,7 +900,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Documentary Representation and the Limits of a Unified Community Narrative",
+          "text": "7. Documentary Representation and the Limits of a Unified Community Narrative",
           "bold": true
         }
       ],
@@ -1040,7 +1039,7 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "heading-two",
       "children": [
         {
           "text": ""
@@ -1048,10 +1047,10 @@
       ]
     },
     {
-      "type": "heading-two",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Works Cited — Working Bibliography"
+          "text": "Work Cited"
         }
       ]
     },
@@ -1066,7 +1065,7 @@
           "italic": true
         },
         {
-          "text": ". Amnesty International, 2013. [Exact report title and publication details to be verified.]"
+          "text": ". Amnesty International, 2013. "
         }
       ]
     },
@@ -1184,7 +1183,7 @@
           "italic": true
         },
         {
-          "text": ". University of California Press, 2006. [Historical discussion and precise page references to be verified.]"
+          "text": ". University of California Press, 2006."
         }
       ]
     },
@@ -1206,6 +1205,6 @@
   "slug": "viii-who-speaks-for-cuba-political-memory-r",
   "created_at": "2026-11-06T14:23:30.957Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-05T19:52:04.598Z",
-  "updated_by": "raymondhyser"
+  "updated_at": "2026-12-14T08:43:33.496Z",
+  "updated_by": "Clerchme"
 }
