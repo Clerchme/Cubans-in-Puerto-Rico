@@ -1,60 +1,10 @@
 {
   "content": [
     {
-      "type": "paragraph",
+      "type": "heading-two",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "italic": true,
-          "text": "Competing Interpretations of the Past and the Authority to Define Community",
-          "bold": true
-        }
-      ],
-      "align": "center"
-    },
-    {
-      "type": "paragraph",
-      "align": "center",
-      "children": [
-        {
-          "italic": true,
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "center",
-      "children": [
-        {
-          "italic": true,
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "Competing Interpretations of the Past and the Authority to Define Community"
         }
       ],
       "align": "justify"
@@ -71,19 +21,19 @@
     },
     {
       "type": "heading-three",
+      "align": "justify",
       "children": [
         {
           "bold": true,
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The preceding sections have examined how Cuban migrants and their descendants maintained relationships with their country of origin through family memory, community institutions, temporary return, material assistance, and political engagement. These relationships did not necessarily produce shared interpretations of Cuba or of the historical circumstances that transformed the lives of its emigrants. On the contrary, the persistence of attachment could make disagreements particularly consequential. Remembering the country left behind involved not only identifying significant experiences, but also deciding what those experiences meant and what obligations they might establish for others. Within this process, particular recollections could become claims about political legitimacy, historical responsibility, and the appropriate ways of maintaining Cuban belonging."
+          "text": "A childhood remembered through economic hardship, a family history organized around the loss of property, and an account of opportunities associated with revolutionary change can all refer to the same country and historical period. When these experiences circulate among emigrants and their descendants, they contribute to different understandings of the circumstances that made departure possible, desirable, or necessary. Their significance extends beyond the individuals who experienced them when particular memories become the basis for judgments about how others should understand Cuba and maintain their relationships with the island."
         }
       ],
       "align": "justify"
@@ -108,7 +58,7 @@
           "italic": true
         },
         {
-          "text": " brings these disagreements into view through the juxtaposition of participants who occupy different positions in relation to revolutionary change. Some recall a Cuba associated with prosperity and stability before 1959, while others emphasize inequalities that preceded the Revolution or the opportunities it subsequently created. Later sequences introduce disputes over political responsibility and the right of descendants to interpret Cuba independently of their families' convictions. These differences cannot be reduced to contrasting emotional responses. They concern the authority through which particular interpretations of the past acquire significance beyond the individuals who articulate them."
+          "text": " brings these disagreements into view through the juxtaposition of participants who occupy different positions in relation to revolutionary change. Some recall a Cuba associated with prosperity and stability before 1959, while others emphasize inequalities that preceded the Revolution or the opportunities it subsequently created. Later sequences introduce disputes over political responsibility and the right of descendants to interpret Cuba independently of their families' convictions."
         }
       ],
       "align": "justify"
@@ -126,7 +76,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "This section therefore approaches community memory as a field of interpretation and disagreement rather than a repository of uniformly shared experiences. Its central concern is not to determine which participant possesses an authentic Cuban identity. Instead, it examines how historical recollections become arguments about national belonging, political responsibility, and the future of relationships between Cuba and its emigrant communities."
+          "text": "Within the history of Cuban migration to Puerto Rico, the circulation of these accounts raises questions about the relationship between experience and authority. Under what circumstances does a personal recollection become a representation of national history? How does the experience of political displacement establish expectations for people born decades later? Who acquires the authority to determine which relationships with Cuba are consistent with loyalty to a family's past?"
         }
       ],
       "align": "justify"
@@ -139,13 +89,21 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The distinction between remembering an experience and claiming the authority to interpret it for others connects the preceding discussions of family memory, associational life, return, and transnational engagement. The disagreements preserved in the documentary offer an opportunity to examine how Cuban community memory develops through the circulation of competing historical judgments and the relationships within which those judgments acquire influence."
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "heading-three",
       "children": [
         {
-          "text": "2. The Cuba of the 1950s: Nostalgia and the Representation of a National Past",
-          "bold": true
+          "text": "2. The Cuba of the 1950s: Nostalgia and the Representation of a National Past"
         }
       ],
       "align": "justify"
@@ -155,7 +113,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -164,33 +121,23 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "A brief sequence in "
+          "text": "In a brief sequence of "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " presents participants recalling Cuba during the 1950s through a language of nostalgia and loss. The country remembered in their accounts is associated with a particular historical period preceding the revolutionary transformation of 1959 (Bonilla 00:30:45–00:31:11). Such recollections are significant because they demonstrate how migration can establish a specific moment as a reference point for evaluating subsequent political and social change. The remembered country becomes meaningful not simply as a territory left behind, but as an account of the life that departure interrupted."
+          "text": ", a participant reflects on the nostalgia of Cubans who emigrated during the 1960s and early 1970s, identifying the Cuba of the 1950s as a significant reference point in their recollections (Bonilla 00:30:45–00:31:11). Earlier in the documentary, another passage evokes the musical and economic vitality associated with the period alongside memories of homes and businesses lost through revolutionary change (Bonilla 00:13:04–00:14:10). Read together, the two sequences invite consideration of how a particular historical moment acquired the capacity to represent an entire country within the memories of some emigrants."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
         }
       ],
       "align": "justify"
@@ -211,40 +158,14 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Remembering 1950s Cuba: Exile and Selective Memory."
-        }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The significance of this nostalgia does not depend on treating the participants' memories as either historically comprehensive or fundamentally unreliable. Individuals remember circumstances they encountered from particular social positions, and those circumstances may have been materially meaningful in their lives. The interpretive difficulty emerges when the experiences of one group become the principal measure through which an entire society is represented. Memories of professional opportunity, consumption, security, or cultural vitality can describe genuine experiences without accounting for people whose lives were marked by rural poverty, racial discrimination, economic insecurity, or political repression during the same period."
+          "text": "The significance of this nostalgia does not depend on treating the participants' memories as either historically comprehensive or fundamentally unreliable. Individuals remember circumstances they encountered from particular social positions, and those circumstances may have been materially meaningful in their lives. The interpretive difficulty emerges when memories of security, professional opportunity, consumption, or cultural vitality become the principal measure through which the circumstances of an entire population are evaluated."
         }
       ],
       "align": "justify"
@@ -262,7 +183,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Robin D. Moore's historical research on Cuban cultural life before 1959 provides a framework for recognizing the coexistence of cultural development and social inequality. The existence of influential musical industries, urban cultural institutions, and sectors of substantial affluence did not eliminate the unequal conditions through which Cubans participated in these developments. Remembering prosperity and recognizing inequality are therefore not mutually exclusive interpretations. They become incompatible only when one account claims to represent the totality of national experience."
+          "text": "Robin D. Moore's examination of Cuban musical life during the 1950s situates the cultural vitality of the period within the political and social circumstances of the Batista government. The development of internationally influential musical practices and cultural industries coincided with substantial social inequalities and political conflict (Moore). The coexistence of these historical conditions makes the social position of the person remembering particularly important. Access to the opportunities associated with prosperity varied according to the circumstances in which individuals lived, worked, and participated in the country's economic and cultural institutions."
         }
       ],
       "align": "justify"
@@ -280,7 +201,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Jan Assmann's discussion of cultural memory helps clarify how particular recollections can acquire broader authority. Memory does not preserve the past independently of the social frameworks through which people interpret it. Groups organize remembrance around experiences, references, and concerns that allow them to articulate continuity across time (130). In the context of migration, a remembered image of Cuba can consequently become more than a personal account. It may serve as a reference through which a community explains its origins, evaluates political change, and identifies the circumstances it considers responsible for displacement."
+          "text": "The distinction acquires greater significance when the documentary's representations of the 1950s are considered alongside Olga's earlier recollections. Her memories of poverty and the search for employment in Havana provide a different point of departure for interpreting revolutionary change. The possibility of remaining in the capital occupies an important place in her assessment of the opportunities that followed the Revolution (Bonilla 00:03:08–00:04:15). What appears in one family history as the interruption of economic security enters another biography through the possibility of acquiring it."
         }
       ],
       "align": "justify"
@@ -298,7 +219,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "This process is visible when the documentary's nostalgic representations are placed beside Olga's earlier recollections of poverty and revolutionary change. Her account associates the Revolution with opportunities that had previously been inaccessible, introducing another interpretation of the same historical transformation (Bonilla 00:03:08–00:04:15). The contrast does not require choosing between the authenticity of one memory and the falsity of another. Instead, it reveals how unequal social positions shaped the experiences through which individuals subsequently understood the Revolution. An account organized around the loss of prosperity and another organized around the acquisition of opportunity can coexist within the history of the same society."
+          "text": "Jan Assmann's discussion of cultural memory helps clarify how particular recollections can acquire broader authority. Memory does not preserve the past independently of the social frameworks through which people interpret it. Groups organize remembrance around experiences, references, and concerns that allow them to articulate continuity across time (130). In the context of Cuban migration, the circumstances associated with a family's final years on the island may become especially prominent because they provide a point of comparison with the life subsequently established abroad. As those recollections circulate among relatives and within community institutions, the period immediately preceding departure can acquire an importance disproportionate to its duration within the country's history."
         }
       ],
       "align": "justify"
@@ -316,7 +237,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The comparison raises a broader question about historical authority. When an influential narrative identifies one period as the lost national ideal, what happens to the experiences of those for whom that period represented exclusion or hardship? The issue is not nostalgia itself, but the conditions under which nostalgia becomes a claim about the nation as a whole. Reading these testimonies comparatively makes it possible to recognize the significance of remembered losses while resisting the transformation of a particular social experience into an exhaustive representation of Cuba."
+          "text": "Svetlana Boym's distinction between restorative and reflective nostalgia introduces a further consideration. A longing for an earlier home can encourage efforts to recover an image of historical continuity, while other forms of remembrance accommodate the distance and contradictions separating the present from the remembered past (chs. 4–5). The distinction becomes particularly useful when examining the movement between an individual's account of loss and a broader judgment about the country from which that individual departed."
         }
       ],
       "align": "justify"
@@ -326,8 +247,25 @@
       "align": "justify",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For descendants growing up in Puerto Rico, the Cuba of the 1950s could consequently become familiar through descriptions of places, relationships, and opportunities that preceded their own lives. The historical question concerns whose experiences acquire sufficient visibility to shape that familiarity. When prosperity becomes the defining characteristic of the remembered nation, the circumstances of people whose lives were marked by economic insecurity become more difficult to recognize within the same account of national history. The documentary's juxtaposition of these perspectives allows the social inequalities of the past to enter the analysis of how that past is subsequently remembered."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -346,6 +284,7 @@
       "align": "justify",
       "children": [
         {
+          "bold": true,
           "text": ""
         }
       ]
@@ -361,26 +300,16 @@
           "italic": true
         },
         {
-          "text": ". Participants disagree about who should bear responsibility for Cuba's political circumstances. Some associate responsibility with those who supported Fidel Castro and subsequently emigrated. Others challenge the implication that people who were not yet born should answer for decisions made by earlier generations. References to imprisonment also introduce the risks involved in political opposition (Bonilla 00:40:58–00:41:59)."
+          "text": ". A participant recalls reproaches directed toward members of the generation that supported the Revolution and subsequently left Cuba. The discussion raises questions about the responsibilities attributed to those who emigrated and the risks that people remaining on the island might be expected to assume in pursuing political change. The reference to imprisonment gives particular significance to the unequal circumstances under which political decisions are made (Bonilla 00:40:58–00:41:59). An earlier sequence also introduces the language of guilt into exchanges concerning those who left and those who remained (Bonilla 00:14:12–00:14:50)."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
         }
       ],
       "align": "justify"
@@ -401,41 +330,14 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Blame, Generations, and Political Responsibility.",
-          "italic": true
-        }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The disagreement involves several questions that must be distinguished. Supporting a revolutionary movement, participating in government, accepting particular policies, and exercising political authority are not equivalent actions. Nor does support expressed at one historical moment automatically establish agreement with everything that subsequently occurs. The documentary's references to having voted for Fidel Castro require particular care when applied to the revolutionary transition of 1959. Castro did not assume the position of prime minister through a presidential election that year. Distinguishing popular support for the Revolution from a specific electoral mandate is necessary when interpreting the participants' language of responsibility."
+          "text": "Supporting a revolutionary movement, participating in government, accepting particular policies, and exercising political authority are not equivalent actions. Nor does support expressed at one historical moment automatically establish agreement with everything that subsequently occurs. The retrospective interpretation of political participation becomes particularly difficult when judgments about earlier decisions depend on knowledge of developments that individuals could not fully anticipate at the time. The distinction between supporting the overthrow of Batista and endorsing subsequent revolutionary policies illustrates the importance of reconstructing the circumstances under which particular commitments developed."
         }
       ],
       "align": "justify"
@@ -453,7 +355,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Hannah Arendt's essay “Collective Responsibility” provides a useful conceptual distinction between personal guilt and responsibility for political circumstances inherited through collective membership. For Arendt, guilt concerns actions in which a person has participated, while political responsibility can involve consequences of events or institutions that individuals did not personally create (43–44). Applied to the documentary, this distinction helps explain why the experiences of later generations cannot be understood through the automatic transmission of culpability. A descendant may inherit the consequences of a political history without having participated in the decisions that produced it."
+          "text": "Hannah Arendt's essay “Collective Responsibility” provides a useful conceptual distinction between personal guilt and responsibility for political circumstances inherited through collective membership. For Arendt, guilt concerns actions in which a person has participated, while political responsibility can involve consequences of events or institutions that individuals did not personally create (Arendt). Her distinction introduces a question relevant to the documentary's discussion of migration. What responsibilities might people recognize toward a political history whose consequences they continue to experience despite having exercised little influence over the decisions that produced it?"
         }
       ],
       "align": "justify"
@@ -471,7 +373,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The distinction also complicates the positions of those who experienced the revolutionary period directly. Individuals occupied unequal positions of authority, possessed different information, and encountered different opportunities for political action. Supporting the overthrow of Batista cannot independently establish subsequent agreement with all revolutionary policies. Conversely, the existence of political repression requires attention to the costs associated with dissent. A person's failure to challenge a government publicly cannot be treated as sufficient evidence of ideological agreement when opposition may entail imprisonment or other sanctions."
+          "text": "The reference to imprisonment complicates judgments about the responsibilities of people who remained in Cuba. Amnesty International's 2013 report, covering events in 2012, documented detentions and restrictions affecting peaceful demonstrators, independent journalists, and human rights advocates (Amnesty International). These circumstances provide historical context for understanding the personal consequences that political participation could entail during the period represented in the documentary. They also complicate attempts to infer political agreement from the absence of public opposition."
         }
       ],
       "align": "justify"
@@ -489,7 +391,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The reference to incarceration in the documentary makes this qualification particularly important. Amnesty International documented detentions and restrictions affecting political expression and peaceful activism in Cuba during the period surrounding the documentary's production. Such evidence provides historical context for understanding why participants might disagree about the possibilities of political resistance. It does not establish the circumstances of every individual mentioned in the film, but it demonstrates the importance of distinguishing a judgment about political responsibility from assumptions about the freedom to act."
+          "text": "The geographical position from which a judgment is expressed becomes especially consequential in this context. An emigrant established in Puerto Rico and a person residing in Cuba might share an interest in political transformation while encountering substantially different conditions for expressing that interest. Expectations that others should assume the risks of political opposition raise questions about how responsibility is distributed across geographical distance. The distinction recalls Guillermo Toledo's discussion of peaceful opposition in the preceding section and the relationship between political commitments expressed abroad and initiatives undertaken within the island."
         }
       ],
       "align": "justify"
@@ -507,7 +409,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The exchange ultimately concerns the relationship between historical accountability and inherited obligation. Later generations may recognize responsibilities toward Cuba or toward people affected by its political institutions without accepting guilt for decisions they did not make. The documentary reveals how these distinctions become contested within discussions of exile, where interpretations of the past may also establish expectations about political commitments in the present."
+          "text": "The disagreement extends beyond the attribution of responsibility for the revolutionary period. It also concerns the authority to determine what subsequent generations should do about its consequences. Within families and emigrant communities, memories of political participation, separation, and loss can become the basis for expectations concerning the commitments of people whose own political experiences developed under different historical circumstances."
         }
       ],
       "align": "justify"
@@ -517,8 +419,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ]
     },
@@ -526,8 +427,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "4. Family Memory and the Authority to Interpret Cuba",
-          "bold": true
+          "text": "4. Family Memory and the Authority to Interpret Cuba"
         }
       ],
       "align": "justify"
@@ -537,7 +437,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -562,8 +461,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ],
       "align": "justify"
@@ -584,10 +482,21 @@
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
+      "children": [
+        {
+          "text": "These disagreements cannot be explained simply through an opposition between older migrants and younger descendants. The sequence includes differences among people who occupy comparatively similar generational positions. Some understand inherited accounts as reasons to maintain distance from Cuba, while others consider those same histories compatible with visiting the island or developing an independent interpretation of its present circumstances."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": ""
@@ -598,9 +507,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "5. Family Memory and the Authority to Interpret Cuba.",
-          "italic": true,
-          "bold": true
+          "text": "The movement between fear and curiosity within the sequence deserves particular attention. At approximately 44:36, inherited accounts contribute to the expression of apprehension surrounding a possible encounter with Cuba. By approximately 45:15, the discussion introduces an interest in acquiring knowledge of the country through personal experience. The documentary brings these positions into close proximity, allowing viewers to consider how relationships of trust within families can produce different expectations about a place that descendants have come to know through the experiences of others."
         }
       ],
       "align": "justify"
@@ -610,7 +517,115 @@
       "align": "justify",
       "children": [
         {
-          "italic": true,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Robyn Fivush's research on family narratives provides a framework for understanding this process. Her examination of autobiographical development emphasizes the role of family interaction in the formation of personal narratives and the values associated with them (Fivush). Within the documentary, the significance of family storytelling extends to decisions about the future. A recollection of danger may influence whether a descendant considers a journey advisable, while an account of family life before migration may encourage a desire to encounter the places where that history unfolded."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The distinction between knowledge and obligation becomes particularly important here. A descendant may accept a relative's account of dispossession or persecution, recognize the suffering associated with that experience, and nevertheless reach a different conclusion about visiting Cuba. Such a decision introduces another interpretation of what loyalty to a family history might involve. For some descendants, maintaining distance may express solidarity with relatives who experienced political displacement. For others, acquiring an independent knowledge of Cuba may represent an effort to understand more fully the history that shaped their family."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The diversity of these positions also complicates the expectation that generational succession will inevitably produce reconciliation or political disengagement. Peggy Levitt and Nina Glick Schiller's discussion of generational experiences within transnational social fields emphasizes the different relationships and circumstances through which descendants encounter their families' countries of origin (1017–18). Growing up in Puerto Rico could provide a common geographical setting for the formation of these perspectives while leaving considerable variation in the political significance individuals attributed to their Cuban heritage."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The documentary's editing is significant here. By arranging contrasting interviews into a sequence, Bonilla produces an encounter among positions that may not have been expressed in a single conversation. The viewer encounters disagreement through the succession of voices, the duration assigned to particular statements, and the relationships established between them. The audiovisual arrangement makes the differences among descendants available for comparison while leaving open whether the participants themselves encountered one another's arguments."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The capacity of family memory to sustain an interest in Cuba may therefore outlast the authority of earlier generations to determine the form that interest should take. The transmission of belonging can generate questions that become part of the subsequent history of the family, including disagreements over who may interpret its experiences and decide what obligations follow from them."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "5. Berta Soler, Women's Political Activism, and the Possibility of Return",
+          "bold": true
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-three",
+      "align": "justify",
+      "children": [
+        {
           "bold": true,
           "text": ""
         }
@@ -620,160 +635,23 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "These disagreements cannot be explained simply through an opposition between older migrants and younger descendants. The sequence includes differences among people who occupy comparatively similar generational positions. Some understand inherited accounts as reasons to maintain distance from Cuba, while others consider those same histories compatible with visiting the island or developing an independent interpretation of its present circumstances. Generational succession does not therefore produce a predictable political outcome."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Robyn Fivush's research on family narratives provides a framework for understanding this process. Family memories develop through interactions in which experiences are narrated, interpreted, and reconsidered. The meanings assigned to an event can change as different participants contribute to its narration. In the documentary, however, the disagreement extends beyond how the past is remembered. It also concerns whether an interpretation inherited from relatives should determine the choices of people who did not experience the original event."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "This is a distinction between receiving a history and accepting the authority attached to a particular reading of that history. A descendant may recognize that parents or grandparents experienced dispossession, separation, or political persecution without concluding that those experiences require an identical position toward contemporary Cuba. Such a distinction does not invalidate family testimony. It recognizes that the meaning of inherited experience may become the subject of further interpretation."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The coexistence of fear and curiosity is especially revealing. Accounts communicated through trusted family relationships can influence expectations of a place that descendants have never visited. At the same time, curiosity may introduce the desire to encounter that place independently of earlier descriptions. The resulting tension does not establish that direct experience is necessarily more authoritative than family memory. Rather, it makes visible different sources of knowledge through which people construct their relationship with Cuba."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The documentary's editing is significant here. By arranging contrasting interviews into a sequence, Bonilla produces an encounter among positions that may not have been expressed in a single conversation. The film allows viewers to compare these interpretations, but the montage should not be mistaken for evidence that the participants directly responded to one another. The disagreement becomes publicly legible through both the accounts recorded and the audiovisual arrangement in which they appear."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The resulting comparison reveals that the transmission of Cuban belonging does not necessarily involve the transmission of political agreement. Family histories can remain important while descendants reconsider the obligations that others attach to them. The relationship between remembrance and authority therefore remains open to negotiation, making disagreement part of the history of community memory rather than evidence of its disappearance."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-three",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-three",
-      "align": "justify",
-      "children": [
-        {
-          "text": "6. Political Voices from Cuba and the Possibility of a Shared Future",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "heading-three",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The question of who may interpret Cuba also requires attention to voices speaking from within the island. In another sequence, "
+          "text": "The question of who may interpret Cuba also requires attention to voices associated with political activism within the island. In another sequence, "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " presents a brief excerpt from an intervention by Berta Soler, associated with the Damas de Blanco. She expresses the hope that Cubans living abroad, including political exiles, will eventually be able to return to their country (Bonilla 00:21:04–00:21:44). Her statement introduces a perspective on return that differs from the experiences narrated by migrants themselves."
+          "text": " presents a brief excerpt from an intervention by Berta Soler, associated with the Damas de Blanco. She expresses the hope that Cubans living abroad, including political exiles, will eventually be able to return to their country (Bonilla 00:21:04–00:21:44). Her intervention introduces a perspective on the future of emigrants articulated by a woman whose political involvement developed through experiences of imprisonment and family separation within Cuba."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
         }
       ],
       "align": "justify"
@@ -794,41 +672,14 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Berta Soler, the Damas de Blanco, and the Hope of Return.",
-          "italic": true
-        }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The Damas de Blanco emerged in 2003 following the imprisonment of seventy-five Cuban government critics. Relatives of the imprisoned men organized public demonstrations demanding their release, making white clothing, attendance at Mass, and peaceful processions recognizable features of their activism. The organization's subsequent activities extended to demands for civil and political liberties. Soler's intervention therefore belongs to a history in which family relationships and political advocacy became closely connected."
+          "text": "The Damas de Blanco emerged in 2003 following the imprisonment of seventy-five Cuban government critics. Relatives of the imprisoned men organized public demonstrations demanding their release, making white clothing, attendance at Mass, and peaceful processions recognizable features of their activism. Soler became involved following the imprisonment of her husband, Ángel Moya Acosta, during the crackdown known as the Black Spring. She subsequently assumed the leadership of the organization in 2011 following the death of Laura Pollán (George W. Bush Presidential Center)."
         }
       ],
       "align": "justify"
@@ -846,7 +697,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Her statement also places the possibility of return within a broader discussion of political membership. Whereas some emigrants describe return through memories of childhood, family separation, or attachment to particular places, Soler's appeal raises questions about the political conditions under which those living abroad might again establish a presence in Cuba. Return emerges not simply as an individual journey, but as part of a possible reconfiguration of relationships between the island and its emigrant communities."
+          "text": "In a separate testimony preserved by the George W. Bush Presidential Center, Soler recalls the circumstances under which relatives of the imprisoned men began organizing in Havana. She describes the decision to attend Mass at the Church of Santa Rita on March 30, 2003, the adoption of white clothing, and the subsequent participation of families from other provinces. Her recollections provide insight into the practical decisions through which women experiencing similar circumstances established relationships of collective political action (George W. Bush Presidential Center)."
         }
       ],
       "align": "justify"
@@ -864,7 +715,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The source nevertheless requires careful interpretation. A brief excerpt from a speech does not establish Soler's complete political program, nor does it represent the positions of all Cubans residing on the island. Its historical significance lies in introducing another political voice into the documentary's construction of exile and belonging. Through this inclusion, the film places emigrant experiences in relation to debates occurring within Cuba, without eliminating the differences among participants' understandings of national reconciliation."
+          "text": "The history of the organization introduces a gendered dimension to the relationship between family memory and political authority. The imprisonment of husbands and other relatives placed women in circumstances that required them to seek information, maintain relationships, and advocate for the welfare of family members. Through collective organization, these responsibilities acquired a public expression. Women who initially approached one another through their relationships with imprisoned relatives became political actors capable of articulating demands concerning the treatment of prisoners and the exercise of civil liberties."
         }
       ],
       "align": "justify"
@@ -882,7 +733,43 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The relationship between these positions also complicates the idea that the political future of Cuba can be defined exclusively by any one geographical community. Cuban residents, former residents, and descendants abroad may all maintain relationships with the country's history and future, but they do so from unequal institutional and social positions. Their claims about belonging, participation, and responsibility therefore cannot be treated as identical. The challenge is to examine how these claims are articulated and contested without presuming that one position exhausts the meaning of Cuban national community."
+          "text": "This transformation also invites a comparison with the forms of female participation examined earlier in the history of Cuban associational life in Puerto Rico. Cuquita Yanes's account of her responsibilities within the Círculo Cubano and Soler's recollections of the formation of the Damas de Blanco emerge from substantially different political and institutional circumstances. Their juxtaposition nevertheless draws attention to the organizational work through which women established relationships, coordinated collective activities, and acquired opportunities to speak publicly about the communities in which they participated. The historical circumstances and personal risks associated with those activities differed considerably."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Soler's appeal for the return of Cubans living abroad extends this discussion of political authority to the geographical boundaries of the nation. The possibility of return, previously examined through the experiences of emigrants and their descendants, enters the documentary here through a political intervention concerned with the future of Cuba. Her statement imagines emigrants as participants in a national future despite their prolonged residence elsewhere."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The direction from which the appeal is articulated deserves attention. Whereas emigrants in Puerto Rico discuss the circumstances under which they might visit Cuba or recover relationships with the island, Soler addresses the possibility of their return from a position associated with political opposition within Cuba. The inclusion of her intervention allows the documentary to place the future of Cuban communities abroad within debates over the political conditions of national membership. Her words express one understanding of that future among the different positions represented in the film."
         }
       ],
       "align": "justify"
@@ -900,7 +787,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "7. Documentary Representation and the Limits of a Unified Community Narrative",
+          "text": "6. Documentary Representation and the Authority to Define Community",
           "bold": true
         }
       ],
@@ -911,7 +798,6 @@
       "align": "justify",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
       ]
@@ -920,14 +806,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The disagreements examined on this page reveal a broader dimension of "
+          "text": "The question of who speaks for Cuba also concerns the documentary through which these voices become available to viewers. In "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": ": the documentary does not simply preserve testimonies about the Cuban past. Through the selection and juxtaposition of interviews, it participates in shaping the relationships among competing interpretations of that past. Recollections of prosperity, accounts of revolutionary opportunity, disputes over responsibility, and reflections on inherited political positions appear within a narrative that makes their coexistence visible."
+          "text": ", the relationship between Olga's recollections of poverty, nostalgic accounts of the 1950s, disagreements over political responsibility, and descendants' reflections on visiting Cuba emerges through Bonilla's selection and arrangement of audiovisual material. Participants speak from particular experiences, while the documentary establishes additional relationships among their accounts through editing."
         }
       ],
       "align": "justify"
@@ -945,7 +831,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "These audiovisual relationships should not be interpreted as evidence that the participants collectively reached a shared conclusion. Nor does disagreement establish that the community lacks meaningful connections. The same people may recognize the importance of Cuban family histories, cultural practices, or national symbols while differing substantially over political responsibility and the desirability of renewed contact with the island. Community formation can involve shared references whose meanings remain contested."
+          "text": "The organization of the present digital essay introduces a further level of interpretation. Soler's intervention appears approximately twenty-one minutes into the documentary, yet it occupies the final analytical position in this section. The discussion of nostalgia returns to material presented earlier in the film, while the accounts of descendants invite comparison with testimonies examined in previous sections. The movement across timestamps establishes relationships among statements that viewers encounter in a different order within the original documentary. Through annotation, the historical argument becomes inseparable from decisions about which moments to select, how to contextualize them, and where to place them in relation to other sources."
         }
       ],
       "align": "justify"
@@ -963,7 +849,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "This distinction returns us to the relationship between documentary representation and historical evidence established at the beginning of the essay. An audiovisual testimony provides evidence of what a particular participant recounts or argues within the recorded setting. Its placement within a documentary creates additional interpretive relationships. Historical scholarship and other documentary sources can then contextualize those accounts, establish relevant circumstances, and identify the limitations of particular claims. These operations are related, but none should be substituted for another."
+          "text": "The capacity to revisit particular fragments makes those decisions available for examination. Readers can compare the interpretation offered in an annotation with the recorded testimony, consider the surrounding sequence, and return to earlier discussions of migration, family relationships, and associational life. The resulting encounter with the documentary leaves room for alternative interpretations of the relationships established throughout this essay."
         }
       ],
       "align": "justify"
@@ -981,7 +867,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The sources examined throughout this project also possess different forms of authority. A legal document establishes particular institutional arrangements; a commemorative publication presents an organization's account of its history; a family recollection preserves a narrated experience; a documentary organizes selected statements for public circulation. Their differences cannot be resolved by treating one category as inherently more truthful than all others. Instead, each source must be evaluated in relation to the historical question it can answer."
+          "text": "For Cuban communities in Puerto Rico, disagreements over the meaning of revolutionary change, political responsibility, and the possibility of return belong to the history of migration itself. The circulation of family narratives, the activities of cultural associations, and the participation of emigrants in political debates gave particular interpretations of Cuba opportunities to acquire public authority. Other experiences complicated those interpretations, including the memories of people for whom the Revolution had created opportunities, the judgments of descendants raised in Puerto Rico, and the political aspirations of individuals who continued to live in Cuba."
         }
       ],
       "align": "justify"
@@ -999,7 +885,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The history of Cuban migration to Puerto Rico becomes more intelligible when these differences remain visible. Political departure did not necessarily produce a shared interpretation of the Revolution. Cultural institutions did not encompass every form of Cuban identification. Family memory did not guarantee agreement among descendants. Renewed contact with Cuba did not resolve disagreements about political legitimacy. Yet each of these processes participated in shaping how people maintained, reinterpreted, and contested their relationships with Cuba."
+          "text": "Who speaks for Cuba, then, depends partly on the circumstances under which particular experiences become audible, recognizable, and available for historical interpretation. The answer also depends on who selects those experiences for preservation and circulation. Returning to the longer history of movement between Cuba and Puerto Rico makes it possible to consider how these claims to authority developed across different periods of migration and how the sources assembled throughout this project shape the history that can be told about them."
         }
       ],
       "align": "justify"
@@ -1007,23 +893,6 @@
     {
       "type": "paragraph",
       "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The question of who speaks for Cuba therefore cannot be answered through a single documentary voice, generational position, institutional affiliation, or geographical location. Its significance lies in the plurality of claims through which people understand their relationship to the country's history and future. For the Cuban communities of Puerto Rico, these competing interpretations belong to the history of migration itself. They reveal that community memory is not simply what survives from the past, but also what people continue to debate about the meanings and obligations of that past."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-two",
       "children": [
         {
           "text": ""
@@ -1039,10 +908,10 @@
       ]
     },
     {
-      "type": "heading-two",
+      "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Work Cited"
         }
       ]
     },
@@ -1050,7 +919,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Work Cited"
+          "text": ""
         }
       ]
     },
@@ -1205,6 +1074,6 @@
   "slug": "viii-who-speaks-for-cuba-political-memory-r",
   "created_at": "2026-11-06T14:23:30.957Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:43:33.496Z",
+  "updated_at": "2026-12-14T14:12:09.178Z",
   "updated_by": "Clerchme"
 }
