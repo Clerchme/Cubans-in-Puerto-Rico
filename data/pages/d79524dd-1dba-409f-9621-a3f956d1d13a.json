@@ -7,17 +7,26 @@
           "text": "Competing Interpretations of the Past and the Authority to Define Community"
         }
       ],
-      "align": "justify"
+      "align": "center"
+    },
+    {
+      "type": "heading-two",
+      "align": "center",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     },
     {
       "type": "heading-three",
+      "align": "justify",
       "children": [
         {
           "text": "1. Remembering Cuba, Claiming Authority",
           "bold": true
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "heading-three",
@@ -100,10 +109,20 @@
       "align": "justify"
     },
     {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "heading-three",
       "children": [
         {
-          "text": "2. The Cuba of the 1950s: Nostalgia and the Representation of a National Past"
+          "text": "2. The Cuba of the 1950s: Nostalgia and the Representation of a National Past",
+          "bold": true
         }
       ],
       "align": "justify"
@@ -427,7 +446,8 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "4. Family Memory and the Authority to Interpret Cuba"
+          "text": "4. Family Memory and the Authority to Interpret Cuba",
+          "bold": true
         }
       ],
       "align": "justify"
@@ -900,6 +920,6 @@
   "slug": "viii-who-speaks-for-cuba-political-memory-r",
   "created_at": "2026-11-06T14:23:30.957Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T14:40:26.542Z",
+  "updated_at": "2026-12-14T16:07:55.609Z",
   "updated_by": "Clerchme"
 }
