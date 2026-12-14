@@ -106,7 +106,7 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "Family Narratives and the Transmission of Exile"
+          "text": "1. Family Narratives and the Transmission of Exile"
         }
       ],
       "align": "justify"
@@ -262,7 +262,7 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "Nostalgia, Loss, and the Making of Home"
+          "text": "2. Nostalgia, Loss, and the Making of Home"
         }
       ],
       "align": "justify"
@@ -429,78 +429,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
-          "text": "[INSERT FIGURE 1 — HISTORICAL PHOTOGRAPH OF SAN JUAN, 1960]"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Figure 1. San Antonio Bridge and Miramar, San Juan, Puerto Rico, 1960. Photograph by the U.S. Army. Public domain in the United States. Wikimedia Commons. ",
-          "italic": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "italic": true,
-          "text": "The photograph provides visual context for the urban environment of San Juan during the early postrevolutionary decades; it does not depict the documentary participants or establish the residential circumstances of Cuban migrant families."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The photograph situates the discussion within a city that had its own social and historical transformations. Puerto Rico was not merely a backdrop for the continuation of Cuban memories. Its neighborhoods, institutions, economic opportunities, and political circumstances shaped the lives that migrants established there. A historical image can help readers locate this setting, but it cannot independently demonstrate how particular families experienced settlement or developed a sense of belonging. Those questions require testimonies and records connected to the people whose histories are being examined."
-        }
-      ]
-    },
-    {
       "type": "heading-two",
       "children": [
         {
-          "text": "Cuban Roots, Citizenship, and Different Ways of Belonging"
+          "text": "2. Cuban Roots, Citizenship, and Different Ways of Belonging"
         }
       ],
       "align": "justify"
@@ -688,7 +620,7 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "Generations, Care, and the Future of Belonging"
+          "text": "3. Generations, Care, and the Future of Belonging"
         }
       ],
       "align": "justify"
@@ -894,7 +826,7 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "Remembering Cuba Without Reproducing a Single Inheritance"
+          "text": "5. Remembering Cuba Without Reproducing a Single Inheritance"
         }
       ],
       "align": "justify"
@@ -987,10 +919,10 @@
       ]
     },
     {
-      "type": "heading-two",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Works Cited"
+          "text": "Work Cited"
         }
       ]
     },
@@ -1244,7 +1176,7 @@
   "slug": "iv-family-memory-generations-and-meanings-o",
   "created_at": "2026-11-06T12:13:59.814Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-10T13:48:33.444Z",
+  "updated_at": "2026-12-14T08:36:10.785Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
