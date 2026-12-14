@@ -7,18 +7,17 @@
           "text": "",
           "bold": true
         }
-      ],
-      "align": "center"
+      ]
     },
     {
       "type": "paragraph",
-      "align": "center",
       "children": [
         {
           "bold": true,
           "text": "Shared Histories, Divergent Paths, and Caribbean Connections"
         }
-      ]
+      ],
+      "align": "center"
     },
     {
       "type": "paragraph",
@@ -27,8 +26,7 @@
           "bold": true,
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "horizontal-separator",
@@ -36,37 +34,10 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Cuba and Puerto Rico have long occupied interconnected positions within the political, economic, and cultural history of the Caribbean. For generations, individuals and families have moved between the two islands under circumstances shaped by political persecution, economic opportunities, intellectual exchanges, and personal relationships. The histories of these movements extend well beyond the migrations that followed the Cuban Revolution of 1959.Spanish colonialism, African slavery, anticolonial struggles, United States expansion, and changing forms of Caribbean mobility created historical connections that transcended the boundaries of each territory. Yet these shared experiences did not produce identical societies or political trajectories. In their introduction to "
-        },
-        {
-          "text": "Cuba and Puerto Rico: Transdisciplinary Approaches to History, Literature, and Culture",
-          "italic": true
-        },
-        {
-          "text": ", Carmen Haydée Rivera and Jorge Duany bring these histories into conversation through a comparative approach that attends to the political and cultural relationships between the islands across different historical periods (1–28). The history of Cuban migration to Puerto Rico offers a particularly revealing perspective from which to examine how these relationships entered the everyday lives of migrants and their descendants."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
@@ -77,10 +48,29 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "1. Colonial Connections and Anticolonial Solidarities",
+          "text": "Cuba and Puerto Rico have long occupied interconnected positions within the political, economic, and cultural history of the Caribbean. For generations, individuals and families have moved between the two islands under circumstances shaped by political persecution, economic opportunities, intellectual exchanges, and personal relationships. The histories of these movements extend well beyond the migrations that followed the Cuban Revolution of 1959. Spanish colonialism, African slavery, anticolonial struggles, United States expansion, and changing forms of Caribbean mobility created historical connections that transcended the boundaries of each territory. Yet these shared experiences did not produce identical societies or political trajectories. In the introduction to Cuba and Puerto Rico: Transdisciplinary Approaches to History, Literature, and Culture, Carmen Haydée Rivera and Jorge Duany approach these relationships through a comparative dialogue among several disciplines. The history of Cuban migration to Puerto Rico extends this inquiry into the lives of individuals and families for whom the connections between the islands acquired personal significance."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "1. Colonial Connections and Anticolonial Solidarities",
           "bold": true
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -96,50 +86,43 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Under Spanish colonial rule, Cuba and Puerto Rico developed within overlapping imperial structures. Both experienced plantation expansion, forced African labor, and the racial hierarchies of slavery, although differences in economic organization, demographic composition, and political circumstances shaped their respective trajectories. The nineteenth century brought struggles over abolition, citizenship, colonial authority, and political sovereignty that generated connections among intellectuals, activists, and revolutionary organizations across the Caribbean."
+          "text": "Under Spanish colonial rule, Cuba and Puerto Rico developed within overlapping imperial structures. Both experienced plantation expansion, forced African labor, and the racial hierarchies of slavery, although differences in economic organization, demographic composition, and political circumstances shaped their respective trajectories. The nineteenth century brought struggles over abolition, citizenship, colonial authority, and political sovereignty that generated connections among intellectuals, activists, and revolutionary organizations across the Caribbean."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The processes through which slavery came to an end illustrate some of the differences that developed within these shared imperial structures. In Puerto Rico, the abolition of slavery on March 22, 1873, required formerly enslaved people to continue working under contractual arrangements for an additional three years. In Cuba, the emancipation law of 1880 established a transitional system known as the "
-        },
-        {
-          "text": "patronato",
-          "italic": true
-        },
-        {
-          "text": ", which preserved forms of compulsory labor and authority over formerly enslaved people until its abolition in 1886. As Rebecca J. Scott’s research on Cuban emancipation demonstrates, the transformation of slave society involved conflicts over labor, property, and the exercise of authority in which enslaved people themselves participated. The different chronologies of emancipation raise questions about the relationship between legal freedom and the social conditions under which individuals could exercise it. These questions accompanied the wider struggles over citizenship and political sovereignty that shaped the final decades of Spanish colonial rule (Library of Congress, “Abolition of Slavery”; Scott 83–111)."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": ""
+          "text": "The history of emancipation illustrates how different legal arrangements emerged within these shared imperial structures. In Puerto Rico, the abolition of slavery on March 22, 1873, required formerly enslaved people to continue working for an additional three years (Library of Congress, “Abolition of Slavery”). In Cuba, the law of February 13, 1880, formally declared the end of slavery while placing formerly enslaved people under the authority of their former owners through the institution of the patronato. The legislation provided for a monthly stipend and contemplated a transitional period of eight years, which came to an early end with the decree of October 7, 1886 (Galván Rodríguez 192). The persistence of compulsory labor after the formal declaration of emancipation complicated the exercise of freedom in both societies. As Rebecca J. Scott’s work on Cuban abolition demonstrates, the transformation of slave society also depended on conflicts over labor and authority in which enslaved people actively participated."
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "These relationships acquired particular significance in the anticolonial movements of the late nineteenth century. The Grito de Lares in Puerto Rico on September 23, 1868, and the Grito de Yara in Cuba on October 10 of the same year emerged from distinct local circumstances but reflected challenges to the continuation of Spanish colonial rule (Library of Congress, “The Grito de Lares”; Library of Congress, “Chronology of Cuba”). Figures such as Ramón Emeterio Betances, Eugenio María de Hostos, and José Martí participated in wider intellectual and political networks through which the liberation of one island could be understood in relation to the future of the other. Their projects were not identical, nor did anticolonial solidarity eliminate competing visions of political organization and national sovereignty."
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The Grito de Lares in Puerto Rico on September 23, 1868, and the Grito de Yara in Cuba on October 10 of the same year emerged from distinct local circumstances but reflected challenges to the continuation of Spanish colonial rule (Library of Congress, “The Grito de Lares”; Library of Congress, “Chronology of Cuba”). The political projects that developed around the liberation of the Antilles encompassed different understandings of the region itself. In his study of nineteenth-century Antillean political thought, Antonio Gaztambide Géigel examines the intellectual trajectories of Ramón Emeterio Betances, Eugenio María de Hostos, and José Martí. Betances consistently included Haiti within his proposals for an Antillean confederation, whereas Hostos initially envisioned a union between Cuba and Puerto Rico that subsequently expanded to include the Dominican Republic (Gaztambide Géigel 572). Their differences reveal how the geographical boundaries of an imagined political community were themselves subject to debate among advocates of Antillean independence."
         }
       ],
       "align": "justify"
@@ -239,23 +222,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": ""
-                }
-              ],
-              "align": "justify"
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Women also participated in the intellectual and political networks through which Antillean solidarity developed. The trajectory of the Puerto Rican poet and independence activist Lola Rodríguez de Tió provides an opportunity to examine how political persecution, literary production, and exile brought these networks into being. Born in San Germán in 1843, Rodríguez de Tió wrote patriotic lyrics for “La Borinqueña” in 1868, an intervention that contributed to her conflicts with Spanish colonial authorities. Successive experiences of exile took her to Venezuela, Cuba, and the United States. Following the publication of "
-                },
-                {
-                  "text": "Mi libro de Cuba",
-                  "italic": true
-                },
-                {
-                  "text": " in 1893, her political activities brought her into further conflict with colonial authorities, and she subsequently joined revolutionary circles in New York. There, she collaborated with Martí and other Cuban revolutionaries before returning to Havana in 1899 (Library of Congress, “Lola Rodríguez de Tió”). Her participation in these networks illustrates how the political relationships between the islands developed through experiences of displacement that extended across several Caribbean and North American locations."
+                  "text": "The political activities of Lola Rodríguez de Tió offer another perspective on the formation of these intellectual networks. Born in San Germán in 1843, Rodríguez de Tió wrote patriotic lyrics for “La Borinqueña” in 1868, an intervention that contributed to her conflicts with Spanish colonial authorities. Successive experiences of exile took her to Venezuela, Cuba, and the United States. Following the publication of Mi libro de Cuba in 1893, her political activities brought her into further conflict with colonial authorities, and she subsequently joined revolutionary circles in New York. There, she collaborated with Martí and other Cuban revolutionaries before returning to Havana in 1899 (Library of Congress, “Lola Rodríguez de Tió”). Her movements across the Caribbean and the United States illustrate the relationships through which literary production and political organizing became part of the experience of exile."
                 }
               ],
               "align": "justify"
@@ -317,7 +284,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "These networks also extended beyond the Caribbean. Cuban and Puerto Rican activists organized political clubs and circulated newspapers in cities such as New York, creating spaces where national independence projects encountered broader arguments about race, sovereignty, and Antillean solidarity. Political organization abroad depended on the circulation of information, the coordination of activities, and the establishment of relationships among individuals whose participation in the independence movements occurred at considerable distances from the territories they sought to liberate. The periodical press provides a documentary record of these practices of association."
+          "text": "New York became an important setting for the organization of these relationships. Cuban and Puerto Rican activists established political clubs, coordinated campaigns, and circulated newspapers among geographically dispersed communities. The periodical press preserves a record of the organizational practices through which emigrants participated in political struggles taking place in their countries of origin."
         }
       ]
     },
@@ -333,14 +300,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "One of the clearest documentary expressions of this political cooperation appears in the first issue of "
-        },
-        {
-          "text": "Patria",
-          "italic": true
-        },
-        {
-          "text": ", published in New York on March 14, 1892. Its front page reproduces the “Bases del Partido Revolucionario Cubano,” whose first article establishes Cuban independence as the organization's principal objective while explicitly committing it to encourage and assist Puerto Rican independence. The publication also identifies the participation of Cuban and Puerto Rican revolutionary clubs in New York, locating these political aspirations within networks of emigrant organization."
+          "text": "One of the clearest documentary expressions of this political cooperation appears in the first issue of Patria, published in New York on March 14, 1892. Its front page reproduces the “Bases del Partido Revolucionario Cubano,” whose first article establishes Cuban independence as the organization's principal objective while explicitly committing it to encourage and assist Puerto Rican independence. The publication also identifies the participation of Cuban and Puerto Rican revolutionary clubs in New York, locating these political aspirations within networks of emigrant organization."
         }
       ]
     },
@@ -406,7 +366,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The language of the first article deserves closer examination. The document distinguishes between the objective of achieving Cuba’s independence and the commitment to “fomentar y auxiliar” that of Puerto Rico (“Bases del Partido Revolucionario Cubano” 1). The difference between these formulations reveals the particular position assigned to each island within the organization’s political program. The participation of Puerto Rican revolutionary clubs in the approval of the document further demonstrates that cooperation could develop within an organizational structure whose immediate priorities were directed toward Cuban independence. The newspaper made these commitments available to a wider readership, preserving a public record of the political relationships that emigrants had established through their associations."
+          "text": "The distinction between the verbs employed in the first article deserves attention. The document identifies the achievement of Cuban independence as the party’s objective while undertaking to “fomentar y auxiliar” that of Puerto Rico (“Bases del Partido Revolucionario Cubano” 1). The participation of Puerto Rican revolutionary clubs in the approval of these principles suggests that political cooperation could develop within an organization whose immediate priorities differed for each island. Through its publication in Patria, the agreement acquired a public existence beyond the meetings and deliberations of the associations that had endorsed it."
         }
       ],
       "align": "justify"
@@ -476,7 +436,8 @@
           "text": "",
           "italic": true
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -489,7 +450,7 @@
           "italic": true
         },
         {
-          "text": " invoke José Martí, Lola Rodríguez de Tió, and the historical connections between Cuba and Puerto Rico to explain their attachments to both islands. During one of these recollections, a participant interrupts the familiar association between the two islands and the poetry of Martí to address a question of authorship. According to the speaker, the verses describing Cuba and Puerto Rico as the two wings of a bird are frequently attributed to Martí in Cuba. The participant corrects this attribution, emphasizing that their author was a Puerto Rican woman (Bonilla 00:22:01–00:22:18). The intervention is brief, yet it introduces a question concerning the relationship between the circulation of literary works and the preservation of the historical identities of their authors."
+          "text": " invoke José Martí, Lola Rodríguez de Tió, and the historical connections between Cuba and Puerto Rico to explain their attachments to both islands. During one of these recollections, a participant draws attention to a familiar misunderstanding concerning the authorship of the verses that describe Cuba and Puerto Rico as the two wings of a bird. According to the speaker, the verses are frequently attributed to Martí in Cuba. The participant corrects this attribution, emphasizing that their author was a Puerto Rican woman (Bonilla 00:22:01–00:22:18). The intervention introduces a question concerning the relationship between the circulation of literary works and the historical recognition of their authors."
         }
       ],
       "align": "justify"
@@ -507,7 +468,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "A verse can remain recognizable long after the circumstances of its composition have receded from public memory. In the account preserved by Bonilla, the familiarity of Rodríguez de Tió’s words coexists with uncertainty about their authorship. The correction invites consideration of how gender and national identification participate in the distribution of historical recognition within narratives of Antillean solidarity. The participant’s observation cannot establish how widespread this attribution has been or explain the historical processes responsible for its circulation. It does, however, document an instance in which the contribution of a Puerto Rican woman becomes the subject of an explicit intervention within a Cuban diasporic account of the nineteenth century. The act of remembering also involves correcting what has been remembered about the past."
+          "text": "A verse can remain recognizable long after the circumstances of its composition have receded from public memory. In the account preserved by Bonilla, the familiarity of Rodríguez de Tió’s words coexists with uncertainty about their authorship. The correction invites consideration of how gender and nationality influence the recognition of intellectual contributions within narratives of Antillean solidarity. Although the testimony provides insufficient evidence to determine the extent or origins of this misattribution, the speaker’s insistence on identifying the poet reveals that authorship matters to the history being narrated. A Puerto Rican woman’s contribution to the political imagination of the Antilles becomes the subject of an explicit act of remembrance within a documentary about Cuban exile."
         }
       ],
       "align": "justify"
@@ -525,14 +486,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The sequence subsequently returns to the political objectives of the Partido Revolucionario Cubano and the participation of Puerto Ricans in the struggle for Cuban independence (Bonilla 00:22:26–00:23:00). Read alongside the opening issue of "
+          "text": "The sequence subsequently returns to the political objectives of the Partido Revolucionario Cubano and the participation of Puerto Ricans in the struggle for Cuban independence (Bonilla 00:22:26–00:23:00). The juxtaposition of the documentary with the first issue of "
         },
         {
           "text": "Patria",
           "italic": true
         },
         {
-          "text": ", these recollections reveal the distance between the historical circumstances in which political commitments were formulated and the purposes for which they are subsequently remembered. In 1892, the newspaper communicated the objectives of an organization engaged in an anticolonial struggle. Within the documentary, references to those objectives contribute to an explanation of how Cuban migrants and their descendants understand their relationships with Puerto Rico. The political history of the nineteenth century thus acquires a place within the narration of a migration that unfolded under substantially different historical conditions."
+          "text": " reveals how the significance of a political commitment can change as it enters subsequent accounts of the past. In 1892, the newspaper communicated the objectives of an organization engaged in an anticolonial struggle. In Bonilla’s documentary, the recollection of those objectives helps a participant explain a personal relationship with Puerto Rico. A political project formulated in the nineteenth century becomes part of the language through which a later generation interprets its experience of migration."
         }
       ],
       "align": "justify"
@@ -550,7 +511,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The events of 1898 represented a turning point for both societies. The Spanish-American War ended Spanish colonial rule in Cuba and Puerto Rico, but the resulting political arrangements differed substantially. The distinction appears in the language of the Treaty of Paris, signed on December 10, 1898. Article I established Spain’s relinquishment of its claim to sovereignty over Cuba, while Article II provided for the cession of Puerto Rico to the United States. The two territories whose independence had appeared within the political program of the Partido Revolucionario Cubano six years earlier consequently entered different legal and political relationships with the United States(“Treaty of Peace,” arts. 1–2)."
+          "text": "Six years after the publication of the first issue of "
+        },
+        {
+          "text": "Patria",
+          "italic": true
+        },
+        {
+          "text": ", the political futures of Cuba and Puerto Rico acquired a different configuration. Under the Treaty of Paris, signed on December 10, 1898, Spain relinquished its claim to sovereignty over Cuba and ceded Puerto Rico to the United States. The distinction between relinquishment and cession, articulated in the first two articles of the treaty, established different legal conditions for the future of the two territories (“Treaty of Peace,” arts. 1–2). The islands whose independence had appeared within the same revolutionary program entered the twentieth century under substantially different political arrangements."
         }
       ],
       "align": "justify"
@@ -568,7 +536,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Following a period of U.S. military occupation, Cuba inaugurated an independent republican government under the presidency of Tomás Estrada Palma on May 20, 1902 (Hay). The conditions under which the new republic exercised its sovereignty had already been shaped by the Platt Amendment of 1901. Incorporated into Cuba’s constitutional arrangements and subsequently into the bilateral Treaty of Relations of 1903, its provisions established limitations on the republic’s foreign relations and recognized a U.S. right of intervention under specified circumstances. The termination of military occupation therefore left in place legal mechanisms through which the United States could continue to exercise considerable influence over Cuban political affairs (National Archives)."
+          "text": "Following a period of U.S. military occupation, Cuba inaugurated an independent republican government under the presidency of Tomás Estrada Palma on May 20, 1902 (Hay). The Platt Amendment, incorporated into Cuba’s constitutional arrangements and subsequently into the Treaty of Relations of 1903, limited the republic’s foreign relations and recognized a U.S. right of intervention under specified circumstances (National Archives). In Puerto Rico, the Jones-Shafroth Act of 1917 extended statutory U.S. citizenship to Puerto Ricans, while the establishment of the Commonwealth in 1952 introduced a constitutional framework for local government under continuing U.S. sovereignty (Library of Congress, “1917”; Library of Congress, “Constitution”)."
         }
       ],
       "align": "justify"
@@ -586,25 +554,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Puerto Rico's incorporation into the United States territorial system, including the extension of statutory U.S. citizenship to Puerto Ricans through the Jones-Shafroth Act of 1917, produced a distinct framework of political membership and mobility (Library of Congress, “1917: Jones-Shafroth Act”). The establishment of the Commonwealth of Puerto Rico in 1952 introduced a constitutional framework for local government within the continuing relationship of the island to the United States (Library of Congress, “Constitution”). These arrangements would acquire particular significance for Cubans who subsequently established residence in Puerto Rico. Federal immigration legislation includes Puerto Rico within the geographical definition of the United States, placing the admission and immigration status of Cuban migrants within a legal framework shared with other U.S. jurisdictions (8 U.S.C. § 1101(a)(38))."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "In “Passive Puerto Rico and Revolutionary Cuba? Myths, Realities, and the Optics of History,” Lillian Guerra challenges representations of Cuba as inherently revolutionary and Puerto Rico as politically passive. Guerra examines how these characterizations circulated within the U.S. imperial imagination during the first half of the twentieth century and contributed to the justification of American expansion in the Caribbean (31–42). Her analysis raises an important consideration for the study of migration between the two societies. Interpretations of political behavior can acquire the appearance of enduring national characteristics when the historical circumstances in which people confronted colonial authority disappear from view. Such interpretations also influence the questions asked of migrants whose political experiences are subsequently understood through categories of nationality, revolution, and exile."
+          "text": "The interpretation of these divergent political histories has itself been shaped by imperial relationships. In “Passive Puerto Rico and Revolutionary Cuba? Myths, Realities, and the Optics of History,” Lillian Guerra examines how representations of Cuban revolutionary inclinations and Puerto Rican political passivity circulated within the U.S. imperial imagination during the first half of the twentieth century. Her analysis connects the production of these national stereotypes to the justification of American expansion in the Caribbean. For the study of migration between the islands, Guerra’s argument cautions against attributing political attitudes to national character without examining the historical circumstances in which individuals encountered and responded to political authority."
         }
       ],
       "align": "justify"
@@ -622,7 +572,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The Cuban Revolution of 1959 introduced another major transformation in the relationship between the two islands. In the context of the Cold War, Cuba and Puerto Rico became associated with contrasting political and economic projects. Revolutionary Cuba pursued socialist transformation and increasingly confrontational relations with the United States, while Puerto Rico, operating under the Commonwealth constitutional arrangement established in 1952, remained integrated into the U.S. political and economic system."
+          "text": "The Cuban Revolution of 1959 transformed the political circumstances under which Cubans and Puerto Ricans encountered one another. Revolutionary Cuba pursued socialist transformation and increasingly confrontational relations with the United States, while Puerto Rico remained integrated into the U.S. political and economic system. Francisco A. Scarano’s comparative study of the two islands during the Cold War identifies economic similarities that developed within these contrasting circumstances. His analysis examines their experiments with import-substitution industrialization and their respective relationships of economic dependence on the Soviet Union and the United States. These comparisons complicate interpretations of Caribbean history organized exclusively around the ideological divisions of the Cold War."
         }
       ],
       "align": "justify"
@@ -640,7 +590,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Francisco A. Scarano’s “The Repeating Island? Cuban–Puerto Rican Counterpoints between the Cold War and the Reencounter” examines several economic similarities that developed within these contrasting political circumstances. His analysis identifies experiments with import-substitution industrialization in both societies, as well as forms of economic dependence involving the Soviet Union in the Cuban case and the United States in the Puerto Rican case. The conditions under which these relationships developed differed substantially, as did the circumstances that contributed to the difficulties experienced by their respective development models. Scarano’s comparison nevertheless draws attention to economic vulnerabilities that become less apparent when the two islands are examined exclusively through their opposing political affiliations (62–78)."
+          "text": "Puerto Rico became a destination for Cubans leaving their country after 1959, contributing to the growth and transformation of an established Cuban presence on the island. Migration involved professional and economic incorporation, family networks, and participation in local institutions as well as political identification with exile. In “Caribbean Migration to Puerto Rico: A Comparison of Cubans and Dominicans,” Jorge Duany examines the incorporation of these two migrant populations into Puerto Rico’s housing and labor markets. His comparative approach situates Cuban settlement within the social and economic circumstances of the receiving society and draws attention to the different resources available to migrants upon arrival."
         }
       ],
       "align": "justify"
@@ -658,25 +608,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Puerto Rico became a destination for Cubans leaving their country after 1959, contributing to the growth and transformation of an established Cuban presence on the island. Migration involved professional and economic incorporation, family networks, and participation in local institutions as well as political identification with exile. Jorge Duany's study “Caribbean Migration to Puerto Rico: A Comparison of Cubans and Dominicans” places these movements within a broader history of intra-Caribbean migration and examines their varied social origins, motivations, and patterns of incorporation. His comparison makes it possible to consider how the resources migrants brought with them, the circumstances of their departure, and the opportunities they encountered in Puerto Rico contributed to different experiences of settlement (46–66)."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The arrival of Cuban migrants in Puerto Rico also brought together histories of political membership that had developed along different paths since 1898. For migrants whose experiences of departure had been shaped by the revolutionary transformation of Cuban society, establishing residence in Puerto Rico involved encounters with a population whose own debates over sovereignty, citizenship, and national identification remained unresolved. Shared linguistic and cultural references could facilitate the formation of personal relationships while leaving considerable room for disagreement about the political significance of the Cuban Revolution and the relationship of each island with the United States. These encounters provide part of the historical context in which the testimonies examined throughout this essay acquire meaning."
+          "text": "The political arrangements established after 1898 acquired particular relevance within this history of settlement. Federal immigration legislation includes Puerto Rico within the geographical definition of the United States (8 U.S.C. § 1101(a)(38)). Cubans who established residence on the island consequently encountered a federal system of immigration and nationality law while developing their everyday relationships within a Spanish-speaking Caribbean society. The distinction between the jurisdiction governing their immigration status and the society in which they established their homes would become especially meaningful in subsequent discussions of citizenship, national identification, and belonging."
         }
       ],
       "align": "justify"
@@ -694,7 +626,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Political divergence did not eliminate the circulation of cultural practices, intellectual exchanges, or the formation of relationships across the islands and their diasporas. Some of the most sustained encounters between Cuban and Puerto Rican intellectuals developed outside the Caribbean, particularly in New York, where earlier generations of emigrants had organized campaigns for independence. During the second half of the twentieth century, the city again became a setting for collaborations concerned with the political futures of both islands."
+          "text": "The migration of Cubans after 1959 also gave rise to new encounters with Puerto Rican intellectuals outside the Caribbean. New York, where earlier generations of emigrants had organized campaigns for independence, became a setting for collaborations concerned with the political and cultural consequences of the Cuban Revolution and the continuing debate over Puerto Rican sovereignty."
         }
       ],
       "align": "justify"
@@ -719,7 +651,7 @@
           "italic": true
         },
         {
-          "text": " as a site of cultural and political collaboration during the 1970s and early 1980s. Founded by the Afro-Cuban intellectual Lourdes Casal and other collaborators in New York, the magazine provided a space for discussions of Latin American solidarity, national self-determination, and decolonization. Lomas examines how the relationships developed through the publication drew upon and transformed earlier traditions of collaboration between Cuban and Puerto Rican intellectuals (136–57). The participation of Cuban emigrants in these discussions illuminates a political current within the diaspora whose engagement with Puerto Rican self-determination accompanied efforts to reconsider the relationship between emigrants and revolutionary Cuba."
+          "text": " as a site of cultural and political collaboration during the 1970s and early 1980s. Founded by the Afro-Cuban intellectual Lourdes Casal and other collaborators in New York, the magazine provided a space for discussions of Latin American solidarity, national self-determination, and decolonization. Lomas examines how the relationships developed through the publication drew upon and transformed earlier traditions of collaboration between Cuban and Puerto Rican intellectuals. The magazine’s engagement with Puerto Rican self-determination illuminates the diversity of political commitments that emerged among Cubans living abroad after 1959."
         }
       ],
       "align": "justify"
@@ -737,7 +669,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The histories of Rodríguez de Tió and Casal also invite consideration of women’s participation in the intellectual relationships that connected Cuba and Puerto Rico across different periods of migration. Rodríguez de Tió’s literary and political activities developed within the struggles against Spanish colonialism. Casal’s editorial work emerged within a diaspora deeply divided over the consequences of the Cuban Revolution. The historical distance between their experiences prevents an assumption of uninterrupted political continuity. Their trajectories nevertheless draw attention to the contributions of women whose writing, editorial activities, and relationships with other intellectuals helped sustain discussions about the political futures of the two islands."
+          "text": "The trajectories of Rodríguez de Tió and Casal invite consideration of women’s participation in the intellectual exchanges that connected the islands across different periods of migration. Rodríguez de Tió’s literary and political activities developed within the struggles against Spanish colonialism. Casal’s editorial work emerged within a diaspora deeply divided over the consequences of the Cuban Revolution. Writing and publishing offered both women opportunities to participate in discussions about the political futures of Caribbean societies from locations shaped by their own experiences of displacement. The historical circumstances of their interventions differed, as did the intellectual communities through which their work circulated."
         }
       ],
       "align": "justify"
@@ -769,7 +701,7 @@
           "italic": true
         },
         {
-          "text": " offers a related perspective on the history of associational life. Both publications emerged from relationships established among individuals living outside their places of origin. Through them, political commitments acquired a material form that could circulate among geographically dispersed readers and remain accessible to subsequent generations. The survival of these publications also influences how historians reconstruct the intellectual and political activities of migrant communities. Individuals and organizations capable of producing and circulating printed materials leave a different kind of historical record from those whose experiences remain primarily within families and personal relationships. This difference becomes particularly consequential when examining how certain accounts of migration acquire public recognition."
+          "text": " also raises a question about the documentary history of associational life. Both publications emerged from relationships established among individuals living outside their places of origin. Their production required collaboration, editorial decisions, and the cultivation of a readership through which political ideas could circulate. Their preservation has made certain dimensions of migrant intellectual life accessible to subsequent generations of researchers. The experiences of individuals whose participation in community life occurred primarily through households, friendships, and informal relationships may be considerably more difficult to locate in the historical record. The distinction becomes important when examining which accounts of migration acquire public visibility and whose experiences enter the production of community memory."
         }
       ],
       "align": "justify"
@@ -787,7 +719,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Scarano's comparative analysis also identifies cultural convergences that persisted or developed across the islands' divergent Cold War trajectories, particularly through musical exchanges in the post–Cold War period. His discussion of popular music extends the history of Cuban–Puerto Rican encounters beyond the intellectual and political organizations whose activities are preserved in the periodical press (Scarano 62–78). Cultural relationships could also develop through forms of participation embedded in everyday life, reaching individuals whose political commitments differed from those articulated by organized groups."
+          "text": "Other forms of cultural exchange developed through practices that extended beyond organized intellectual circles. Scarano, for example, identifies popular music as an important dimension of the cultural rapprochement between Cuba and Puerto Rico during the post–Cold War period. Such exchanges could reach individuals whose political commitments differed considerably from those articulated through formal organizations. Their study broadens the historical understanding of the relationships through which the two societies continued to encounter one another."
         }
       ],
       "align": "justify"
@@ -805,14 +737,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "By the time the participants in "
+          "text": "When participants in "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " recalled the historical relationships between Cuba and Puerto Rico, several generations of political activists, writers, and migrants had contributed to the circulation of the ideas and cultural references available to them. Their recollections bring selected elements of this history into the narration of their own lives. The persistence of particular memories raises a further historical question. When did the relationships that participants associate with Cuban community life in Puerto Rico begin to acquire their present significance? The answer depends in part on whether the history is approached through political events, migration patterns, the establishment of institutions, or the experiences of the people who remember them. The interactive chronology that follows brings these different historical moments into conversation."
+          "text": " recall the historical relationships between Cuba and Puerto Rico, they draw upon a past shaped by several generations of political activists, intellectuals, and migrants. Their recollections also reveal how selectively that past enters the narration of individual lives. When, then, did the relationships that participants associate with Cuban community life in Puerto Rico begin to acquire their present significance? An institutional history, a demographic study, and a migrant’s recollection may each identify a different beginning. The interactive chronology that follows brings these accounts of historical time into conversation."
         }
       ],
       "align": "justify"
@@ -942,6 +874,22 @@
         },
         {
           "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Galván Rodríguez, Eduardo. “Problemas del patronato en el expediente general de esclavitud (1880–1886).” Revista de la Inquisición: Intolerancia y Derechos Humanos, vol. 26, 2022, pp. 191–212. Boletín Oficial del Estado."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Gaztambide Géigel, Antonio. “La geopolítica del antillanismo en el Caribe de fines del siglo XIX.” Ciencia y Sociedad, vol. 29, no. 4, 2004, pp. 570–615. https://doi.org/10.22206/cys.2004.v29i4.pp570-615."
         }
       ]
     },
@@ -1430,6 +1378,6 @@
   "slug": "i-two-islands-entangled-histories",
   "created_at": "2026-11-06T00:17:14.151Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T10:01:02.975Z",
+  "updated_at": "2026-12-14T10:10:42.121Z",
   "updated_by": "Clerchme"
 }
