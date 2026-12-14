@@ -64,7 +64,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Beyond Return: Maintaining Relationships Across Borders",
+          "text": "1. Beyond Return: Maintaining Relationships Across Borders",
           "bold": true
         }
       ],
@@ -247,8 +247,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Revolutionary Belonging, Family Support, and Political Judgment.",
-          "italic": true
+          "text": "2. Revolutionary Belonging, Family Support, and Political Judgment.",
+          "bold": true
         }
       ],
       "align": "justify"
@@ -339,7 +339,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Religious Networks and Forms of Transnational Engagement",
+          "text": "3. Religious Networks and Forms of Transnational Engagement",
           "bold": true
         }
       ],
@@ -506,7 +506,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Political Voice Across Borders",
+          "text": "4. Political Voice Across Borders",
           "bold": true
         }
       ]
@@ -670,7 +670,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Migration, Demographic Change, and the Future of Community Continuity",
+          "text": "5. Migration, Demographic Change, and the Future of Community Continuity",
           "bold": true
         }
       ],
@@ -845,7 +845,7 @@
       "type": "heading-three",
       "children": [
         {
-          "text": "Transnational Relationships and the Changing Meaning of Exile",
+          "text": "6. Transnational Relationships and the Changing Meaning of Exile",
           "bold": true
         }
       ],
@@ -981,10 +981,10 @@
       ]
     },
     {
-      "type": "heading-two",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Works Cited "
+          "text": "Worked Cited "
         }
       ]
     },
@@ -1107,18 +1107,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "References requiring final bibliographic verification:",
-          "bold": true
-        },
-        {
-          "text": " Susan Eckstein, Katrin Hansing and Sarah J. Mahler, Bert Hoffmann, Tomás R. Jiménez, and the historical scholarship on "
-        },
-        {
-          "text": "El Diálogo",
-          "italic": true
-        },
-        {
-          "text": " of 1978. Their works are identified in the existing AVAnnotate annotations; full publication details and specific supporting pages should be checked before finalizing the bibliography."
+          "text": ""
         }
       ]
     },
@@ -1139,7 +1128,7 @@
   "slug": "vii-beyond-exile-transnational-ties-politi",
   "created_at": "2026-11-06T14:11:17.417Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-05T19:51:09.734Z",
-  "updated_by": "raymondhyser",
+  "updated_at": "2026-12-14T08:41:42.868Z",
+  "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
