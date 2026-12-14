@@ -691,54 +691,6 @@
           "text": ""
         }
       ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Works Cited"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
     }
   ],
   "title": "V Making Community: Associational Life and Institutional Memory",
@@ -750,6 +702,6 @@
   "slug": "v-making-community-associational-life-and-in",
   "created_at": "2026-11-06T12:50:13.369Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T13:09:41.686Z",
+  "updated_at": "2026-12-14T14:42:33.199Z",
   "updated_by": "Clerchme"
 }
