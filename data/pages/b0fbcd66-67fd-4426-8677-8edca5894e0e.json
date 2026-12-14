@@ -4,51 +4,33 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "italic": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "italic": true,
-          "text": "Remembering Cuba, Making a Life in Puerto Rico",
-          "bold": true
-        }
-      ],
-      "align": "center"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "italic": true,
           "text": ""
         }
       ]
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "italic": true,
+          "text": "For children who grew up in Puerto Rico, knowledge of Cuba could begin within the household, through stories about relatives, places, and experiences that preceded their own lives. Some encountered these accounts alongside personal recollections of the island, while others came to know their family’s place of origin primarily through the memories of parents and grandparents. What kind of relationship with Cuba emerges when knowledge of the island develops through the memories of others?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
     },
     {
-      "type": "horizontal-separator",
+      "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "For Cuban migrants who established households in Puerto Rico, the experience of departure gradually became part of the history they communicated to subsequent generations. The circumstances surrounding migration could explain why relatives lived in different countries, why certain family members had never met, or why the possibility of visiting Cuba remained emotionally and politically significant. Children encountered these explanations while developing memories of their own in Puerto Rico."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -56,49 +38,20 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The circumstances of departure examined in the preceding section continued to shape Cuban migrants' lives long after their arrival in Puerto Rico. Experiences of political displacement, economic reconstruction, and family separation became part of the stories through which individuals explained their past to relatives, children, and subsequent generations. Yet the significance of those experiences did not remain unchanged. As families established homes, developed social relationships, and raised children in Puerto Rico, memories of Cuba entered biographies increasingly shaped by another society. The question was no longer only why individuals had left, but how the country they remembered would remain meaningful within lives transformed by migration."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Natalia Bonilla's "
+          "text": "Natalia Bonilla’s "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": " offers an opportunity to examine this process through accounts that approach Cuban belonging from different generational and biographical positions. Some participants describe experiences they remember directly, while others interpret events transmitted through family narratives. Several associate Cuban identification with memories of departure or a continuing attachment to relatives and places left behind; others consider how life in Puerto Rico has influenced their understanding of home. These differences suggest that belonging cannot be inferred exclusively from birthplace, length of residence, or family ancestry. It develops through relationships in which memories are communicated, interpreted, and sometimes challenged. By bringing selected documentary sequences into conversation with research on family memory, migration, and cultural identification, this section examines how attachments to Cuba persist and change without assuming that they produce a uniform diasporic identity."
+          "text": " offers an opportunity to examine this process through accounts that approach Cuban belonging from different generational and biographical positions. Some participants describe experiences they remember directly, while others interpret events transmitted through family narratives. The relationships among these accounts invite an examination of what families communicate about Cuba, how their descendants interpret that knowledge, and the place that Puerto Rico comes to occupy within their understanding of home."
         }
       ]
     },
@@ -108,34 +61,30 @@
         {
           "text": "1. Family Narratives and the Transmission of Exile"
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "An experience initially understood as an individual or family departure can acquire a different social function when it is repeatedly narrated to people who did not witness it. In one sequence of "
+          "text": "For those who experienced migration, recounting the circumstances of departure may initially involve explaining a decision to relatives, friends, or children. As the account circulates within a family, its audience changes. People who had little involvement in the original decision, including some who had yet to be born, become participants in its subsequent interpretation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In one sequence of "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": ", a participant describes how exile becomes a family anecdote, recounted to newcomers as part of the history through which the family understands itself (Bonilla 00:08:05–00:08:44). The significance of this observation lies in the changing audience and purpose of the account. What first explained a decision made under particular historical circumstances becomes a means of introducing later listeners to an earlier world, establishing connections among relatives whose experiences of Cuba may be substantially different."
+          "text": ", a participant describes how exile becomes a family anecdote, recounted to newcomers as part of the history through which the family understands itself (Bonilla 00:08:05–00:08:44)."
         }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -171,17 +120,14 @@
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “When Exile Becomes a Family Story.” Existing AVAnnotate annotation."
+          "text": "The transformation of exile into an anecdote raises a question about the relationship between repetition and historical knowledge. A story may become familiar enough for younger relatives to recount it themselves, even when their knowledge of the circumstances surrounding departure remains dependent on the testimony of others. Familiarity with a family history can produce considerable emotional proximity to events that remain outside an individual’s personal recollection."
         }
       ],
       "align": "justify"
@@ -197,12 +143,12 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": "Jan Assmann's distinction between communicative and cultural memory provides a starting point for understanding this transformation. In “Collective Memory and Cultural Identity,” he identifies communicative memory with forms of remembrance sustained through everyday interaction, including conversations in which participants exchange experiences and interpretations without requiring formal institutions or established commemorative practices (126–27). Family storytelling operates within this communicative dimension. A recollection acquires continuity because relatives return to it, explain its importance, and introduce it to people who occupy different positions in the family's history. Transmission does not depend solely on the preservation of factual information. It also involves the meanings assigned to events and the relationships through which those meanings become significant."
+          "text": "The authority of inherited knowledge becomes particularly significant when a family account carries an interpretation of political events. A person who remembers leaving Cuba speaks from a different historical position than a descendant who encounters that departure through conversations, photographs, and family narratives. The distinction concerns the circumstances under which knowledge of the past is acquired. A descendant may acknowledge a relative’s experience of dispossession or separation while questioning the political explanations that accompany its recollection. Such disagreements can themselves become part of the history through which families negotiate their relationship with Cuba."
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -215,48 +161,12 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": "Robyn Fivush, in “Remembering and Reminiscing: How Individual Lives Are Constructed in Family Narratives,” demonstrates that autobiographical remembering develops through social interaction and that families participate in shaping the narratives through which individuals understand their experiences. Such exchanges do not simply reproduce fixed accounts. Narrators and listeners contribute to the organization and interpretation of a remembered event, making family memory a process in which individual perspectives and shared histories interact (49–50). Applied to the documentary, this approach helps explain why the repeated story of departure can remain important to people who have never lived in Cuba. Through the family narrative, they encounter a history that precedes their own experience and contributes to their understanding of the relationships within which they grew up."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "This possibility becomes visible when Gloria’s account of her mother’s experiences is read alongside Ana María’s recollection of the political information that influenced her family’s departure. Gloria communicates a history of material loss through her mother’s account. Ana María also recalls decisions made by her parents, while offering a retrospective interpretation of the political circumstances that informed them. In both instances, the daughters participate in the interpretation of a family history that becomes publicly accessible through the documentary (Bonilla 00:03:08–00:04:15, 00:05:28–00:07:15)."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The authority of inherited knowledge nevertheless requires examination. A person who remembers leaving Cuba can speak from the position of someone who experienced that departure, while a child or grandchild encounters it through narration, photographs, conversations, and other forms of mediation. The distinction concerns the basis of historical knowledge rather than the legitimacy of anyone's attachment to Cuba. Accepting that a relative experienced suffering, uncertainty, or loss does not necessarily require adopting every political interpretation that accompanies the account. A descendant may recognize the importance of the departure while questioning its causes, comparing it with other historical evidence, or developing a different understanding of the relationship between Cuba and Puerto Rico."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "This problem was already visible in the earlier documentary accounts of Gloria and Ana María, discussed in the preceding section. Both connect family history to explanations of revolutionary change and migration, although their testimonies address different circumstances. Read alongside the later reflection on exile as a family anecdote, their accounts demonstrate how events experienced or interpreted within one generation may enter the historical consciousness of another. The documentary also participates in this transmission. By selecting and arranging testimonies for public viewing, it carries family narratives beyond their original audiences and places them within a wider account of Cuban migration to Puerto Rico. The film therefore documents the circulation of memory while becoming another medium through which that memory circulates."
-        }
-      ]
     },
     {
       "type": "heading-two",
@@ -271,14 +181,32 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Family remembrance is closely connected to the emotional consequences of migration, but nostalgia should not be treated as evidence that a person has failed to establish a life elsewhere. In "
+          "text": "Among the experiences communicated within migrant families are memories of the ordinary circumstances of life before departure. A neighborhood, a workplace, or the possibility of visiting relatives without having to cross an international border may acquire particular significance through their subsequent absence."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In "
         },
         {
           "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": ", a sequence concerning uprootedness and psychological adjustment describes the difficulty of continuing with everyday life after separation from familiar relationships and environments (Bonilla 00:11:44–00:12:38). Such experiences introduce a temporal dimension into the history of settlement. Employment, housing, and economic security may be established gradually, while emotional attachments to people and places remain affected by absence. The reconstruction of material life and the reorganization of affective relationships consequently need not follow the same trajectory."
+          "text": ", a sequence concerning uprootedness and psychological adjustment describes the difficulty of continuing with everyday life after separation from familiar relationships and environments (Bonilla 00:11:44–00:12:38)."
         }
       ],
       "align": "justify"
@@ -295,13 +223,13 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "bold": true,
-          "text": ""
+          "text": "",
+          "bold": true
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
@@ -317,27 +245,8 @@
       "type": "event",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Nostalgia, Uprootedness, and Psychological Adjustment.” Existing AVAnnotate annotation."
+          "text": "",
+          "bold": true
         }
       ],
       "align": "justify"
@@ -346,7 +255,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The placement of this sequence immediately after the discussion of economic reconstruction and family separation examined in the preceding section is particularly revealing. The documentary moves from the practical demands of establishing a household abroad toward the emotional consequences of displacement. The proximity of these accounts invites consideration of the different temporalities involved in rebuilding a life after migration. A person might recover professional stability while continuing to experience the absence of relatives or the loss of familiar surroundings."
         }
       ],
       "align": "justify"
@@ -356,22 +265,22 @@
       "align": "justify",
       "children": [
         {
-          "text": "Svetlana Boym's "
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Svetlana Boym’s "
         },
         {
           "text": "The Future of Nostalgia",
           "italic": true
         },
         {
-          "text": " offers a distinction that helps avoid reducing these experiences to a single emotional condition. Her discussion of restorative and reflective nostalgia differentiates attempts to reconstruct an imagined continuity with a lost home from forms of longing that remain attentive to distance, historical change, and the impossibility of recovering the past exactly as it was. These orientations do not describe mutually exclusive populations, nor can they be assigned to a participant simply because sadness or longing appears in a testimony. Their analytical value lies in examining what a remembered place is made to represent and what claims about continuity or loss accompany its recollection."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": " offers a distinction that helps avoid reducing these experiences to a single emotional condition. Restorative nostalgia emphasizes the reconstruction of a lost home, while reflective nostalgia remains attentive to the ambiguities of longing and the passage of time. Boym understands these orientations as tendencies that may overlap within particular experiences of remembrance (xviii)."
         }
       ],
       "align": "justify"
@@ -379,6 +288,32 @@
     {
       "type": "paragraph",
       "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Applied to Cuban migration, this distinction raises a question about what becomes the object of longing. A person may remember a childhood home, the presence of relatives, or a period of life associated with particular relationships and expectations. Even when geographical return becomes possible, the circumstances that once gave a place its significance may have changed considerably."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": "For migrants living in Puerto Rico, nostalgia could coexist with the development of new relationships and attachments. A memory of a childhood neighborhood in Cuba might remain significant while a household, workplace, school, or community in Puerto Rico became central to everyday life. The Spanish concept of "
@@ -388,15 +323,7 @@
           "italic": true
         },
         {
-          "text": ", understood here as rootedness developed through social relationships and sustained participation in a place, provides a useful way to describe this process. Rootedness is not necessarily established through the disappearance of previous attachments. It can emerge through repeated practices of care, work, friendship, and responsibility, even while memories of another home retain emotional importance."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", understood here as rootedness developed through social relationships and sustained participation in a place, provides a useful way to describe this process."
         }
       ],
       "align": "justify"
@@ -406,7 +333,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Peggy Levitt and Nina Glick Schiller's transnational social field perspective challenges the assumption that incorporation into a society of residence necessarily diminishes relationships with a place of origin. Their approach considers how migrants participate in social relationships that extend across national boundaries and how those relationships can coexist with involvement in the institutions and everyday practices of the places where they live. Applied to Cuban settlement in Puerto Rico, this perspective allows the establishment of new attachments to be examined alongside continuing relationships with Cuba, without requiring that one replace the other (1002–11)."
+          "text": ""
         }
       ]
     },
@@ -414,25 +341,16 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Over the course of several decades, Puerto Rico could itself become the setting of experiences subsequently remembered with nostalgia. The birth of children, the establishment of friendships, the opening of a business, or the loss of a relative gradually contributed to a personal and family history situated on the island. From this perspective, migration also involved the creation of a past in Puerto Rico."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The distinction also prevents the history of settlement from disappearing beneath the history of exile. A family that arrived in Puerto Rico during the 1960s could subsequently experience decades of economic change, professional development, marriage, caregiving, and generational succession. The significance of Cuba within that history may have persisted, but its place within everyday life would have been shaped by events occurring after departure. Remembering a former home and making another home are therefore historically connected processes, not necessarily competing alternatives. The question becomes how particular individuals describe that relationship and which experiences their accounts emphasize."
-        }
-      ]
     },
     {
       "type": "heading-two",
       "children": [
         {
-          "text": "2. Cuban Roots, Citizenship, and Different Ways of Belonging"
+          "text": "3. Cuban Roots, Citizenship, and Different Ways of Belonging"
         }
       ],
       "align": "justify"
@@ -448,7 +366,7 @@
           "italic": true
         },
         {
-          "text": " discuss their Cuban roots and their attachments to Puerto Rico. In a sequence devoted to citizenship and belonging, some speakers describe a continuing identification with Cuba, while others explain how the prominence of Cuban or Puerto Rican identification may change according to their circumstances. The documentary also introduces different attitudes toward naturalization and the significance of acquiring United States citizenship (Bonilla 00:24:13–00:26:22). These accounts bring together categories that frequently appear interchangeable in discussions of migration but describe distinct aspects of a person's life."
+          "text": " discuss their Cuban roots and their attachments to Puerto Rico. In a sequence devoted to citizenship and belonging, some speakers describe a continuing identification with Cuba, while others explain how the prominence of Cuban or Puerto Rican identification may change according to their circumstances. The documentary also introduces different attitudes toward naturalization and the significance of acquiring United States citizenship (Bonilla 00:24:13–00:26:22)."
         }
       ],
       "align": "justify"
@@ -457,8 +375,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ],
       "align": "justify"
@@ -495,28 +412,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Roots, Citizenship, and Different Ways of Belonging.” Existing AVAnnotate annotation."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "The discussion of naturalization, particularly between 25:02 and 25:43, introduces a public ceremony into a conversation about personal belonging. Participants assign different meanings to the acquisition of United States citizenship and to the oath of allegiance. Their accounts invite consideration of how a formal declaration of political membership may enter a personal history already shaped by attachments to Cuba and Puerto Rico (Bonilla 00:25:02–00:25:43)."
         }
       ],
       "align": "justify"
@@ -526,7 +422,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Birthplace establishes an aspect of biographical history, while residence describes the place where someone lives at a particular time. Citizenship identifies a relationship defined by law, including the rights, obligations, and formal membership associated with a state. Cultural or national identification involves another dimension: how individuals understand and express their relationship to communities, histories, and places. Although these dimensions influence one another, none automatically determines the others. The documentary's participants make this distinction visible through the different meanings they assign to Cuban roots, Puerto Rican life, and the formal acquisition of citizenship."
+          "text": ""
         }
       ]
     },
@@ -534,7 +430,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The circumstances of Cuban settlement in Puerto Rico give this distinction particular historical importance. The federal naturalization procedure concerns the acquisition of U.S. citizenship, while the society in which participants established their everyday relationships was Puerto Rico (8 U.S.C. §§ 1101(a)(38), 1448). An individual could consequently understand Cuba as a place of origin, Puerto Rico as home, and the United States as the state of citizenship. The relative significance of each relationship could change over the course of a lifetime."
         }
       ],
       "align": "justify"
@@ -544,7 +440,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The legal circumstances of naturalization require particular care. Puerto Rico falls within the geographical definition of the United States for purposes of federal immigration and nationality law (8 U.S.C. § 1101(a)(38)). For a person born in Cuba, the naturalization process discussed in this context therefore concerns the acquisition of United States citizenship, not a separate Puerto Rican citizenship obtained through the same federal procedure. The significance of that legal change, however, cannot be inferred solely from its formal requirements. A participant may regard naturalization principally as a means of securing legal stability, while another may assign considerable personal importance to the oath of allegiance. These interpretations concern the relationship between legal status and lived attachment, rather than different legal meanings of the procedure itself."
+          "text": ""
         }
       ]
     },
@@ -552,7 +448,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Stuart Hall’s discussion of cultural identity and diaspora offers a framework for understanding the different historical positions from which participants describe their Cuban identification. Writing about Caribbean cultural representation, Hall examines how identities develop through historical experience, memory, and the ways people position themselves in relation to narratives of the past (225–26)."
         }
       ],
       "align": "justify"
@@ -562,21 +458,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Levitt and Glick Schiller offer a distinction particularly useful for interpreting these accounts. Their concepts of "
-        },
-        {
-          "text": "ways of being",
-          "italic": true
-        },
-        {
-          "text": " and "
-        },
-        {
-          "text": "ways of belonging",
-          "italic": true
-        },
-        {
-          "text": " separate participation in social relationships from the conscious expressions through which individuals identify with a particular community. Someone may remain connected to family members or cultural practices without emphasizing those relationships as a public statement of identity. Conversely, a person may affirm Cuban belonging even when opportunities for direct contact with Cuba are limited (1010–11). The distinction helps explain why everyday incorporation into Puerto Rican society cannot be taken as evidence that Cuban identification has disappeared."
+          "text": ""
         }
       ]
     },
@@ -584,53 +466,16 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The expression of Cuban roots in Bonilla’s documentary can be approached through this relationship between historical experience and representation. For someone who left Cuba as an adult, identifying as Cuban may involve memories of education, work, political participation, and family life on the island. For a descendant raised in Puerto Rico, the same identification may emerge through relationships with relatives, participation in cultural activities, or an interest in a history encountered through family narratives. The continuity of a national designation can therefore encompass considerable differences in the experiences through which it acquires meaning."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Stuart Hall's account of cultural identity and diaspora further complicates the idea of national belonging as an inherited possession that remains unchanged across generations. In “Cultural Identity and Diaspora,” Hall approaches cultural identity through history and representation, emphasizing the positions from which people interpret and articulate their relationships to the past (392–95). For the participants in Bonilla's documentary, Cuban identification is expressed from within lives shaped by migration and residence in Puerto Rico. It does not occur outside those experiences. A person who remembers Cuba as a childhood home and someone who knows the island chiefly through family narratives may both describe themselves as Cuban, but the historical relationships underlying those statements are not identical."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "These differences also challenge a linear understanding of assimilation. Becoming involved in Puerto Rican social life does not necessarily mean progressing away from Cuban identification, just as continuing to claim Cuban roots does not establish the absence of meaningful attachments to Puerto Rico. Some participants articulate belonging to both islands, while others place greater emphasis on one identification. The analytical task is not to determine which position represents a more complete or authentic identity. It is to investigate the experiences, relationships, and circumstances through which those differences become intelligible."
-        }
-      ]
     },
     {
       "type": "heading-two",
       "children": [
         {
-          "text": "3. Generations, Care, and the Future of Belonging"
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Generational change introduces a further complication into the transmission of Cuban belonging. Rubén G. Rumbaut demonstrates that immigrant generations cannot be understood adequately through broad labels alone. The age at migration, stage of life, and place of birth of parents and children produce different relationships to language, socialization, and the experiences through which individuals interpret their surroundings. A person who left Cuba as a child may belong to the same historical migration cohort as an adult relative while possessing a very different range of personal memories. A child born in Puerto Rico occupies another position, shaped by family history but also by experiences that did not begin with migration (1160–62)."
+          "text": "4. Generations, Care, and the Future of Belonging"
         }
       ]
     },
@@ -638,7 +483,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Generational change introduces a further complication into the transmission of Cuban belonging. Rubén G. Rumbaut demonstrates that immigrant generations cannot be understood adequately through broad labels alone. The age at migration, stage of life, and place of birth of parents and children produce different relationships to language, socialization, and the experiences through which individuals interpret their surroundings (1161–64). A person who left Cuba as a child may belong to the same historical migration cohort as an adult relative while possessing a very different range of personal memories. A child born in Puerto Rico occupies another position, shaped by family history but also by experiences that did not begin with migration."
         }
       ],
       "align": "justify"
@@ -646,6 +491,32 @@
     {
       "type": "paragraph",
       "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Even within a single household, siblings separated by several years of age might remember different aspects of Cuba or possess different degrees of familiarity with the circumstances surrounding departure. The category of generation consequently requires attention to the particular biographies through which family history is experienced."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": "Such distinctions become especially important in a later sequence of "
@@ -655,16 +526,7 @@
           "italic": true
         },
         {
-          "text": ", where a participant reflects on the possibility of remaining Cuban while embracing life in Puerto Rico. The account extends beyond personal identification to consider the circumstances in which children grow up and the importance of allowing them to feel connected to their place of residence (Bonilla 00:28:13–00:30:44). The significance of this reflection lies in its relationship to parental responsibility. Preserving a connection to Cuba does not necessarily require organizing children's lives around the same experience of loss that shaped an earlier generation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
+          "text": ", where a participant reflects on the possibility of remaining Cuban while embracing life in Puerto Rico. The account extends beyond personal identification to consider the circumstances in which children grow up and the importance of allowing them to feel connected to their place of residence (Bonilla 00:28:13–00:30:44, especially 00:30:05–00:30:37)."
         }
       ],
       "align": "justify"
@@ -701,28 +563,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Remaining Cuban, Making a Home in Puerto Rico.” Existing AVAnnotate annotation."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "The concern expressed for the children’s future introduces a dimension of care into the transmission of cultural identity. Parents who have experienced displacement may wish to communicate the significance of Cuba within their own lives while remaining attentive to the consequences of that communication for their children. How much of an earlier generation’s experience of loss should organize the emotional life of those growing up elsewhere?"
         }
       ],
       "align": "justify"
@@ -732,7 +573,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "This position introduces care into the analysis of cultural transmission. Parents may seek to preserve family knowledge while also protecting their children's ability to establish meaningful relationships with the society in which they live. Those objectives are not inherently contradictory. Teaching a child about Cuba can provide access to family history, while encouraging participation in Puerto Rican life recognizes that the child's future cannot be defined exclusively by circumstances preceding their birth. The relevant question concerns how adults negotiate the relationship between what they wish to transmit and the forms of belonging they allow younger generations to develop."
+          "text": ""
         }
       ]
     },
@@ -740,7 +581,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "This question returns us to the history of parental responsibility examined in the preceding section. For families leaving Cuba, protecting children could involve decisions about departure, separation, or reunification. Once established in Puerto Rico, parental care could also involve encouraging children to develop friendships, aspirations, and attachments grounded in the society where they were growing up. The circumstances of migration changed the kinds of decisions through which responsibility toward the next generation was expressed."
         }
       ],
       "align": "justify"
@@ -750,7 +591,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Memory transmission is therefore neither an automatic inheritance nor an obligation to reproduce a particular political or emotional position. Families may communicate stories of departure, separation, and loss while disagreeing about the conclusions that should follow from them. The younger generation may preserve those histories, reconsider their interpretations, or assign them a different place within everyday life. Fivush's work on family narratives helps explain this process because it treats remembering as an interaction in which meanings can be developed and revised rather than as the unaltered reproduction of an original account (49–58)."
+          "text": ""
         }
       ]
     },
@@ -758,32 +599,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "Marianne Hirsch's concept of "
+          "text": "Marianne Hirsch’s concept of "
         },
         {
           "text": "postmemory",
           "italic": true
         },
         {
-          "text": " provides a more specific framework for examining the relationship between generations and an inherited past. Developed through research on the Holocaust and its aftermath, the concept addresses the powerful transmission of traumatic experiences through stories, images, and other practices that profoundly shape those born afterward. Hirsch distinguishes this mediated relationship from direct personal recollection and emphasizes the imaginative and affective work involved in its formation (106–07). Its relevance to Cuban migration must be established through the evidence of particular experiences and their transmission. The presence of family stories, nostalgia, or an enduring Cuban identification does not, by itself, demonstrate that a descendant's relationship to Cuba constitutes postmemory."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": ", developed through her study of the intergenerational transmission of Holocaust trauma, draws attention to the affective and imaginative relationships that descendants may develop with experiences preceding their birth (106–07). Its application to Cuban exile requires evidence of how particular experiences of displacement have shaped the lives of subsequent generations. The testimony examined here raises a related question about the limits parents themselves may wish to place on that inheritance. In encouraging children to develop their own attachments to Puerto Rico, an earlier generation may also seek to prevent its experience of displacement from becoming the organizing principle of its children’s lives."
         }
       ],
       "align": "justify"
@@ -793,14 +616,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "This qualification matters because the experiences documented in "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " are heterogeneous. Some accounts concern political displacement or family separation, while others focus on professional reconstruction, cultural continuity, or the recognition of Puerto Rico as home. These experiences may intersect, but their significance cannot be reduced to a single history of inherited trauma. The documentary provides evidence for investigating the emotional force of particular family narratives, while the broader question of how different generations interpret those narratives remains open to comparison."
+          "text": ""
         }
       ]
     },
@@ -808,19 +624,10 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Preserving the memory of a family’s displacement and allowing descendants to develop a sense of home in Puerto Rico can therefore become complementary expressions of care."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The decision to preserve Cuban connections while allowing children to develop their own attachments also raises questions about authority. Who determines which memories should remain central to the family? When does the preservation of cultural practices become an expectation that later generations interpret Cuba in a particular way? How do younger people negotiate the obligations they recognize toward relatives and the opportunities they encounter in Puerto Rican society? These questions do not assume an inevitable opposition between generations. They identify the social relationships through which the meaning of a shared past can remain consequential without becoming fixed."
-        }
-      ]
     },
     {
       "type": "heading-two",
@@ -833,18 +640,9 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": "The documentary sequences examined in this section reveal different relationships between remembering Cuba and making a life in Puerto Rico. Family anecdotes connect later generations to events they did not witness. Expressions of nostalgia preserve attachments to familiar places and relationships without necessarily preventing new forms of rootedness. Discussions of citizenship distinguish legal membership from cultural identification, while reflections on children and future generations introduce the possibility that Cuban belonging can persist without requiring the reproduction of an earlier experience of exile. These processes intersect, but they do not describe an identical trajectory for every family."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "The distinction between remembering a family’s exile and identifying oneself as an exile runs through the documentary sequences examined here. A descendant may know the circumstances under which a parent left Cuba, recognize the consequences of that departure, and maintain relationships with relatives on the island while understanding Puerto Rico as home. An inherited history of migration can remain central to a person’s understanding of family without determining the terms through which that person identifies."
         }
       ],
       "align": "justify"
@@ -854,7 +652,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "Their juxtaposition also illuminates the documentary's role in shaping the public representation of memory. The testimonies enter the film through decisions about selection, sequence, and audiovisual presentation. Once incorporated into an annotated digital essay, they encounter another interpretive setting in which historical scholarship and documentary evidence establish relationships that may not have been explicit in the original film. This process requires attention to the distinction between what a participant says, the meaning produced by the documentary's arrangement of testimony, and the interpretation developed through scholarly analysis. The digital essay participates in the circulation of community memory, but it must not claim to speak for all members of the community whose histories it examines."
+          "text": ""
         }
       ]
     },
@@ -862,7 +660,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The perspective of those who migrated also changes as their lives in Puerto Rico acquire a history of their own. A person who initially understood residence on the island as temporary might eventually remember several decades of professional, social, and family life there. For that person’s children, many of the same experiences could constitute the earliest memories of home. The place associated with displacement in one biography may become the place of origin in another."
         }
       ],
       "align": "justify"
@@ -872,7 +670,7 @@
       "align": "justify",
       "children": [
         {
-          "text": "The central question is therefore not whether Cuban migrants and their descendants successfully preserve an unchanged identity. It is how different relationships to Cuba become meaningful within lives shaped by Puerto Rico and by the responsibilities, opportunities, and disagreements that develop across generations. The persistence of family memory can coexist with changing understandings of home, while the recognition of Cuban roots need not determine how descendants identify themselves. Belonging emerges through these historically situated negotiations rather than through a single narrative of exile or cultural continuity."
+          "text": ""
         }
       ]
     },
@@ -880,7 +678,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "The digital arrangement of these testimonies makes it possible to examine this relationship across different moments of Bonilla’s documentary. The reflection on family storytelling at 08:05, the discussion of uprootedness at 11:44, the accounts of naturalization beginning at 24:13, and the concern for children’s belonging expressed toward the end of the sequence beginning at 28:13 acquire additional significance when read alongside one another. Together, they illuminate the changing relationship between what families remember and what subsequent generations are expected to inherit."
         }
       ],
       "align": "justify"
@@ -890,9 +688,36 @@
       "align": "justify",
       "children": [
         {
-          "text": "Such negotiations also extend beyond the household. Associations and cultural institutions create public settings in which memories can be commemorated, practices transmitted, and particular understandings of Cuban community life made visible. The following section examines how these processes operate through organized community life, focusing on Casa Cuba and the Círculo Cubano de Puerto Rico and on the distinction between institutional memory and the wider diversity of Cuban experiences on the island."
+          "text": ""
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The selection of these passages constitutes an interpretive intervention in the documentary. By preserving access to the audiovisual sequences alongside the analysis, AVAnnotate allows readers to examine the evidence from which these connections have been drawn and to consider alternative relationships among the testimonies."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Beyond the household, cultural associations provide another setting in which decisions about the transmission of Cuban history acquire public significance. The selection of commemorative dates, the organization of social activities, and the participation of younger generations raise questions about who defines the cultural inheritance of a community. The following section examines these questions through the Círculo Cubano de Puerto Rico and Casa Cuba."
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "heading-two",
@@ -937,7 +762,7 @@
           "italic": true
         },
         {
-          "text": ", no. 65, 1995, pp. 125–33, "
+          "text": ", no. 65, 1995, pp. 125–33. "
         },
         {
           "type": "link",
@@ -957,6 +782,33 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Bhugra, Dinesh, and Matthew A. Becker. “"
+        },
+        {
+          "type": "link",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16633496/?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Migration, Cultural Bereavement and Cultural Identity"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "World Psychiatry",
+          "italic": true
+        },
+        {
+          "text": ", vol. 4, no. 1, 2005, pp. 18–24."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": "Bonilla, Natalia, director. "
         },
         {
@@ -964,7 +816,7 @@
           "italic": true
         },
         {
-          "text": ". 2013. "
+          "text": ". "
         },
         {
           "text": "YouTube",
@@ -978,7 +830,7 @@
           "url": "https://www.youtube.com/watch?v=j0a52tQ5sls",
           "children": [
             {
-              "text": "https://www.youtube.com/watch?v=j0a52tQ5sls"
+              "text": "www.youtube.com/watch?v=j0a52tQ5sls"
             }
           ]
         },
@@ -1013,7 +865,7 @@
           "italic": true
         },
         {
-          "text": ", vol. 1, no. 1, 2008, pp. 49–58, "
+          "text": ", vol. 1, no. 1, 2008, pp. 49–58. "
         },
         {
           "type": "link",
@@ -1033,14 +885,46 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Hall, Stuart. “Cultural Identity and Diaspora.” "
+          "text": "Note: References to page 46 in the audiovisual annotations correspond to the "
         },
         {
-          "text": "Colonial Discourse and Post-Colonial Theory: A Reader",
+          "type": "link",
+          "url": "https://myrootsfoundation.com/wp-content/uploads/2017/10/How-individual-lives-are-constructed-in-family-narratives.pdf",
+          "children": [
+            {
+              "text": "version paginated 45–54"
+            }
+          ]
+        },
+        {
+          "text": ". The corresponding passage appears on page 50 of the published edition."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Hall, Stuart. “"
+        },
+        {
+          "type": "link",
+          "url": "https://ihum.princeton.edu/sites/g/files/toruqf6456/files/d-oa-hallstuart-culturalidentityanddiaspora.pdf",
+          "children": [
+            {
+              "text": "Cultural Identity and Diaspora"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "Identity: Community, Culture, Difference",
           "italic": true
         },
         {
-          "text": ", edited by Patrick Williams and Laura Chrisman, Columbia UP, 1994, pp. 392–403."
+          "text": ", edited by Jonathan Rutherford, Lawrence & Wishart, 1990, pp. 222–37."
         }
       ]
     },
@@ -1055,7 +939,7 @@
           "italic": true
         },
         {
-          "text": ", vol. 29, no. 1, 2008, pp. 103–28, "
+          "text": ", vol. 29, no. 1, 2008, pp. 103–28. "
         },
         {
           "type": "link",
@@ -1082,7 +966,7 @@
           "italic": true
         },
         {
-          "text": ", vol. 38, no. 3, 2004, pp. 1002–39, "
+          "text": ", vol. 38, no. 3, 2004, pp. 1002–39. "
         },
         {
           "type": "link",
@@ -1109,7 +993,7 @@
           "italic": true
         },
         {
-          "text": ", vol. 38, no. 3, 2004, pp. 1160–1205, "
+          "text": ", vol. 38, no. 3, 2004, pp. 1160–1205. "
         },
         {
           "type": "link",
@@ -1129,6 +1013,33 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Scannell, Leila, and Robert Gifford. “Defining Place Attachment: A Tripartite Organizing Framework.” "
+        },
+        {
+          "text": "Journal of Environmental Psychology",
+          "italic": true
+        },
+        {
+          "text": ", vol. 30, no. 1, 2010, pp. 1–10. "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.1016/j.jenvp.2009.09.006",
+          "children": [
+            {
+              "text": "https://doi.org/10.1016/j.jenvp.2009.09.006"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": "United States. "
         },
         {
@@ -1136,26 +1047,38 @@
           "italic": true
         },
         {
-          "text": ". 8 U.S.C. § 1101(a)(38). "
-        },
-        {
-          "text": "U.S. Government Publishing Office",
-          "italic": true
-        },
-        {
-          "text": ", "
+          "text": ". 8 U.S.C. §§ "
         },
         {
           "type": "link",
-          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapI-sec1101.htm",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1101",
           "children": [
             {
-              "text": "https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapI-sec1101.htm"
+              "text": "1101(a)(38)"
             }
           ]
         },
         {
-          "text": "."
+          "text": " and "
+        },
+        {
+          "type": "link",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1448?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "1448"
+            }
+          ]
+        },
+        {
+          "text": ". "
+        },
+        {
+          "text": "Legal Information Institute",
+          "italic": true
+        },
+        {
+          "text": ", Cornell Law School."
         }
       ]
     },
@@ -1176,7 +1099,7 @@
   "slug": "iv-family-memory-generations-and-meanings-o",
   "created_at": "2026-11-06T12:13:59.814Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:38:39.466Z",
+  "updated_at": "2026-12-14T12:57:17.217Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
