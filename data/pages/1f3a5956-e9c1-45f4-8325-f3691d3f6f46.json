@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "type": "heading-one",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -12,7 +12,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The historical transformations examined in the preceding chronology acquired different meanings in the lives of those who experienced them. The Cuban Revolution of 1959 was a political rupture with profound consequences for property relations, employment, education, religious institutions, and the relationship between citizens and the state. For some Cubans, revolutionary change created opportunities that had previously been inaccessible; for others, it brought dispossession, political conflict, restrictions on professional or religious life, and the prospect of departure. These experiences did not unfold within a socially homogeneous population. Their consequences depended partly on the positions individuals and families occupied before the Revolution, their relationships to the emerging political order, and the resources available to them as conditions changed."
+          "text": "For some Cubans who left the island during the early years of the Revolution, departure carried the expectation of return. Political circumstances appeared temporary, even as families made decisions whose consequences would extend across decades. The separation of relatives, the loss of property, and the interruption of professional trajectories gradually acquired different meanings as the possibility of resuming an earlier life became increasingly uncertain. For those who eventually settled in Puerto Rico, the experience of exile developed alongside the demands of establishing a life elsewhere."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The Cuban Revolution of 1959 was a political rupture with profound consequences for property relations, employment, education, religious institutions, and the relationship between citizens and the state. The significance of these transformations varied according to the material circumstances of individuals and families, their political commitments, and their expectations for the future. Experiences of social mobility and economic opportunity coexisted with accounts of dispossession, political estrangement, and family separation."
         }
       ],
       "align": "justify"
@@ -33,11 +51,11 @@
           "text": "In "
         },
         {
-          "text": "Ecos del Exilio",
+          "text": "Ecos del Exilio",
           "italic": true
         },
         {
-          "text": ", Natalia Bonilla brings such differences into view through testimonies that do not always assign the same meaning to revolutionary transformation. The film also places experiences of departure within a wider history of political displacement, familial obligation, and adaptation to life in Puerto Rico. Its value as historical evidence therefore lies in more than the factual information communicated by individual participants. The relationships established among their accounts allow us to examine how different experiences become part of a public narrative of exile. This section considers those relationships through five interconnected questions: how revolutionary change was experienced and remembered; why departure could initially appear temporary; how legal and political classifications shaped migration; how parents responded to uncertain information and institutional pressures; and how state policies made family separation and reunification central to the experience of displacement."
+          "text": ", Natalia Bonilla brings such differences into view through testimonies that do not always assign the same meaning to revolutionary transformation. Some participants recall the circumstances that led them to leave Cuba, while others reconstruct decisions made by their parents or describe changes experienced by those who remained on the island. Read alongside migration scholarship, government records, and historical research, their accounts raise questions about how political circumstances entered the intimate decisions of households and how those decisions came to be remembered as experiences of exile."
         }
       ],
       "align": "justify"
@@ -46,15 +64,7 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "1. Revolution, Class, and Unequal Experiences of Change"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "One of the documentary's most revealing contrasts occurs when the testimonies of Olga and Gloria appear in sequence. Olga recalls poverty and the experience of moving to Havana in search of employment. Her account associates the Revolution with the possibility of remaining in the capital. Gloria, by contrast, recounts a story inherited from her mother concerning the confiscation of family property. The first testimony interprets political transformation partly through an opportunity for economic and residential stability; the second approaches it through a family account of material loss. These narratives do not simply express opposing opinions. They derive their significance from different relationships to property, employment, and the conditions under which individuals understood social change (Bonilla 00:03:08–00:04:15)."
+          "text": "1. Revolution, Class, and Unequal Experiences of Change"
         }
       ],
       "align": "justify"
@@ -63,9 +73,17 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Before addressing the circumstances under which Cubans left the island, "
+        },
+        {
+          "text": "Ecos del Exilio",
+          "italic": true
+        },
+        {
+          "text": " introduces an earlier experience of migration within Cuba. Olga recalls moving to Havana in search of employment after experiencing poverty. Her trajectory belongs to a broader pattern of internal migration toward the capital during the prerevolutionary period (Morejón Seijas 59). In her recollection, the triumph of the Revolution meant that she could remain in Havana (Bonilla 00:03:08–00:04:15)."
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -97,9 +115,64 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "The transition from Olga’s recollection to Gloria’s account of the confiscation of her family’s possessions brings different experiences of economic security into conversation. Access to employment and the ownership of property provide distinct points of reference from which the two women interpret revolutionary change."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": ""
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The socioeconomic composition of early Cuban emigration provides a historical context for this comparison. Jorge Duany identifies military officers, government officials, large landowners, and businesspeople associated with the Batista regime among the earliest departures. As revolutionary policies developed, increasing numbers of professionals, managers, and other members of the middle class joined the exodus (“Cuban Migration”). Such patterns help explain the prominence of property, professional status, and economic displacement in accounts of early Cuban exile, although they cannot establish the class position or political affiliations of individual participants in the documentary."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The possibility of remaining in Havana gave revolutionary change particular significance in Olga’s life. For some of those who left Cuba, meanwhile, departure carried the expectation that they would eventually return."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "2. Departure, Dispossession, and the Expectation of Return"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "How long the revolutionary government would remain in power became an important consideration for some of the earliest emigrants. Andrés Candelario describes members of the middle and upper-middle classes, including professionals, who left Cuba during the early revolutionary years believing that they would eventually return. His account connects their expectations to the conviction that the United States would not permit a communist government to remain in power so close to its territory (Bonilla 00:09:38–00:10:25)."
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -134,58 +207,6 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Olga and Gloria: Remembering the Revolution.” Existing AVAnnotate annotation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
       ],
       "align": "justify"
     },
@@ -193,7 +214,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The juxtaposition makes class an important analytical category without turning either speaker into a representative of an entire social group. Agrarian reform, nationalization, and the expansion of state authority transformed the organization of economic life after 1959. As Jorge Duany explains in “Cuban Migration: A Postrevolution Exodus Ebbs and Flows,” the earliest departures included people associated with the former Batista government and members of the economic elite, followed by growing numbers of professionals, managers, and other middle-class migrants as revolutionary policies developed. Yet this broad socioeconomic pattern cannot determine the motivations or material circumstances of any individual appearing in the documentary. The distinction between historical distribution and narrated experience remains essential."
+          "text": "The expectation of return introduces a particular difficulty into the historical reconstruction of exile. A departure can be dated with considerable precision, while the recognition that an absence may become permanent can emerge gradually, sometimes over several years. For the group Candelario describes, the possibility of resuming life in Cuba remained tied to a political transformation whose timing was beyond their control. In the meantime, securing employment, supporting relatives, and establishing households required decisions about a future increasingly situated elsewhere."
         }
       ],
       "align": "justify"
@@ -211,7 +232,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Gloria's testimony also illustrates the temporal complexity of political memory. Her account is mediated through what her mother told her. The seizure of property enters the daughter's explanation of the Revolution through a family relationship, making the event part of a history that can be transmitted beyond those who experienced it directly. Olga's recollection, meanwhile, gives significance to an earlier condition of poverty and the subsequent changes in her life. The two accounts therefore occupy different positions in relation to the past: one articulates an evaluation grounded in personal experience, while the other reproduces and interprets a family narrative. Their juxtaposition invites comparison, but it does not establish that the women possessed identical forms of knowledge about the events they describe."
+          "text": "The social consequences of that transition were unequal. Losing property or professional standing did not necessarily erase all the resources migrants possessed. Jorge Duany’s research on Cuban settlement in San Juan documents how some migrants drew upon professional experience, established banking relationships, and commercial partnerships with relatives and friends to rebuild their economic lives. Although many initially experienced a decline in occupational status, Duany observes that most of those affected recovered their previous standing within a decade (“Cuban Communities” 95)."
         }
       ],
       "align": "justify"
@@ -229,101 +250,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Audiovisual form contributes to this comparison. The decision to place the testimonies together makes their differences available to the viewer, producing an interpretive relationship that extends beyond either statement in isolation. The sequence creates an opportunity to examine competing memories of revolutionary change without assuming that the documentary resolves their disagreement. Historical scholarship can establish the policies and social transformations within which the accounts become intelligible; the testimonies reveal how particular participants and families assign meaning to those developments. The resulting interpretation requires attention to both forms of evidence and to the editorial arrangement that brings them into contact."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-two",
-      "children": [
-        {
-          "text": "2. Departure, Dispossession, and the Expectation of Return"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Departure did not necessarily signify an acceptance that migration would become permanent. In another sequence, Andrés Candelario describes members of the middle and upper-middle classes, including professionals, who left Cuba during the early revolutionary years believing that they would eventually return. His account connects their expectations to the conviction that the United States would not permit a communist government to remain in power so close to its territory (Bonilla 00:09:38–00:10:25). What makes this testimony especially significant is its orientation toward an anticipated future. The experience of leaving was understood through a political outcome that had not yet occurred."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "start": 525,
-      "end": 577,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
-      "type": "event",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". Selected sequence concerning the early exile generation, revolutionary transformations, and expectations of return. Existing AVAnnotate annotation."
+          "text": "The occupational distribution of Cuban migrants in Puerto Rico also differed considerably from that of their counterparts in the continental United States. According to the 1990 census data examined by Duany, managerial and professional occupations accounted for 36.2 percent of Cuban-born workers in Puerto Rico, compared with 20.4 percent in the continental United States (“Cuban Communities” 94). These figures provide a historical reference for understanding the socioeconomic composition of Cuban settlement in Puerto Rico, although they cannot establish the individual trajectories of those who arrived during the early revolutionary period."
         }
       ],
       "align": "justify"
@@ -334,49 +261,14 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The distinction between an expected temporary absence and prolonged exile complicates the chronology of migration. A departure can be dated, but its meaning changes as the conditions of possible return change. For the group described by Candelario, the expectation of political reversal allowed emigration to be imagined as an interruption rather than the definitive abandonment of a former life. When those expectations remained unfulfilled, the provisional character of departure could become part of a lasting account of dispossession and displacement. The historical significance of this transformation lies not only in the duration of residence abroad, but also in the changing relationship between the future once anticipated and the life subsequently established elsewhere."
-        }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": "The social consequences of that transition were unequal. Losing property or professional standing did not necessarily erase all the resources migrants possessed. Education, occupational experience, business connections, personal savings, and family relationships could facilitate economic reconstruction under new circumstances. Conversely, the presence of such resources did not eliminate the personal consequences of separation or guarantee successful incorporation. Duany's comparative research on Cuban communities demonstrates why accounts drawn from Miami should not automatically serve as models for Cuban settlement elsewhere. His analysis of San Juan identifies the importance of professional experience, economic resources, credit relationships, and commercial networks in the incorporation of Cuban migrants. The 1990 census also showed their disproportionate representation in managerial and professional occupations, a historically specific pattern that cannot be generalized to every migration cohort or subsequent generation (“Cuban Communities” 94–96)."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Puerto Rico offered a particular setting for rebuilding economic and social relationships. Shared language and overlapping cultural histories could facilitate certain interactions, while migrants still encountered a society with its own class divisions, political institutions, and forms of national identification. The social position of Cubans in Puerto Rico therefore cannot be inferred exclusively from the occupations they held before departure or from the economic prominence of selected businesses. Candelario's recollection identifies the experiences of a particular group; Duany's research allows those experiences to be situated within broader patterns of incorporation. Their combination helps distinguish an influential narrative of exile from the more heterogeneous history of settlement."
+          "text": "Economic reconstruction and the expectation of return could coexist. Establishing a business, pursuing a profession, or raising children in Puerto Rico could gradually deepen relationships with the island while leaving the possibility of returning to Cuba emotionally and politically significant. The meaning of exile also developed through encounters with the institutions responsible for receiving migrants and determining the conditions under which they could remain abroad."
         }
       ],
       "align": "justify"
@@ -387,64 +279,44 @@
         {
           "text": "3. Exile, Refuge, and the Legal Classification of Migration"
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "The term "
-        },
-        {
-          "text": "exile",
-          "italic": true
-        },
-        {
-          "text": " carries meanings that cannot be reduced to the legal circumstances of entry into another country. It may describe displacement associated with political opposition, the experience of being unable or unwilling to return, or an enduring relationship to a homeland understood through loss and separation. "
-        },
-        {
-          "text": "Emigration",
-          "italic": true
-        },
-        {
-          "text": ", by contrast, identifies movement from a place of origin without necessarily specifying its causes. "
-        },
-        {
-          "text": "Refugee",
-          "italic": true
-        },
-        {
-          "text": " belongs to a framework of protection established through law and administrative determination. Although these categories can intersect in an individual's life, they do not establish identical historical facts."
+          "text": "The circumstances under which individuals leave their country, the legal categories through which they are received, and the terms they subsequently use to describe themselves may correspond only partially. A Cuban migrant could understand departure as an experience of political exile while entering the United States through an administrative procedure that carried a different legal designation. The relationship between these categories becomes particularly important when examining testimonies recorded decades after the events they describe."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Migration scholars Marta Bivand Erdal and Ceri Oeppen, in “Forced to Leave? The Discursive and Analytical Significance of Describing Migration as Forced and Voluntary,” challenge the treatment of forced and voluntary migration as mutually exclusive categories. Their analysis directs attention to the alternatives available to migrants, the constraints affecting decisions, and the different consequences of institutional classification. This approach is particularly useful for interpreting Cuban migration because political disagreement, economic transformation, religious practice, professional opportunities, and family responsibilities could influence decisions simultaneously. Recognizing their possible coexistence does not diminish documented persecution or imply that every departure occurred under equivalent conditions."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
+      "children": [
+        {
+          "text": "Migration scholars Marta Bivand Erdal and Ceri Oeppen, in “Forced to Leave? The Discursive and Analytical Significance of Describing Migration as Forced and Voluntary,” challenge the treatment of forced and voluntary migration as mutually exclusive categories. Their understanding of voluntariness as a continuum draws attention to the alternatives available to individuals when making decisions about departure. In revolutionary Cuba, the loss of employment, restrictions on religious practice, political disagreement, and concerns about children’s education could enter the same household decision. The relative importance of these circumstances could also differ among members of a single family."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -457,42 +329,10 @@
           "italic": true
         },
         {
-          "text": ", Jorge Duany discusses the political refugee framework through which early Cuban arrivals were received in the United States. His intervention invites a distinction between the political language used to interpret migration and the administrative procedures through which migrants entered and remained in the country (Bonilla 00:08:45–00:09:37). During the early postrevolutionary period, the United States frequently admitted Cubans through immigration "
-        },
-        {
-          "text": "parole",
-          "italic": true
-        },
-        {
-          "text": ", while government programs and public discourse described them as refugees from communism. The Cuban Refugee Program organized forms of assistance, but its administrative use of the word "
-        },
-        {
-          "text": "refugee",
-          "italic": true
-        },
-        {
-          "text": " did not necessarily establish that every participant possessed a refugee status formally recognized under immigration law (National Archives; Congressional Research Service)."
+          "text": ", Jorge Duany discusses the political refugee framework through which early Cuban arrivals were received in the United States. His explanation situates Cuban migration within a historical moment when the reception of people leaving socialist countries acquired particular significance for U.S. foreign policy (Bonilla 00:08:45–00:09:37)."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
     },
     {
       "type": "paragraph",
@@ -526,82 +366,14 @@
         {
           "text": ""
         }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Political Refuge: From Legal Classification to the Cuban Case.” Existing AVAnnotate annotation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The legal framework changed over time. The Cuban Adjustment Act of November 2, 1966, provided a route through which qualifying Cuban nationals or citizens who had been inspected and admitted or paroled into the United States could apply for lawful permanent residence. As originally enacted, the statute required at least two years of physical presence in the United States; the Refugee Act of 1980 reduced this requirement to one year. Neither version made personal identification as an exile equivalent to a formal determination of refugee status"
-        },
-        {
-          "bold": true,
-          "text": "."
-        },
-        {
-          "text": " The Refugee Act of 1980 also introduced a statutory definition centered on persecution or a well-founded fear of persecution on specified grounds, including political opinion (United States, "
-        },
-        {
-          "text": "Cuban Refugee Adjustment Act",
-          "italic": true
-        },
-        {
-          "text": "; United States, 8 U.S.C. § 1101(a)(42)). These distinctions are necessary for interpreting accounts that use the language of political refuge across different historical periods."
-        }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Puerto Rico adds another dimension to this legal history. Under the Immigration and Nationality Act, Puerto Rico falls within the geographical definition of the United States for federal immigration purposes (8 U.S.C. § 1101(a)(38)). Cubans could consequently establish their lives in a Caribbean society with its own historical and cultural relationship to Cuba while their immigration status remained governed by federal law. The conditions of legal reception and the experiences of social incorporation were connected, but they were not the same. Identifying as a Cuban exile, entering under a particular administrative procedure, and developing attachments to Puerto Rican society describe different dimensions of a migrant's position."
+          "text": "The legal arrangements governing permanent settlement developed over time. On November 2, 1966, Congress enacted the Cuban Adjustment Act, which authorized the discretionary adjustment of status of eligible Cuban natives or citizens who had been inspected and admitted or paroled into the United States after January 1, 1959. The original legislation required at least two years of physical presence in the country, among other conditions. In 1980, Congress reduced this requirement to one year through the Refugee Act (Cuban Adjustment Act, sec. 1; Refugee Act, sec. 203(i)). Eligibility under the Cuban Adjustment Act did not require an individual determination of persecution."
         }
       ],
       "align": "justify"
@@ -619,7 +391,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "These distinctions also have consequences for the public representation of community membership. When exile becomes the principal language through which migration is narrated, experiences that do not conform to its most recognizable political meanings may be less visible within a particular account. Such a possibility must be investigated through evidence rather than presumed. The documentary's usefulness lies partly in bringing differently situated participants into conversation, including people whose departures occurred in separate decades. It provides an opportunity to examine how an established language of exile can accommodate new circumstances without assuming that every migrant necessarily shares the same understanding of that term."
+          "text": "For Cubans who settled in Puerto Rico, this legislation operated within a particular Caribbean political geography.The Immigration and Nationality Act includes Puerto Rico within the geographical definition of the United States for immigration purposes (8 U.S.C. § 1101(a)(38)). For Cuban migrants, establishing legal residence in the United States could also mean building a life in Puerto Rico without ever relocating to the continental United States. The distinction between the jurisdiction governing migration and the society in which settlement occurred helps explain the particular place of Puerto Rico within the history of Cuban exile."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Legal classifications, however, reveal relatively little about how families evaluated the consequences of remaining in Cuba. A parent’s decision to leave might depend on what appeared likely to happen to a child’s education, religious upbringing, or future relationship with the state. Under conditions of political uncertainty, the information circulating among families could influence both the decision to leave and the arrangements made for their children’s care."
         }
       ],
       "align": "justify"
@@ -630,25 +420,130 @@
         {
           "text": "4. Family Separation, Political Information, and Decisions Made under Uncertainty"
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": "Migration decisions could also emerge from the obligation to protect family members when the future appeared uncertain. In the documentary, Ana María recounts warnings that circulated among Cuban families concerning the possibility that the revolutionary government would remove children from parental authority and send them to the Soviet Union. She connects those warnings to her parents' decision to leave Cuba. The testimony therefore concerns both the influence of information circulating at the time and the subsequent interpretation of that information within a family narrative (Bonilla 00:05:28–00:06:35)."
+          "text": "Ana María’s recollection of her family’s departure begins with an account of their earlier support for the revolutionary movement. She remembers the family’s connection to the Movimiento 26 de Julio and refers to a bond they had preserved. Her account subsequently turns to the nationalization of private property and the economic policies that contributed to her family’s growing apprehension about the direction of the Revolution (Bonilla 00:05:28–00:06:35)."
         }
       ],
       "align": "justify"
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
         }
       ]
+    },
+    {
+      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "start": 525,
+      "end": 577,
+      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The recollection of the bond introduces a material trace of an earlier political commitment into a narrative of exile. Its presence in Ana María’s account complicates the assumption that opposition to the revolutionary government necessarily preceded the triumph of the Revolution. Within the history of a single family, support for political change could coexist with subsequent disagreements over the economic and institutional transformations undertaken in its name."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "As Ana María continues, the possibility of losing parental authority becomes central to her explanation of the family’s departure. She recalls her mother’s fear that the government would remove children from their families and send them to the Soviet Union. In her account, her mother left Cuba with the children while her father remained on the island (Bonilla 00:06:36–00:07:15). The fear of an anticipated separation contributed to a decision that itself divided the household."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Historian Deborah Shnookal examines this episode in “The Patria Potestad Hoax,” a chapter of "
+        },
+        {
+          "text": "Operation Pedro Pan and the Exodus of Cuba’s Children",
+          "italic": true
+        },
+        {
+          "text": ". Her research traces the circulation of a fabricated law concerning "
+        },
+        {
+          "text": "patria potestad",
+          "italic": true
+        },
+        {
+          "text": ", or parental authority, through anti-Castro networks and its amplification by Radio Swan, a CIA-operated broadcaster. The historical consequences of this campaign extended into households where parents had to assess the credibility of information concerning their children’s future (Shnookal, “The Patria Potestad Hoax”)."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Ana María’s retrospective interpretation raises a question about the relationship between historical knowledge and parental responsibility. What parents understood to be an imminent danger could later become the subject of a different political interpretation within the same family. Her testimony preserves both an explanation of the circumstances surrounding departure and a subsequent judgment about the information that influenced her parents’ decisions."
+        }
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
@@ -690,37 +585,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "bold": true,
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Ana María: U.S. Intervention and the Memory of Departure.” Existing AVAnnotate annotation."
+          "text": "A different arrangement of parental protection and family separation emerged through Operation Pedro Pan.Between December 1960 and October 1962, approximately 14,000 Cuban children traveled to the United States without their parents. Some joined relatives, while others received care through institutions responsible for their accommodation and resettlement (Florida International University Libraries; University of Miami Libraries). Ana María’s account of leaving with her mother provides a point of comparison with the experiences of children whose departure required separation from both parents."
         }
       ],
       "align": "justify"
@@ -738,21 +603,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Historian Deborah Shnookal examines this episode in “The Patria Potestad Hoax,” a chapter of "
-        },
-        {
-          "text": "Operation Pedro Pan and the Exodus of Cuba's Children",
-          "italic": true
-        },
-        {
-          "text": ". She documents the fabrication and circulation of a purported law concerning "
-        },
-        {
-          "text": "patria potestad",
-          "italic": true
-        },
-        {
-          "text": ", or parental authority, and examines the amplification of the rumor through anti-Castro political networks and Radio Swan, a CIA-operated broadcaster. Her research establishes that the alleged measure was part of a disinformation campaign; it does not follow that the fears experienced by parents were imaginary or inconsequential. The distinction between the falsity of a circulated document and the reality of decisions made in response to it is fundamental to the historical analysis."
+          "text": "The distinction matters because families responding to similar political anxieties could make different arrangements for the care of their children. In one household, a mother might accompany her children while another family member remained in Cuba. In another, relatives abroad or welfare institutions assumed responsibilities previously exercised within the household. Migration redistributed the everyday work of caring for children across national boundaries, sometimes for considerably longer than their parents had anticipated."
         }
       ],
       "align": "justify"
@@ -770,14 +621,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The documentary records Ana María's retrospective account of the fears influencing her family's decision to leave. Shnookal's research reconstructs the wider circulation of the fabricated "
-        },
+          "text": "The possibility of bringing families together again would increasingly depend on negotiations between the Cuban and United States governments."
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "heading-two",
+      "children": [
         {
-          "text": "patria potestad",
-          "italic": true
-        },
+          "text": "5. State Policy, Reunification, and the Reconstruction of Family Life"
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "text": " law and its place within anti-Castro propaganda. These sources operate at different evidentiary levels: one preserves a family explanation, while the other investigates a campaign of political misinformation. Their comparison helps explain how historically consequential decisions could be made in response to claims that were themselves false, without assuming that all families subsequently participating in Operation Pedro Pan acted upon the same information."
+          "text": "The suspension of direct commercial flights during the Cuban Missile Crisis in October 1962 had considerably restricted opportunities for family reunion. Three years later, the departures through the port of Camarioca prompted negotiations between the Cuban and United States governments that resulted in an agreement formalized on November 6, 1965 (U.S. Department of State, document 308)."
         }
       ],
       "align": "justify"
@@ -795,25 +657,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Ana María's recollection consequently belongs to a history in which governmental action, propaganda, political uncertainty, and parental responsibilities interacted. Parents did not possess complete knowledge of the future, and their decisions were made within a contested information environment. Such circumstances make it insufficient to classify a departure simply as the product of individual preference or political persuasion. Historical interpretation must examine both the credibility assigned to information at the time and the social relationships through which individuals acted upon it. The documentary preserves a retrospective explanation of those decisions; Shnookal's research helps reconstruct the wider campaign within which the fears circulated."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Operation Pedro Pan brings the consequences of these pressures into sharper focus. Between December 1960 and October 1962, approximately 14,000 Cuban children traveled to the United States without their parents. Their departures involved coordination among families, individuals organizing travel, U.S. authorities, and Catholic welfare institutions responsible for receiving children who lacked immediate family support. James Baker of Havana's Ruston Academy and Father Bryan O. Walsh of Miami's Catholic Welfare Bureau were central figures in organizing these arrangements (University of Miami Libraries). The prospect of protecting a child from anticipated political or educational pressures became inseparable from the immediate decision to place that child beyond the family's daily care."
+          "text": "The resulting airlift, popularly known as the Freedom Flights, operated between Varadero and Miami from December 1, 1965, until April 1973. According to the U.S. Department of State, 260,737 Cubans traveled through the program. Immediate relatives of people already residing in the United States received priority, although restrictions on the departure of military-age men and certain technical workers continued to affect the composition of departing families (U.S. Department of State, document 308)."
         }
       ],
       "align": "justify"
@@ -866,44 +710,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “Operation Pedro Pan: Protection, Separation, and Childhood Migration.” Existing AVAnnotate annotation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The history of Pedro Pan also demonstrates that departure and reunification were distinct processes. Parents often anticipated a temporary separation, but the possibility of living together again depended on immigration procedures, transportation routes, available resources, and changing diplomatic relations. The suspension of direct commercial flights in 1962 complicated family reunification, while subsequent migration arrangements created opportunities that remained subject to governmental authorization. The duration of separation could exceed the period originally contemplated by parents and children. Decisions intended to secure a child's future thus produced consequences that could not be fully determined at the moment of departure."
+          "text": "In the documentary, a participant recalling the experience of leaving Cuba through the Freedom Flights identifies Puerto Rico as the place from which a relative helped arrange the family’s departure (Bonilla 00:04:16–00:04:49). Although the official route of the airlift connected Varadero and Miami, the family relationships that facilitated migration extended beyond its two airports. Puerto Rico appears in this account as part of the network through which departure became possible, even before the family left Cuba."
         }
       ],
       "align": "justify"
@@ -921,31 +728,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The documentary's successive references to parental fear and the movement of unaccompanied children create a connection between political information and the organization of family life. Yet neither sequence establishes that every child departed for the same reason or that all families understood their circumstances identically. Research on Pedro Pan documents multiple institutional and personal histories within the program. Reading the film alongside those records allows us to distinguish a shared historical framework from the particular explanations participants offer for their families' decisions. The movement of children through Miami also should not be treated as direct evidence about the number who later established their lives in Puerto Rico; those residential trajectories require separate documentation."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "heading-two",
-      "children": [
-        {
-          "text": "5. State Policy, Reunification, and the Reconstruction of Family Life"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The Freedom Flights illustrate how international negotiations could reshape the possibilities of family reunification. Following the Camarioca departures in 1965, the Cuban and United States governments negotiated arrangements for an airlift between Varadero and Miami. The program began on December 1, 1965, and continued until April 1973, transporting 260,737 Cubans to the United States according to the U.S. Department of State's historical documentation ("
-        },
-        {
-          "text": "Foreign Relations of the United States",
-          "italic": true
-        },
-        {
-          "text": ", document 308). Priority was given to immediate relatives of people already in the United States, while restrictions concerning military-age men, certain technical workers, and other categories affected eligibility for departure."
+          "text": "The distinction between transportation routes and networks of kinship also affects how the history of Cuban settlement in Puerto Rico can be reconstructed. Official passenger figures establish the scale of the airlift, while individual testimonies can reveal the participation of relatives living elsewhere in the Caribbean. Establishing how many passengers subsequently settled in Puerto Rico would require additional evidence concerning their residential trajectories."
         }
       ],
       "align": "justify"
@@ -963,19 +746,10 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The documentary's treatment of the Freedom Flights places these arrangements within the experiences of families who had been separated by earlier departures. Their historical significance nevertheless extends beyond the movement of passengers. The program depended on an agreement between governments whose political relations remained adversarial. Lists, permissions, selection criteria, and transportation schedules determined who could leave and under what conditions. Family reunification was therefore mediated through state institutions even when the underlying motivation concerned intimate relationships and obligations."
+          "text": "The airlift also contributed to changes in the socioeconomic composition of Cuban emigration. Duany’s research identifies an increasing proportion of skilled and semiskilled workers, salespeople, small farmers, and service workers during the period of the Freedom Flights. The expansion of emigration across different occupational groups complicates the prominence of affluent professionals and property owners in some accounts of early Cuban exile (“Cuban Migration”). It also invites consideration of the unequal resources available to families attempting to establish households abroad."
         }
       ],
       "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
     },
     {
       "type": "paragraph",
@@ -1008,44 +782,16 @@
       "type": "paragraph",
       "children": [
         {
-          "bold": true,
           "text": ""
         }
-      ]
+      ],
+      "align": "justify"
     },
     {
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": ". “The Freedom Flights: Family Reunification and Cold War Politics.” Existing AVAnnotate annotation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The language through which U.S. officials presented the program also belongs to its history. Speaking at Liberty Island on October 3, 1965, President Lyndon B. Johnson publicly committed the United States to receiving Cubans seeking refuge and emphasized the reunification of separated families. His speech simultaneously presented emigration from revolutionary Cuba as a judgment on the political legitimacy of its government (Johnson). The same movement of people could consequently acquire different meanings: for families, the possibility of reunion; for U.S. policymakers, a humanitarian initiative and a demonstration within the ideological confrontation of the Cold War. These meanings coexisted without reducing the experience of migrants to the purposes assigned by governments."
+          "text": "In this sequence, the practical demands of economic reconstruction appear alongside the experience of continued family separation. The recollection of a grandmother’s death introduces a particularly intimate dimension of this separation (Bonilla 00:10:41–00:11:43). Employment and financial stability could gradually be recovered, while opportunities to accompany relatives through illness, aging, and death remained vulnerable to the circumstances of migration. The passage of time could make certain consequences of separation irreversible."
         }
       ],
       "align": "justify"
@@ -1063,7 +809,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The airlift also contributed to changes in the socioeconomic composition of Cuban emigration. Duany's research identifies an increasing proportion of skilled and semiskilled workers, salespeople, small farmers, and service workers during the period of the Freedom Flights. This development complicates portrayals of the postrevolutionary diaspora as a population composed exclusively of affluent professionals and property owners (“Cuban Migration”). It also requires caution when applying aggregate figures for arrivals in the United States to the history of settlement in Puerto Rico. The figure of 260,737 represents passengers transported to the United States through this airlift; it does not establish how many subsequently settled in Puerto Rico. The latter was one destination within a wider migration system, with patterns of incorporation that must be reconstructed through sources specific to the island."
+          "text": "The history of family reunification consequently extends beyond the arrival of relatives at a common destination. It also encompasses the years spent apart, the responsibilities assumed by those who remained in Cuba, and the relationships sustained across geographical and political boundaries. For families establishing their lives in Puerto Rico, the reconstruction of everyday life unfolded alongside changes in the households they had left behind."
         }
       ],
       "align": "justify"
@@ -1081,14 +827,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "For those who established households in Puerto Rico, rebuilding everyday life involved employment, housing, educational opportunities, and the maintenance of relationships with relatives elsewhere. A later sequence of "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " brings the practical demands of economic reconstruction into contact with the consequences of continued family separation (Bonilla 00:10:41–00:11:43). The possibility of recovering occupational stability did not necessarily restore ordinary contact with parents, siblings, or children living in Cuba. Conversely, the persistence of attachment to relatives abroad did not prevent migrants from establishing meaningful social and economic relationships in Puerto Rico."
+          "text": "As children grew up in Puerto Rico, they encountered Cuba through accounts of the people, places, and relationships that had shaped their families’ lives before migration. What they inherited included memories of departure as well as stories about the country their relatives had known. How would those memories inform their own relationship with an island that some had left in early childhood and others had never visited?"
         }
       ],
       "align": "justify"
@@ -1106,32 +845,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The experiences analyzed here challenge any interpretation of Cuban migration as a single movement from political rupture toward permanent settlement. Departure could be understood as protection, an anticipated temporary absence, an escape from persecution, the preservation of family prospects, or an effort to reconstruct a viable future. Its consequences developed through the interaction of state policies, unequal resources, family obligations, and the changing expectations of those who left. "
-        },
-        {
-          "text": "Ecos del Exilio",
-          "italic": true
-        },
-        {
-          "text": " brings several of these histories together, but its testimonies also reveal the difficulty of making any one explanation stand for the experiences of an entire community."
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Those consequences did not end when individuals reached Puerto Rico. Memories of departure entered new households, relationships, and forms of community life, acquiring meanings that could change as later generations encountered the stories of parents and grandparents. The next section examines how those experiences were narrated, transmitted, and sometimes contested within families, and how attachments to Cuba developed alongside lives increasingly rooted in Puerto Rico."
+          "text": "The following section examines how memories of Cuba circulated within families and acquired new meanings as subsequent generations established their own attachments to Puerto Rico."
         }
       ],
       "align": "justify"
@@ -1172,6 +886,60 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Assmann, Jan. “Collective Memory and Cultural Identity.” Translated by John Czaplicka, "
+        },
+        {
+          "text": "New German Critique",
+          "italic": true
+        },
+        {
+          "text": ", no. 65, 1995, pp. 125–33. "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.2307/488538",
+          "children": [
+            {
+              "text": "https://doi.org/10.2307/488538"
+            }
+          ]
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Bobes, Velia Cecilia. “"
+        },
+        {
+          "type": "link",
+          "url": "https://biblat.unam.mx/hevila/Nuevasociedad/2012/no242/9.pdf",
+          "children": [
+            {
+              "text": "Diáspora, ciudadanía y contactos transnacionales"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "Nueva Sociedad",
+          "italic": true
+        },
+        {
+          "text": ", no. 242, Nov.–Dec. 2012, pp. 106–22."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": "Bonilla, Natalia, director. "
         },
         {
@@ -1179,7 +947,7 @@
           "italic": true
         },
         {
-          "text": ". 2013. "
+          "text": ". "
         },
         {
           "text": "YouTube",
@@ -1193,7 +961,7 @@
           "url": "https://www.youtube.com/watch?v=j0a52tQ5sls",
           "children": [
             {
-              "text": "https://www.youtube.com/watch?v=j0a52tQ5sls"
+              "text": "www.youtube.com/watch?v=j0a52tQ5sls"
             }
           ]
         },
@@ -1206,23 +974,24 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Congressional Research Service. "
-        },
-        {
-          "text": "U.S. Policy on Cuban Migrants: In Brief",
-          "italic": true
-        },
-        {
-          "text": ". Report R44714, 16 Dec. 2016, "
+          "text": "Cuba. "
         },
         {
           "type": "link",
-          "url": "https://www.everycrsreport.com/reports/R44714.html",
+          "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2003/2263.pdf",
           "children": [
             {
-              "text": "https://www.everycrsreport.com/reports/R44714.html"
+              "text": "Ley de Migración",
+              "italic": true
             }
           ]
+        },
+        {
+          "text": ". Ley no. 1312, 20 Sept. 1976. "
+        },
+        {
+          "text": "ACNUR",
+          "italic": true
         },
         {
           "text": "."
@@ -1240,7 +1009,7 @@
           "italic": true
         },
         {
-          "text": ", no. 11, 1999, pp. 69–103, "
+          "text": ", no. 11, 1999, pp. 69–103. "
         },
         {
           "type": "link",
@@ -1260,26 +1029,53 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Duany, Jorge. “Cuban Migration: A Postrevolution Exodus Ebbs and Flows.” "
+          "text": "———. “"
+        },
+        {
+          "type": "link",
+          "url": "https://www.migrationpolicy.org/journal/country-profile/cuban-migration-postrevolution-exodus-ebbs-and-flows?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Cuban Migration: A Postrevolution Exodus Ebbs and Flows"
+            }
+          ]
+        },
+        {
+          "text": ".” "
         },
         {
           "text": "Migration Information Source",
           "italic": true
         },
         {
-          "text": ", Migration Policy Institute, 6 July 2017, "
+          "text": ", Migration Policy Institute, 6 July 2017."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Eisenhower, Dwight D. “"
         },
         {
           "type": "link",
-          "url": "https://www.migrationpolicy.org/journal/country-profile/cuban-migration-postrevolution-exodus-ebbs-and-flows",
+          "url": "https://www.presidency.ucsb.edu/documents/statement-the-president-releasing-report-cuban-refugee-problems?utm_source=chatgpt.com",
           "children": [
             {
-              "text": "https://www.migrationpolicy.org/journal/country-profile/cuban-migration-postrevolution-exodus-ebbs-and-flows"
+              "text": "Statement by the President on Releasing a Report on Cuban Refugee Problems"
             }
           ]
         },
         {
-          "text": "."
+          "text": ".” 18 Jan. 1961. "
+        },
+        {
+          "text": "The American Presidency Project",
+          "italic": true
+        },
+        {
+          "text": ", University of California, Santa Barbara."
         }
       ]
     },
@@ -1294,7 +1090,7 @@
           "italic": true
         },
         {
-          "text": ", vol. 44, no. 6, 2018, pp. 981–98, "
+          "text": ", vol. 44, no. 6, 2018, pp. 981–98. "
         },
         {
           "type": "link",
@@ -1314,23 +1110,23 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Johnson, Lyndon B. “Remarks at the Signing of the Immigration Bill, Liberty Island, New York.” 3 Oct. 1965. "
-        },
-        {
-          "text": "Lyndon Baines Johnson Presidential Library",
-          "italic": true
-        },
-        {
-          "text": ", "
+          "text": "Florida International University Libraries. “"
         },
         {
           "type": "link",
-          "url": "https://www.lbjlibrary.org/object/text/remarks-signing-immigration-bill-liberty-island-new-york-10-03-1965",
+          "url": "https://library.fiu.edu/PedroPan?utm_source=chatgpt.com",
           "children": [
             {
-              "text": "https://www.lbjlibrary.org/object/text/remarks-signing-immigration-bill-liberty-island-new-york-10-03-1965"
+              "text": "Operation Pedro Pan"
             }
           ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "Florida International University",
+          "italic": true
         },
         {
           "text": "."
@@ -1341,14 +1137,171 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "National Archives and Records Administration. “Cuban Refugee Program, 1960–1970.” "
+          "text": "González Mandri, Flora. “"
         },
         {
           "type": "link",
-          "url": "https://www.archives.gov/research/immigration/cuban-refugee-program",
+          "url": "https://ctda.library.miami.edu/media/publications/mandri_sonia.pdf",
           "children": [
             {
-              "text": "https://www.archives.gov/research/immigration/cuban-refugee-program"
+              "text": "Operation Pedro Pan: A Tale of Trauma and Remembrance"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "Latino Studies",
+          "italic": true
+        },
+        {
+          "text": ", vol. 6, no. 3, 2008, pp. 252–68."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Johnson, Lyndon B. “"
+        },
+        {
+          "type": "link",
+          "url": "https://www.lbjlibrary.org/object/text/remarks-signing-immigration-bill-liberty-island-new-york-10-03-1965?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Remarks at the Signing of the Immigration Bill, Liberty Island, New York"
+            }
+          ]
+        },
+        {
+          "text": ".” 3 Oct. 1965. "
+        },
+        {
+          "text": "Lyndon Baines Johnson Presidential Library",
+          "italic": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Loomis, Henry. “"
+        },
+        {
+          "type": "link",
+          "url": "https://history.state.gov/historicaldocuments/frus1917-72PubDipv06/d12?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Memorandum from the Director, Broadcasting Service, United States Information Agency (Loomis) to the Director (Murrow)"
+            }
+          ]
+        },
+        {
+          "text": ".” 10 Feb. 1961. "
+        },
+        {
+          "text": "Foreign Relations of the United States, 1917–1972, Public Diplomacy",
+          "italic": true
+        },
+        {
+          "text": ", vol. 6, document 12, Office of the Historian, U.S. Department of State."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Morejón Seijas, Blanca. “"
+        },
+        {
+          "type": "link",
+          "url": "https://repositorio.cepal.org/handle/11362/12915",
+          "children": [
+            {
+              "text": "Migraciones internas en ciudad de La Habana"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "Notas de Población",
+          "italic": true
+        },
+        {
+          "text": ", vol. 12, no. 36, 1984, pp. 59–83."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Office of Foreign Assets Control. “"
+        },
+        {
+          "type": "link",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2004-06-16/pdf/04-13630.pdf",
+          "children": [
+            {
+              "text": "Cuban Assets Control Regulations"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "Federal Register",
+          "italic": true
+        },
+        {
+          "text": ", vol. 69, no. 115, 16 June 2004, pp. 33768–74."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Portelli, Alessandro. “What Makes Oral History Different.” "
+        },
+        {
+          "text": "The Death of Luigi Trastulli and Other Stories: Form and Meaning in Oral History",
+          "italic": true
+        },
+        {
+          "text": ", State University of New York Press, 1991, pp. 45–58."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Scanlan, John, and Gilburt Loescher. “U.S. Foreign Policy, 1959–80: Impact on Refugee Flow from Cuba.” "
+        },
+        {
+          "text": "The Annals of the American Academy of Political and Social Science",
+          "italic": true
+        },
+        {
+          "text": ", vol. 467, no. 1, 1983, pp. 116–37. "
+        },
+        {
+          "type": "link",
+          "url": "https://doi.org/10.1177/0002716283467001009",
+          "children": [
+            {
+              "text": "https://doi.org/10.1177/0002716283467001009"
             }
           ]
         },
@@ -1364,11 +1317,11 @@
           "text": "Shnookal, Deborah. “The Patria Potestad Hoax.” "
         },
         {
-          "text": "Operation Pedro Pan and the Exodus of Cuba's Children",
+          "text": "Operation Pedro Pan and the Exodus of Cuba’s Children",
           "italic": true
         },
         {
-          "text": ", University Press of Florida, 2020, pp. 105–26, "
+          "text": ", University Press of Florida, 2020, pp. 105–26. "
         },
         {
           "type": "link",
@@ -1388,28 +1341,21 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "United States. "
+          "text": "Torres, María de los Ángeles. "
         },
         {
-          "text": "Cuban Refugee Adjustment Act",
+          "text": "In the Land of Mirrors: Cuban Exile Politics in the United States",
           "italic": true
         },
         {
-          "text": ". Public Law 89-732, 2 Nov. 1966. "
-        },
-        {
-          "text": "U.S. Government Publishing Office",
-          "italic": true
-        },
-        {
-          "text": ", "
+          "text": ". University of Michigan Press, 1999. "
         },
         {
           "type": "link",
-          "url": "https://www.govinfo.gov/app/details/COMPS-5291",
+          "url": "https://press.umich.edu/pdf/0472110217-02.pdf",
           "children": [
             {
-              "text": "https://www.govinfo.gov/app/details/COMPS-5291"
+              "text": "Chapter 2"
             }
           ]
         },
@@ -1422,26 +1368,96 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "United States. Department of State. Office of the Historian. “Editorial Note.” "
+          "text": "United States. "
+        },
+        {
+          "type": "link",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg1161.pdf",
+          "children": [
+            {
+              "text": "Cuban Adjustment Act",
+              "italic": true
+            }
+          ]
+        },
+        {
+          "text": ". Public Law 89-732, 2 Nov. 1966, 80 Stat. 1161."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "United States. "
+        },
+        {
+          "type": "link",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1101?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Immigration and Nationality Act",
+              "italic": true
+            }
+          ]
+        },
+        {
+          "text": ". 8 U.S.C. § 1101(a)(13), (38), (42). "
+        },
+        {
+          "text": "Legal Information Institute",
+          "italic": true
+        },
+        {
+          "text": ", Cornell Law School."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "United States. "
+        },
+        {
+          "type": "link",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg102.pdf",
+          "children": [
+            {
+              "text": "Refugee Act of 1980",
+              "italic": true
+            }
+          ]
+        },
+        {
+          "text": ". Public Law 96-212, 17 Mar. 1980, 94 Stat. 102–18."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "United States, Department of State, Office of the Historian. “"
+        },
+        {
+          "type": "link",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v32/d308?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Editorial Note"
+            }
+          ]
+        },
+        {
+          "text": ".” "
         },
         {
           "text": "Foreign Relations of the United States, 1964–1968",
           "italic": true
         },
         {
-          "text": ", vol. 32, document 308, "
-        },
-        {
-          "type": "link",
-          "url": "https://history.state.gov/historicaldocuments/frus1964-68v32/d308",
-          "children": [
-            {
-              "text": "https://history.state.gov/historicaldocuments/frus1964-68v32/d308"
-            }
-          ]
-        },
-        {
-          "text": "."
+          "text": ", vol. 32, document 308."
         }
       ]
     },
@@ -1449,61 +1465,46 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "United States. "
+          "text": "United States, Department of the Treasury. “"
         },
         {
-          "text": "Immigration and Nationality Act",
+          "type": "link",
+          "url": "https://home.treasury.gov/news/press-releases/tg273?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Fact Sheet: Treasury Amends Cuban Assets Control Regulations to Implement the President’s Initiative on Family Visits, Remittances, and Telecommunications"
+            }
+          ]
+        },
+        {
+          "text": ".” 3 Sept. 2009."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "University of Miami Libraries. “"
+        },
+        {
+          "type": "link",
+          "url": "https://guides.library.miami.edu/pedropan?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": "Operation Pedro Pan Collections Guide"
+            }
+          ]
+        },
+        {
+          "text": ".” "
+        },
+        {
+          "text": "University of Miami",
           "italic": true
         },
         {
-          "text": ". 8 U.S.C. § 1101(a)(38), (42). "
-        },
-        {
-          "text": "U.S. Government Publishing Office",
-          "italic": true
-        },
-        {
-          "text": ", "
-        },
-        {
-          "type": "link",
-          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapI-sec1101.htm",
-          "children": [
-            {
-              "text": "https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapI-sec1101.htm"
-            }
-          ]
-        },
-        {
           "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "University of Miami Libraries. “Operation Pedro Pan Collections Guide.” "
-        },
-        {
-          "type": "link",
-          "url": "https://guides.library.miami.edu/pedropan",
-          "children": [
-            {
-              "text": "https://guides.library.miami.edu/pedropan"
-            }
-          ]
-        },
-        {
-          "text": "."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     }
@@ -1516,7 +1517,7 @@
   "slug": "iii-leaving-cuba-revolution-exile-and-the",
   "created_at": "2026-11-06T01:10:53.507Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T08:33:54.805Z",
+  "updated_at": "2026-12-14T11:26:17.091Z",
   "updated_by": "Clerchme",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
