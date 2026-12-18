@@ -85,10 +85,6 @@
       "tags": [
         {
           "category": "Memory, Narratives, and Affect",
-          "tag": "Collective Memory"
-        },
-        {
-          "category": "Memory, Narratives, and Affect",
           "tag": "Family Memory"
         },
         {
@@ -710,7 +706,7 @@
       ]
     },
     "created_at": "2026-11-05T21:37:51.687Z",
-    "updated_at": "2026-12-18T23:12:53.917Z",
+    "updated_at": "2026-12-18T23:12:57.697Z",
     "generate_pages_site": true
   },
   "annotations": {},
