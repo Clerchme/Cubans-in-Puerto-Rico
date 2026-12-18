@@ -350,7 +350,7 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -359,23 +359,30 @@
       ],
       "start": 1603,
       "end": 1694,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The placement of this sequence within the documentary deserves attention. It follows reflections on personal and generational identification and precedes a discussion of the importance of allowing children to feel at home in Puerto Rico. Between these accounts, Casa Cuba occupies a space where family relationships become part of a broader conversation about the future of Cuban cultural identity. The documentary brings the question of what parents communicate to their children into contact with the expectations that a community may develop for its descendants."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -711,6 +718,6 @@
   "slug": "v-making-community-associational-life-and-in",
   "created_at": "2026-11-06T12:50:13.369Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T16:10:32.596Z",
-  "updated_by": "Clerchme"
+  "updated_at": "2026-12-18T23:58:38.477Z",
+  "updated_by": "karaculp"
 }
