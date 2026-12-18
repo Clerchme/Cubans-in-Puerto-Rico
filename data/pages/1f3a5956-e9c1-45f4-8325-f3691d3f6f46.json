@@ -94,16 +94,25 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 188,
-      "end": 255,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 187,
+      "end": 256,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -115,10 +124,18 @@
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The transition from Olga’s recollection to Gloria’s account of the confiscation of her family’s possessions brings different experiences of economic security into conversation. Access to employment and the ownership of property provide distinct points of reference from which the two women interpret revolutionary change."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -192,32 +209,39 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 578,
-      "end": 625,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 577,
+      "end": 626,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The expectation of return introduces a particular difficulty into the historical reconstruction of exile. A departure can be dated with considerable precision, while the recognition that an absence may become permanent can emerge gradually, sometimes over several years. For the group Candelario describes, the possibility of resuming life in Cuba remained tied to a political transformation whose timing was beyond their control. In the meantime, securing employment, supporting relatives, and establishing households required decisions about a future increasingly situated elsewhere."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -343,16 +367,25 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 525,
-      "end": 577,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 524,
+      "end": 578,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -366,17 +399,16 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "The legal arrangements governing permanent settlement developed over time. On November 2, 1966, Congress enacted the Cuban Adjustment Act, which authorized the discretionary adjustment of status of eligible Cuban natives or citizens who had been inspected and admitted or paroled into the United States after January 1, 1959. The original legislation required at least two years of physical presence in the country, among other conditions. In 1980, Congress reduced this requirement to one year through the Refugee Act (Cuban Adjustment Act, sec. 1; Refugee Act, sec. 203(i)). Eligibility under the Cuban Adjustment Act did not require an individual determination of persecution."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -441,23 +473,31 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 525,
-      "end": 577,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 524,
+      "end": 578,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -465,17 +505,16 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "The recollection of the bond introduces a material trace of an earlier political commitment into a narrative of exile. Its presence in Ana María’s account complicates the assumption that opposition to the revolutionary government necessarily preceded the triumph of the Revolution. Within the history of a single family, support for political change could coexist with subsequent disagreements over the economic and institutional transformations undertaken in its name."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -564,16 +603,16 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 328,
-      "end": 395,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 327,
+      "end": 396,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -585,10 +624,18 @@
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "A different arrangement of parental protection and family separation emerged through Operation Pedro Pan.Between December 1960 and October 1962, approximately 14,000 Cuban children traveled to the United States without their parents. Some joined relatives, while others received care through institutions responsible for their accommodation and resettlement (Florida International University Libraries; University of Miami Libraries). Ana María’s account of leaving with her mother provides a point of comparison with the experiences of children whose departure required separation from both parents."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -673,7 +720,6 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
       "children": [
         {
           "text": ""
@@ -681,16 +727,16 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 396,
-      "end": 435,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 395,
+      "end": 436,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -761,16 +807,25 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "start": 256,
-      "end": 289,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "start": 255,
+      "end": 290,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -784,8 +839,7 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -867,7 +921,7 @@
   "slug": "iii-leaving-cuba-revolution-exile-and-the",
   "created_at": "2026-11-06T01:10:53.507Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T14:44:22.157Z",
-  "updated_by": "Clerchme",
+  "updated_at": "2026-12-18T23:53:48.336Z",
+  "updated_by": "karaculp",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
