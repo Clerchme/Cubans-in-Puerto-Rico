@@ -113,7 +113,7 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -122,23 +122,30 @@
       ],
       "start": 484,
       "end": 525,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The transformation of exile into an anecdote raises a question about the relationship between repetition and historical knowledge. A story may become familiar enough for younger relatives to recount it themselves, even when their knowledge of the circumstances surrounding departure remains dependent on the testimony of others. Familiarity with a family history can produce considerable emotional proximity to events that remain outside an individual’s personal recollection."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -240,7 +247,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -249,24 +256,30 @@
       ],
       "start": 703,
       "end": 759,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The placement of this sequence immediately after the discussion of economic reconstruction and family separation examined in the preceding section is particularly revealing. The documentary moves from the practical demands of establishing a household abroad toward the emotional consequences of displacement. The proximity of these accounts invites consideration of the different temporalities involved in rebuilding a life after migration. A person might recover professional stability while continuing to experience the absence of relatives or the loss of familiar surroundings."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -399,7 +412,7 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -408,7 +421,7 @@
       ],
       "start": 1452,
       "end": 1583,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -420,10 +433,18 @@
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The discussion of naturalization, particularly between 25:02 and 25:43, introduces a public ceremony into a conversation about personal belonging. Participants assign different meanings to the acquisition of United States citizenship and to the oath of allegiance. Their accounts invite consideration of how a formal declaration of political membership may enter a personal history already shaped by attachments to Cuba and Puerto Rico (Bonilla 00:25:02–00:25:43)."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -550,7 +571,16 @@
       ]
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -559,7 +589,7 @@
       ],
       "start": 1692,
       "end": 1845,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -571,10 +601,18 @@
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "The concern expressed for the children’s future introduces a dimension of care into the transmission of cultural identity. Parents who have experienced displacement may wish to communicate the significance of Cuba within their own lives while remaining attentive to the consequences of that communication for their children. How much of an earlier generation’s experience of loss should organize the emotional life of those growing up elsewhere?"
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -790,7 +828,7 @@
   "slug": "iv-family-memory-generations-and-meanings-o",
   "created_at": "2026-11-06T12:13:59.814Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T16:11:41.718Z",
-  "updated_by": "Clerchme",
+  "updated_at": "2026-12-18T23:56:55.791Z",
+  "updated_by": "karaculp",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
