@@ -195,7 +195,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -204,14 +204,13 @@
       ],
       "start": 976,
       "end": 1105,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -219,8 +218,7 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -359,7 +357,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -368,14 +366,13 @@
       ],
       "start": 2519,
       "end": 2644,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -383,8 +380,7 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -528,17 +524,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "start": 2342,
-      "end": 2388,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
-      "type": "event",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -547,13 +533,40 @@
       "align": "justify"
     },
     {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "start": 2342,
+      "end": 2388,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "The relationship between Toledo's observations and the earlier testimonies concerning an anticipated temporary exile is particularly significant. For emigrants who expected political circumstances to change shortly after their departure, the passage of time required a reconsideration of the conditions under which return might become possible. As the prospect of a rapid political reversal receded, questions concerning who could initiate change within Cuba and how emigrants might participate in that process acquired increasing importance."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -700,7 +713,16 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -709,14 +731,13 @@
       ],
       "start": 2259,
       "end": 2343,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -724,17 +745,16 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "Jorge Duany's research provides an important historical context for this comparison. Cuban immigration to Puerto Rico expanded substantially during the 1960s but declined sharply beginning in the early 1980s, while relatively few participants in the 1980 Mariel exodus established residence on the island. In a demographic overview published after the documentary, Duany reports that the number of people born in Cuba and residing in Puerto Rico declined from 22,811 in 1980 to 9,548 in 2019 (“Inmigración”). The figures indicate a reduction of approximately 58 percent over nearly four decades."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -968,7 +988,7 @@
   "slug": "vii-beyond-exile-transnational-ties-politi",
   "created_at": "2026-11-06T14:11:17.417Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T16:09:12.129Z",
-  "updated_by": "Clerchme",
+  "updated_at": "2026-12-19T00:03:40.254Z",
+  "updated_by": "karaculp",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
