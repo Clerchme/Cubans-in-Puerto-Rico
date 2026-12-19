@@ -372,17 +372,7 @@
       ]
     },
     {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "",
-          "bold": true
-        }
-      ],
-      "align": "justify"
-    },
-    {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -390,9 +380,17 @@
         "description"
       ],
       "start": 1891,
-      "end": 2150,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "end": 2090,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -544,7 +542,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -553,7 +551,7 @@
       ],
       "start": 898,
       "end": 976,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -565,10 +563,19 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Ricardo's reflections introduce a question concerning the obligations that accompany an inherited history of displacement. His recognition of his grandparents' convictions and his parents' suffering gives their experiences considerable importance in his deliberations. At the same time, he questions whether acknowledging that suffering requires him to maintain the same distance from Cuba. The disagreement concerns the extent to which descendants are expected to reproduce the political consequences of experiences that occurred before their birth."
+          "text": ""
         }
       ],
       "align": "justify"
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
+          "text": "Ricardo's reflections introduce a question concerning the obligations that accompany an inherited history of displacement. His recognition of his grandparents' convictions and his parents' suffering gives their experiences considerable importance in his deliberations. At the same time, he questions whether acknowledging that suffering requires him to maintain the same distance from Cuba. The disagreement concerns the extent to which descendants are expected to reproduce the political consequences of experiences that occurred before their birth."
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -670,15 +677,6 @@
     },
     {
       "type": "paragraph",
-      "align": "justify",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
       "children": [
         {
           "text": "",
@@ -688,7 +686,16 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "justify"
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -697,7 +704,7 @@
       ],
       "start": 2828,
       "end": 2942,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
@@ -711,8 +718,7 @@
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -907,7 +913,7 @@
   "slug": "vi-the-politics-of-return-memory-reconnecti",
   "created_at": "2026-11-06T13:50:29.034Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T16:09:59.542Z",
-  "updated_by": "Clerchme",
+  "updated_at": "2026-12-19T00:01:07.050Z",
+  "updated_by": "karaculp",
   "parent": "c374fd11-8285-4e6f-a9f3-e7c524608637"
 }
