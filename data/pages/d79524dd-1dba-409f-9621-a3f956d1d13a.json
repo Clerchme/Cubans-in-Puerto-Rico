@@ -162,17 +162,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "start": 1844,
-      "end": 1872,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
-      "type": "event",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -181,13 +171,39 @@
       "align": "justify"
     },
     {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "start": 1844,
+      "end": 1872,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "The significance of this nostalgia does not depend on treating the participants' memories as either historically comprehensive or fundamentally unreliable. Individuals remember circumstances they encountered from particular social positions, and those circumstances may have been materially meaningful in their lives. The interpretive difficulty emerges when memories of security, professional opportunity, consumption, or cultural vitality become the principal measure through which the circumstances of an entire population are evaluated."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -334,7 +350,15 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
       "includes": [
         "media",
         "annotations",
@@ -343,23 +367,30 @@
       ],
       "start": 2457,
       "end": 2520,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
       "type": "event",
       "children": [
         {
           "text": ""
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
+      "children": [
+        {
           "text": "Supporting a revolutionary movement, participating in government, accepting particular policies, and exercising political authority are not equivalent actions. Nor does support expressed at one historical moment automatically establish agreement with everything that subsequently occurs. The retrospective interpretation of political participation becomes particularly difficult when judgments about earlier decisions depend on knowledge of developments that individuals could not fully anticipate at the time. The distinction between supporting the overthrow of Batista and endorsing subsequent revolutionary policies illustrates the importance of reconstructing the circumstances under which particular commitments developed."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -487,17 +518,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "start": 2643,
-      "end": 2828,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
-      "type": "event",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -506,13 +527,39 @@
       "align": "justify"
     },
     {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "start": 2643,
+      "end": 2828,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "These disagreements cannot be explained simply through an opposition between older migrants and younger descendants. The sequence includes differences among people who occupy comparatively similar generational positions. Some understand inherited accounts as reasons to maintain distance from Cuba, while others consider those same histories compatible with visiting the island or developing an independent interpretation of its present circumstances."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -677,17 +724,7 @@
       "align": "justify"
     },
     {
-      "uuid": "e84fabde-b737-4196-8ebd-62db5b2f6421",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "start": 1263,
-      "end": 1305,
-      "file": "c9227869-4a13-4f12-bced-65c25fcb5098",
-      "type": "event",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -696,13 +733,39 @@
       "align": "justify"
     },
     {
+      "uuid": "b54c6c18-5f0e-4a38-a4e5-dc51af0e1da5",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "start": 1263,
+      "end": 1305,
+      "file": "03a0710e-a8ac-484b-8ce0-d43695ebcfb2",
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "justify",
       "children": [
         {
           "text": "The Damas de Blanco emerged in 2003 following the imprisonment of seventy-five Cuban government critics. Relatives of the imprisoned men organized public demonstrations demanding their release, making white clothing, attendance at Mass, and peaceful processions recognizable features of their activism. Soler became involved following the imprisonment of her husband, Ángel Moya Acosta, during the crackdown known as the Black Spring. She subsequently assumed the leadership of the organization in 2011 following the death of Laura Pollán (George W. Bush Presidential Center)."
         }
-      ],
-      "align": "justify"
+      ]
     },
     {
       "type": "paragraph",
@@ -920,6 +983,6 @@
   "slug": "viii-who-speaks-for-cuba-political-memory-r",
   "created_at": "2026-11-06T14:23:30.957Z",
   "created_by": "Clerchme",
-  "updated_at": "2026-12-14T16:07:55.609Z",
-  "updated_by": "Clerchme"
+  "updated_at": "2026-12-19T00:06:34.484Z",
+  "updated_by": "karaculp"
 }
